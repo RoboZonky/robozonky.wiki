@@ -1,8 +1,8 @@
-Počínaje verzí 1.1.0.Final, _RoboZonky_ má několik vlastností, které se týkají ukládání citlivých informací, jako jsou například hesla. Vezměme si to hezky popořádku.
+Ve verzi _RoboZonky 1.1.0.Final_ přibylo několik vlastností, které se týkají ukládání citlivých informací, jako jsou například hesla. Vezměme si to hezky popořádku.
 
 ## Obvyklé přihlašování
 
-Nejjednodušší způsob, jak RoboZonky používat, je prostě zadat na příkazové řádce uživatelské jméno a heslo. To vypadá asi takhle:
+Nejjednodušší způsob, jak _RoboZonky_ používat, je prostě zadat na příkazové řádce uživatelské jméno a heslo. To vypadá asi takhle:
 
     robozonky.bat -s [strategie] -u MUJ@EMAIL.CZ -p "HESLO"
 
