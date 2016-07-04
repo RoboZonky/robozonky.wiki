@@ -72,7 +72,7 @@ která má delší dobu splácení. Řádek `preferLongerTerms.default = false` 
 
 ### Rozhodovací tabulky
 
-Od verze 1.3.0 umožňuje _RoboZonky definovat investiční strategii [Drools](http://drools.org/) rozhodovací tabulkou. Tato metoda je výrazně flexibilnější, ale také složitější na pochopení. Zvědaví čtenáři mohou [studovat manuál](https://docs.jboss.org/drools/release/6.4.0.Final/drools-docs/html_single/#d0e5549) a podívat se na [ukázku](https://github.com/triceo/robozonky/blob/master/robozonky-strategy-rules/src/test/resources/com/github/triceo/robozonky/strategy/rules/ExampleStrategy.xlsx).
+Od verze 1.3.0 umožňuje _RoboZonky_ definovat investiční strategii [Drools](http://drools.org/) rozhodovací tabulkou. Tato metoda je výrazně flexibilnější, ale také složitější na pochopení. Zvědaví čtenáři mohou [studovat manuál](https://docs.jboss.org/drools/release/6.4.0.Final/drools-docs/html_single/#d0e5549) a podívat se na [ukázku](https://github.com/triceo/robozonky/blob/master/robozonky-strategy-rules/src/test/resources/com/github/triceo/robozonky/strategy/rules/ExampleStrategy.xlsx).
 
 A to je vše, vážení investoři! S takhle definovanou strategií už můžete pustit _RoboZonky_ na tržiště a vesele jej 
 nechat rozhodovat za vás. Hodně štěstí!
