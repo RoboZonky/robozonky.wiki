@@ -60,15 +60,21 @@ _RoboZonky_ nikdy nepřekročí při investování zadanou absolutní maximáln�
 výše investice vyjde nižší než 200 Kč - tj. menší než nejmenší možná investice na Zonky - nebude RoboZonky do takového 
 úvěru investovat.
 
-### Výše úvěru
-
-Ve strategii lze od verze 1.3.0 výše pro každý rating také nastavit, jaká bude maximální a minimální výše půjčky, aby do ní _RoboZonky_ investoval. Funguje to jako výše, klíčová slova jsou `minimumAsk` a `maximumAsk`.
-
 ### Preferovaná délka doby splácení
 
 Řekněme, že _RoboZonky_ našel na tržišti dvě půjčky nějakého konkrétního ratingu a nyní rozhoduje, do které z nich
 investovat první. Řádek `preferLongerTerms.default = true` způsobí, že _RoboZonky_ jako první investuje do té půjčky, 
 která má delší dobu splácení. Řádek `preferLongerTerms.default = false` bude mít za důsledek pravý opak.
+
+### Výše úvěru
+
+Ve strategii lze od verze 1.3.0 výše pro každý rating také nastavit, jaká bude maximální a minimální výše půjčky, aby do ní _RoboZonky_ investoval. Funguje to jako výše, klíčová slova jsou `minimumAsk` a `maximumAsk`.
+
+### Minimální zůstatek v peněžence
+
+Ve verzi 1.3.0 také přibyla možnost nastavit si strategii tak, aby investovala pouze za předpokladu, že je v peněžence zadaný zůstatek. To se bude hodit investorům, kteří chtějí mít možnost každý měsíc odčerpávat zisky.
+
+Přidáním řádku `minimumBalance = 1000` do vašeho souboru strategie řeknete _RoboZonky_ aby přestal investovat, spadne-li zůstatek pod 1000 Kč.
 
 ### Rozhodovací tabulky
 
