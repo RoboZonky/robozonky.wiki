@@ -2,7 +2,7 @@ _RoboZonky_ je investiční robot pro platformu [Zonky](http://www.zonky.cz). Je
 
 _RoboZonky_ nemá grafické uživatelské rozhraní. Je to aplikace pro příkazovou řádku, navržená aby běžela nepovšimnuta v ústraní, ideálně někde na serveru. Pro spuštění budete potřebovat vědět, jak se ve vašem operačním systému plánují opakované úlohy. [Více zde](https://github.com/triceo/robozonky/wiki/Jak-RoboZonky-spustit).
 
-_RoboZonky_ řídí své investování skrze investiční strategii, kterou máte vždy plně pod kontrolou. Tato strategie se nastavuje v textovém konfiguračním souboru. [Více o strategii se dozvíte tady.](https://github.com/triceo/robozonky/wiki/Jak-vypad%C3%A1-investi%C4%8Dn%C3%AD-strategie).
+_RoboZonky_ řídí své investování skrze investiční strategii, kterou máte vždy plně pod kontrolou. Tato strategie se nastavuje v textovém konfiguračním souboru. [Více o strategii se dozvíte tady.](https://github.com/triceo/robozonky/wiki/Jak-vypad%C3%A1-investi%C4%8Dn%C3%AD-strategie)
 
 _RoboZonky_ bude potřebovat vaše přihlašovací údaje do _Zonky_. Nebojte se, bude je používat pouze ze komunikaci se serverem _Zonky_ a nikdy je nebude vypisovat na příkazovou řádku ani nikam jinam. I přesto si ale můžete přečíst, jak je [lépe zabezpečit](https://github.com/triceo/robozonky/wiki/RoboZonky-a-zabezpe%C4%8Den%C3%AD).
 
