@@ -10,4 +10,4 @@ _RoboZonky_ také za běhu vypisuje hromadu informací o tom, co právě dělá 
 
 _RoboZonky_ je počítačový program. Jako takový obsahuje chyby. Může třeba vaše peníze investovat do špatné půjčky, nebo investovat více než by měl. Pokud si nebudete hlídat svoje přihlašovací údaje, někdo je může zneužít. Pokud máte z používání robota obavy, nepoužívejte ho. Děláte tak na své vlastní nebezpečí.
 
-A nezapomeňte, že _RoboZonky_ je open source! Pokud jste našli chybu, můžete jí opravit. Pokud chcete _RoboZonky_ něco naučit, můžete. A pokud byste chtěli pomoci ostatním investorům, můžete třeba pomáhat psát tuhle Wiki. Představivosti se meze nekladou, tak veselé Zonkování!
+A nezapomeňte, že _RoboZonky_ je open source! Pokud jste našli chybu, můžete ji opravit. Pokud chcete _RoboZonky_ něco naučit, můžete. A pokud byste chtěli pomoci ostatním investorům, můžete třeba pomáhat psát tuhle Wiki. Představivosti se meze nekladou, tak veselé Zonkování!
