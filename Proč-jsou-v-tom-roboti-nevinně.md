@@ -22,8 +22,15 @@ Zní to neuvěřitelně, ale při přístupu přes web udělá uživatel **dalš
 
 Ve výsledku investice od lidského uživatele stojí Zonky 1.5 MB datových přenosů a 10 dotazů na API více, než stejná investice od robota. Datové přenosy se dají uložit do mezipaměti, takže to Zonky zase tak moc nebolí. Ale **těch deset dotazů do databáze navíc, to je ten důvod, proč se nemůžete ve špičce přihlásit**. 
 
-Jsou to uživatelé webového rozhraní, kteří zabíjí servery Zonky - průměrný robot je proti nim žabař. Deset robotů zatíží servery Zonky méně, než jeden lidský uživatel. Již brzy se o tom přesvědčíme, až Zonky ztíží život všem skrze zavedení CAPTCHA, aniž by se na dostupnosti systému ve špičkách cokoliv změnilo.
+Jsou to uživatelé webového rozhraní, kteří zabíjí servery Zonky - průměrný robot je proti nim žabař. Deset robotů zatíží servery Zonky méně, než jeden lidský uživatel. Již brzy se o tom přesvědčíme, až se po zavedení CAPTCHA na dostupnosti serverů ve špičkách nic nezmění.
 
 ## A co tedy s tím?
 
-Ani lidští uživatelé za to nemohou - problémy se zátěží jsou řešitelné a v relativně nízkém počtu uživatelů, o kterém tu mluvíme, by je žádná webová platforma neměla mít. Stížnosti je třeba směřovat k autorskému týmu Zonky, který dlouhodobě projevuje buď nekompetenci nebo nezájem o uživatele. 
+Ani lidští uživatelé za to nemohou! Problémy se zátěží jsou řešitelné a v relativně nízkém počtu uživatelů, o kterém tu mluvíme, by je žádná webová platforma neměla mít. Stížnosti je třeba směřovat k autorskému týmu Zonky, který dlouhodobě projevuje buď nezájem o své uživatele, nebo rovnou neschopnost. 
+
+Lynčovat autory robotů za to, že řeší nedostatky platformy, je krátkozraké. Zatím to vedlo k tomu, že se Zonky rozhodlo skrze zavedení CAPTCHA hodit klacek pod nohy všem uživatelům bez rozdílu. Domnívám se, že se jedná o Pyrrhovo vítězství.
+
+### Poznámky pod čarou
+
+* Výše uvedené platí pouze tehdy, pokud nepřistupujete k půjčkám přes Tržiště. V opačném případě počet požadavků na servery Zonky ještě dále dramaticky roste. Každý robot, který nahradí člověka, je v takovém případě pro Zonky přímo spása.
+* Chytrý robot může svou činnost ještě více optimalizovat. Přihlašování není nutné, pokud se robot neodhlásí. Kontrola tržiště není nutná, pokud nejsou v peněžence prostředky. Pokud už tržiště robot kontroluje, podívá se místo Zonky na Zotify. Lidský uživatel je pro stabilitu serverů Zonky řádově horší než robot.
