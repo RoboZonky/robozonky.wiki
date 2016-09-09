@@ -28,9 +28,9 @@ Jsou to uživatelé webového rozhraní, kteří zabíjí servery Zonky - prům�
 
 Ani lidští uživatelé za to nemohou! Problémy se zátěží jsou řešitelné a v relativně nízkém počtu uživatelů, o kterém tu mluvíme, by je žádná webová platforma neměla mít. Stížnosti je třeba směřovat k autorskému týmu Zonky, který dlouhodobě projevuje buď nezájem o své uživatele, nebo rovnou neschopnost. 
 
-Lynčovat autory robotů za to, že řeší nedostatky platformy, je krátkozraké. Zatím to vedlo k tomu, že se Zonky rozhodlo skrze zavedení CAPTCHA hodit klacek pod nohy všem uživatelům bez rozdílu. Domnívám se, že se jedná o Pyrrhovo vítězství.
+Lynčovat autory robotů za to, že řeší nedostatky platformy, je krátkozraké. Zatím to vedlo k tomu, že se Zonky rozhodlo skrze zavedení CAPTCHA hodit klacek pod nohy všem uživatelům bez rozdílu. Domnívám se, že z tohoto vítězství v boji proti robotům by se radovali jedině generálové [krále Pyrrha](https://cs.wikipedia.org/wiki/Pyrrhovo_v%C3%ADt%C4%9Bzstv%C3%AD).
 
 ### Poznámky pod čarou
 
-* Výše uvedené platí pouze tehdy, pokud nepřistupujete k půjčkám přes Tržiště. V opačném případě počet požadavků na servery Zonky ještě dále dramaticky roste. Každý robot, který nahradí člověka, je v takovém případě pro Zonky přímo spása.
+* Výše uvedené srovnání platí pouze tehdy, pokud nepřistupujete k půjčkám přes Tržiště. V opačném případě počet požadavků na servery Zonky ještě dále dramaticky roste. Každý robot, který nahradí člověka, je v takovém případě pro Zonky přímo spása.
 * Chytrý robot může svou činnost ještě více optimalizovat. Přihlašování není nutné, pokud se robot neodhlásí. Kontrola tržiště není nutná, pokud nejsou v peněžence prostředky. Pokud už tržiště robot kontroluje, podívá se místo Zonky na Zotify. Lidský uživatel je pro stabilitu serverů Zonky řádově horší než robot.
