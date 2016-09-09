@@ -33,5 +33,5 @@ Lynčovat autory robotů za to, že řeší nedostatky platformy, je krátkozrak
 ### Poznámky pod čarou
 
 * Výše uvedené srovnání platí pouze tehdy, pokud nepřistupujete k půjčkám přes Tržiště. V opačném případě počet požadavků na servery Zonky ještě dále dramaticky roste. Každý robot, který nahradí člověka, je v takovém případě pro Zonky přímo spása.
-* Situaci lze ještě dále zhoršit, necháte-li webové stránky Zonky permanentně otevřené. Sledování webových požadavků, které pravidelně probíhají na pozadí, je poměrně zábavná podívaná. Tím padá i argument, že narozdíl od běžných uživatelů roboto dělá některé věci neustále dokola a dokola.
+* Situaci lze ještě dále zhoršit, necháte-li webové stránky Zonky permanentně otevřené. Sledování webových požadavků, které pravidelně probíhají na pozadí, je poměrně zábavná podívaná. Tím padá i argument, že (narozdíl od běžných uživatelů) robot dělá některé věci neustále dokola a dokola.
 * Chytrý robot navíc může svou činnost ještě více optimalizovat. Přihlašování není nutné, pokud se robot neodhlásí. Kontrola tržiště není nutná, pokud nejsou v peněžence prostředky. Pokud už tržiště robot kontroluje, podívá se místo Zonky na Zotify. Lidský uživatel je pro stabilitu serverů Zonky řádově horší než robot.
