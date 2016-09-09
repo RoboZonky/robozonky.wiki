@@ -1,6 +1,6 @@
 Roboti jsou v komunitě investorů na Zonky žhavé téma. Značný počet uživatelů se domnívá, že jsou to právě roboti, kdo vyjídá lukrativní půjčky a způsobuje, že když se nějaká taková na tržišti objeví, celý systém Zonky spadne a žádný člověk nezainvestuje. V tomhle článku se pokusím vysvětlit, proč to tak není.
 
-# Co musí udělat člověk i robot
+## Co musí udělat člověk i robot
 
 Začneme od toho, co musí udělat jak investor živý, tak robotický, aby zainvestoval do nějaké půjčky. Pro zjednodušení budeme zatím předpokládat, že oba investoři ignorují tržiště a začínají pracovat s webem Zonky až ze stránky konkrétní půjčky.
 
@@ -11,7 +11,7 @@ Začneme od toho, co musí udělat jak investor živý, tak robotický, aby zain
 
 Chytrý robot, jakým je třeba _RoboZonky_, v takovém případě udělá přesně tohle. Nic jiného dělat nemusí. Lidský uživatel ale takový luxus nemá...
 
-# Co všechno nevědomky udělá člověk navíc
+## Co všechno nevědomky udělá člověk navíc
 
 Zní to neuvěřitelně, ale při přístupu přes web udělá uživatel **dalších 41 (!) požadavků** na server. Mezi nimi:
 
@@ -24,6 +24,6 @@ Ve výsledku investice od lidského uživatele stojí Zonky 1.5 MB datových př
 
 Jsou to uživatelé webového rozhraní, kteří zabíjí servery Zonky - průměrný robot je proti nim žabař. Deset robotů zatíží servery Zonky méně, než jeden lidský uživatel. Již brzy se o tom přesvědčíme, až Zonky ztíží život všem skrze zavedení CAPTCHA, aniž by se na dostupnosti systému ve špičkách cokoliv změnilo.
 
-# A co tedy s tím?
+## A co tedy s tím?
 
 Ani lidští uživatelé za to nemohou - problémy se zátěží jsou řešitelné a v relativně nízkém počtu uživatelů, o kterém tu mluvíme, by je žádná webová platforma neměla mít. Stížnosti je třeba směřovat k autorskému týmu Zonky, který dlouhodobě projevuje buď nekompetenci nebo nezájem o uživatele. 
