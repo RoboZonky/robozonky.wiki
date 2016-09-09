@@ -20,7 +20,7 @@ Zní to neuvěřitelně, ale při přístupu přes web udělá uživatel **dalš
 * pokračuje 400 kB kaskádových stylů...
 * a 300 kB nejrůznějších obrazových dat.
 
-Ve výsledku investice od lidského uživatele stojí Zonky 1.5 MB datových přenosů a 10 dotazů na API více, než stejná investice od robota. Datové přenosy se dají uložit do mezipaměti, takže to Zonky zase tak moc nebolí. Ale **těch deset dotazů do databáze navíc, to je ten důvod, proč se nemůžete ve špičce přihlásit**. 
+Ve výsledku investice od lidského uživatele stojí Zonky 1.5 MB datových přenosů a 10 dotazů na API více, než stejná investice od robota. Datové přenosy se dají uložit do mezipaměti, takže to Zonky zase tak moc nebolí. Ale **ty dotazy do databáze navíc, to je ten důvod, proč se nemůžete ve špičce přihlásit**. 
 
 Jsou to uživatelé webového rozhraní, kteří zabíjí servery Zonky - průměrný robot je proti nim žabař. Deset robotů zatíží servery Zonky méně, než jeden lidský uživatel. Již brzy se o tom přesvědčíme, až se po zavedení CAPTCHA na dostupnosti serverů ve špičkách nic nezmění.
 
