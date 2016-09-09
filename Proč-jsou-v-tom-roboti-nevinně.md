@@ -13,7 +13,7 @@ Chytrý robot, jakým je třeba _RoboZonky_, v takovém případě udělá přes
 
 ## Co všechno nevědomky udělá člověk navíc
 
-Zní to neuvěřitelně, ale při přístupu přes web udělá uživatel **dalších 41 (!) požadavků** na server. Mezi nimi:
+Zní to neuvěřitelně, ale při přístupu přes web udělá uživatel **dalších 30+ (!) požadavků** na server. Mezi nimi:
 
 * 10 a více dotazů na API. Několikrát se načtou informace o půjčce, autentizační token, peněženka.
 * V několika požadavcích se stáhne více než 700 kB skriptů, ...
