@@ -37,13 +37,11 @@ Jinými slovy - budou akceptovány i půjčky s nejkratší možnou dobou splatn
 Pro ratingy jinak neuvedené potom slouží řádek `maximumTerm.default = -1`, který říká, že mají být investovány půjčky 
 s libovolně dlouhou dobou splácení.
 
-### Výše investice do jednotlivé půjčky
+### Nejmenší a největší možná investice do jednotlivé půjčky
 
-_RoboZonky_ umožňuje ve strategii nakonfigurovat maximální velikost investice, a to dvěma způsoby. Jednak uvedením 
-absolutní maximální částky, kterou může do jedné půjčky investovat. Druhak uvedením maximálního podílu, který vaše 
-investice může činit na celkové výši úveru.
+_RoboZonky_ umožňuje ve strategii nakonfigurovat minimální a maximální velikost investice, a to dvěma způsoby. Jednak uvedením absolutní minimální a maximální částky, kterou může do jedné půjčky investovat. Druhak uvedením minimálního a maximálního podílu, který vaše investice může činit na celkové výši úveru.
 
-Obě tato kritéria se převedou do částky, kterou RoboZonky investuje do úvěrů, takto:
+Všechna tato kritéria se převedou do částky, kterou RoboZonky investuje do úvěrů, takto:
 * Vezměte v úvahu úvěr o výši 100.000 Kč s ratingem A*. V peněžence máte 330 Kč.
 * Strategie definuje maximální podíl na úvěru 1 %. Maximální investice tedy činí 1000 Kč.
 * Strategie ale zároveň definuje absolutní maximální velikost investice, a to 400 Kč.
@@ -56,9 +54,11 @@ Tato kritéria se ve strategii definují následujícím způsobem:
 * `maximumLoanShare.AAAA = 0.1` říká, že maximální podíl na investici s ratingem A* smí být 10 %.
 * `maximumLoanAmount.default = 400` říká, že maximální částka pro jakoukoliv investici je 400 Kč.
 
-_RoboZonky_ nikdy nepřekročí při investování zadanou absolutní maximální částku. Pokud by se snad stalo, že maximální 
-výše investice vyjde nižší než 200 Kč - tj. menší než nejmenší možná investice na Zonky - nebude RoboZonky do takového 
-úvěru investovat.
+Podobně pro minima:
+* `minimumLoanShare.AAA = 0.01` říká, že minimální podíl na investici s ratingem A++ musí být 1 %.
+* `minimumLoanAmount.default = 200` říká, že maximální částka pro jakoukoliv investici je 200 Kč. Pod tuto částku nejde na Zonky jít.
+
+_RoboZonky_ nikdy při investování neopustí nastavené rozmezí minima a maxima. Pokud by se stalo, že na to v peněžence nebude dostatek prostředků, nebude RoboZonky do takového úvěru investovat.
 
 ### Preferovaná délka doby splácení
 
