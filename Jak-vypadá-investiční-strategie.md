@@ -37,7 +37,7 @@ Jinými slovy - budou akceptovány i půjčky s nejkratší možnou dobou splatn
 Pro ratingy jinak neuvedené potom slouží řádek `maximumTerm.default = -1`, který říká, že mají být investovány půjčky 
 s libovolně dlouhou dobou splácení.
 
-### Nejmenší a největší možná investice do jednotlivé půjčky
+### Největší a nejmenší možná investice do jednotlivé půjčky
 
 _RoboZonky_ umožňuje ve strategii nakonfigurovat minimální a maximální velikost investice, a to dvěma způsoby. Jednak uvedením absolutní minimální a maximální částky, kterou může do jedné půjčky investovat. Druhak uvedením minimálního a maximálního podílu, který vaše investice může činit na celkové výši úveru.
 
