@@ -1,4 +1,4 @@
-_RoboZonky_ je investiční robot pro platformu [Zonky](http://www.zonky.cz). Jeho úkolem je tiše sedět v koutě a, objeví-li se na tržišti nějaká půjčka podle předem zadaných parametrů, po ní okamžitě a bez milosti skočit. Tomuto účelu je podřízeno vše ostatní.
+_RoboZonky_ je investiční robot pro platformu [Zonky](http://www.zonky.cz). Jeho úkolem je tiše sedět v koutě a, objeví-li se na tržišti nějaká půjčka podle předem zadaných parametrů, po ní v nejbližší možné chvíli skočit. Tomuto účelu je podřízeno vše ostatní.
 
 _RoboZonky_ nemá grafické uživatelské rozhraní. Je to aplikace pro příkazovou řádku, navržená aby běžela nepovšimnuta v ústraní, ideálně někde na serveru. Pro spuštění budete potřebovat vědět, jak se ve vašem operačním systému plánují opakované úlohy. [Více zde](https://github.com/triceo/robozonky/wiki/Jak-RoboZonky-spustit).
 
