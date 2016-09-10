@@ -9,4 +9,4 @@ _RoboZonky_ od verze 1.6.0 přichází s novou vlastností, kterou je selektivn�
 
 Selektivní pasivita je ve výchozím nastavení zapnutá pro všechny uživatele, maximální neaktivní interval je nastaven na 60 minut. Změnit ho lze pomocí parametru `-z` na příkazové řádce.
 
-Podle mých odhadů tahle nová schopnost _RoboZonky_ omezí dotazy na Zonky klidně i o 90 % v závislosti na individuálním nastavení. V drtivé většině případů se _RoboZonky_ na Zonky ani nepřipojí.
+Podle mých odhadů tahle nová schopnost _RoboZonky_ omezí dotazy na Zonky klidně i o 90 % v závislosti na individuálním nastavení. V drtivé většině případů se _RoboZonky_ na Zonky ani nepřipojí a bude vesele hibernovat až do doby, než se na tržišti začne zase něco dít.
