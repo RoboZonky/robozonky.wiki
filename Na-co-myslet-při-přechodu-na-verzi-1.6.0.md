@@ -1,3 +1,5 @@
+_Robozonky 1.6.0_ je velký release, ve kterém je hodně změn. Některé nás připravují na budoucnost a zatím o nich netřeba mluvit, jiné se uživatelů dotknou hned. O těch druhých je tenhle článek.
+
 ## Změna parametrů strategie
 
 Ve verzi 1.6.0 přibyl nový parametr strategie, `maximumShare`. Tento parametr je do páru k parametru `targetShare`, a jejich význam je následující:
