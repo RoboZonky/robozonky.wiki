@@ -1,2 +1,2 @@
 ---
-[Diskuse](https://gitter.im/robozonky/Lobby) | [Ke stažení](http://triceo.github.io/robozonky/) | [Hlášení chyb](https://github.com/triceo/robozonky/issues) | [Podpořte vývoj](http://triceo.github.io/robozonky/images/qr-payment.png)
+[Facebooková skupina](https://www.facebook.com/groups/1730149903922159/) | [Ke stažení](http://triceo.github.io/robozonky/) | [Hlášení chyb](https://github.com/triceo/robozonky/issues) | [Podpořte vývoj](http://triceo.github.io/robozonky/images/qr-payment.png)
