@@ -74,7 +74,7 @@ Ve strategii lze od verze 1.3.0 výše pro každý rating také nastavit, jaká 
 
 Ve verzi 1.3.0 také přibyla možnost nastavit si strategii tak, aby investovala pouze za předpokladu, že je v peněžence zadaný zůstatek. To se bude hodit investorům, kteří chtějí mít možnost každý měsíc odčerpávat zisky. Přidáním řádku `minimumBalance = 1000` do vašeho souboru strategie řeknete _RoboZonky_ aby přestal investovat, spadne-li zůstatek pod 1000 Kč.
 
-Zároveň je možné určit, že _RoboZonky_ přestane investovat v okamžiku, kdy celkový počet peněz "v oběhu" přesáhne určitou částku - zkrátka "investiční strop." `maximumInvestment = 100000` nastaví investiční strop na 100.000 Kč.
+Zároveň je možné určit, že _RoboZonky_ přestane investovat v okamžiku, kdy celkový počet peněz "ve hře" přesáhne určitou částku - zkrátka "investiční strop." `maximumInvestment = 100000` nastaví investiční strop na 100.000 Kč. Tato částka nerozlišuje mezi investicemi ručně, mobilem nebo robotem a její hodnotu na webu Zonky najdete pod názvem "ve hře".
 
 ### Rozhodovací tabulky
 
