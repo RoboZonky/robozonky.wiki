@@ -8,6 +8,6 @@ Každý z těchto mechanismů má v _RoboZonky_ výchozí implementaci, ze kter�
 
 ## Distribuce rozšíření
 
-Za rozšíření `RoboZonky` je považován standardní `JAR` soubor, který nevyžaduje žádné externí závislosti. Jedinou výjimkou je `com.github.triceo.robozonky:robozonky-api`, kterou naopak obsahovat nesmí. Tato knihovna je přímo součástí `RoboZonky` a obsahuje stabilní API, na které se můžete při psaní rozšíření plně spolehnout. Můžete se také podívat na [ukázkové rozšíření](https://github.com/triceo/robozonky/tree/master/robozonky-extensions/robozonky-strategy-rules), které implementuje zajímavý nový typ strategie.
+Za rozšíření `RoboZonky` je považován standardní `JAR` soubor, který nevyžaduje žádné externí závislosti. Jedinou výjimkou je `com.github.triceo.robozonky:robozonky-api`, kterou naopak obsahovat nesmí. Tato knihovna je přímo součástí `RoboZonky` a představuje stabilní API, na které se můžete při psaní rozšíření plně spolehnout. Můžete se také podívat na [ukázkové rozšíření](https://github.com/triceo/robozonky/tree/master/robozonky-extensions/robozonky-strategy-rules), které implementuje zajímavý nový typ strategie.
 
 `JAR` soubor, splňující výše uvedené podmínky, stačí nahrát do adresáře `extensions` v `RoboZonky`. Robot pak při spuštění tento soubor automaticky načte a inicializuje.
