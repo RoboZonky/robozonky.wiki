@@ -2,7 +2,7 @@ _RoboZonky 2.0.0_ přináší velké množství úprav a vylepšení a plně nah
 
 * [Integrace se Zonkoidem](https://github.com/triceo/robozonky/wiki/Integrace-se-Zonkoidem-a-CAPTCHA). Máte-li mobilní aplikaci, můžete nyní s robotem investovat i do půjček zajištěných CAPTCHA.
 * [E-mailové notifikace](https://github.com/triceo/robozonky/wiki/E-mailov%C3%A9-notifikace) o důležitých událostech v běhu robota.
-* Strategii nově můžete mít u na vzdáleném úložišti, stačí místo odkazu na soubor uvést URL.
+* Strategii nově můžete mít i na vzdáleném úložišti, stačí místo odkazu na soubor uvést URL.
 * Strategie již nevyžaduje, aby součet podílů všech ratingů byl právě 1.00.
 * _RoboZonky_ je nyní [jednoduše rozšiřitelný](https://github.com/triceo/robozonky/wiki/Roz%C5%A1i%C5%99ujeme-RoboZonky).
 
