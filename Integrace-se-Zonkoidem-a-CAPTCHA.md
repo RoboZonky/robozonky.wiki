@@ -1,4 +1,4 @@
-Od verze 2.0.0 _RoboZonky_ umožňuje integraci s mobilní aplikací [Zonkoid](https://play.google.com/store/apps/details?id=eu.urbancoders.zonkysniper&hl=en). Nastavíte-li vhodně svého robota, umožní vám podle vaší [investiční strategie](https://github.com/triceo/robozonky/wiki/Jak-vypad%C3%A1-investi%C4%8Dn%C3%AD-strategie):
+Od verze 2.0.0 _RoboZonky_ **(ZATÍM NEDOSTUPNÁ!)** umožňuje integraci s mobilní aplikací [Zonkoid](https://play.google.com/store/apps/details?id=eu.urbancoders.zonkysniper&hl=en). Nastavíte-li vhodně svého robota, umožní vám podle vaší [investiční strategie](https://github.com/triceo/robozonky/wiki/Jak-vypad%C3%A1-investi%C4%8Dn%C3%AD-strategie):
 
 * posílat půjčky chráněné CAPTCHOU do mobilu, tam CAPTCHA vyplnit a investovat,
 * nebo posílat do mobilu i nechráněné půjčky, a tam ručně investice potvrzovat.
