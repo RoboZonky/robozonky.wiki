@@ -13,4 +13,4 @@ Pro nastavení kterékoliv z těchto notifikací vytvořte soubor `robozonky-not
 * `investmentRejected.enabled = true`; povolí zasílání e-mailů pro konkrétní událost. Jména jednotlivých událostí naleznete výše.
 * `balanceTracker.targetBalance = 1000`; přejete-li si dostávat notifikace o zůstatku Zonky účtu, takto nastavíte hranici zůstatku, po jejímž překročení bude odeslán e-mail.
 
-E-maily budou vždy odeslány z adresy `noreply@robozonky.cz`, budou v češtině a nebudou obsahovat HTML.
+E-maily budou vždy odeslány z adresy `noreply@robozonky.cz`, budou v češtině a nebudou obsahovat HTML ani přílohy.
