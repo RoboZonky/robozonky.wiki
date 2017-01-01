@@ -1,0 +1,16 @@
+Od verze 2.0.0 _RoboZonky_ umí odesílat e-maily jako reakci na některé události, konkrétně:
+
+* Překročení zadaného zůstatku Zonky účtu. (`balanceTracker`)
+* Nová zainvestovaná půjčka. (`investmentMade`)
+* Půjčka odeslaná do externího nástroje, více viz [Integrace se Zonkoidem](https://github.com/triceo/robozonky/wiki/Integrace-se-Zonkoidem-a-CAPTCHA). (`investementRejected`, `investmentDelegated`)
+* Selhání robota. (`roboZonkyCrashed`)
+
+Pro nastavení kterékoliv z těchto notifikací vytvořte soubor `robozonky-notifications.cfg` v adresáři, ze kterého robota spouštíte. Tento soubor musí obsahovat následující řádky:
+
+* `enabled = true`; povolí zasílání e-mailů.
+* `to = vase@adresa.cz`; nastaví příjemce e-mailů 
+* `smtp.username`, `smtp.password`, `smtp.hostname`, `smtp.port`, `smtp.requiresSslOnConnect`; popisují nastavení pro připojení k SMTP serveru, který bude e-maily odesílat. Máte-li např. účet na GMailu, podívejte se na [nastavení pro GMail](https://support.google.com/a/answer/176600?hl=en).
+* `investmentRejected.enabled = true`; povolí zasílání e-mailů pro konkrétní událost. Jména jednotlivých událostí naleznete výše.
+* `balanceTracker.targetBalance = 1000`; přejete-li si dostávat notifikace o zůstatku Zonky účtu, takto nastavíte hranici zůstatku, po jejímž překročení bude odeslán e-mail.
+
+E-maily budou vždy odeslány z adresy `noreply@robozonky.cz`, budou v češtině a nebudou obsahovat HTML.
