@@ -1,3 +1,5 @@
+_(Pozn.: Tento článek vznikl v září 2016. Mnoho věcí již od té doby může být jinak.)_
+
 Roboti jsou v komunitě investorů na Zonky žhavé téma. Značný počet uživatelů se domnívá, že jsou to právě roboti, kdo vyjídá lukrativní půjčky a způsobuje, že když se nějaká taková na tržišti objeví, celý systém Zonky spadne a žádný člověk nezainvestuje. V tomhle článku se pokusím vysvětlit, proč to tak není.
 
 ## Co musí udělat člověk i robot
