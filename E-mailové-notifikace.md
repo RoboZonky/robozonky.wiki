@@ -9,6 +9,7 @@ Pro nastavení kterékoliv z těchto notifikací vytvořte soubor `robozonky-not
 
 * `enabled = true`; povolí zasílání e-mailů.
 * `to = vase@adresa.cz`; nastaví příjemce e-mailů 
+* `from = odesilatel@nekdo.cz`; nastaví odesilatele e-mailů. Některé SMTP servery, např. Seznam a Centrum, vyžadují, aby byl identický s `smtp.username` - jinak se e-mail nepovede odeslat.
 * `smtp.username`, `smtp.password`, `smtp.hostname`, `smtp.port`, `smtp.requiresSslOnConnect`; popisují nastavení pro připojení k SMTP serveru, který bude e-maily odesílat. Máte-li např. účet na GMailu, podívejte se na [nastavení pro GMail](https://support.google.com/a/answer/176600?hl=en).
 * `investmentRejected.enabled = true`; povolí zasílání e-mailů pro konkrétní událost. Jména jednotlivých událostí naleznete výše.
 * `balanceTracker.targetBalance = 1000`; přejete-li si dostávat notifikace o zůstatku Zonky účtu, takto nastavíte hranici zůstatku, po jejímž překročení bude odeslán e-mail.
