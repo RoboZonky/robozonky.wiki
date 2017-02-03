@@ -35,3 +35,7 @@ Ve výchozím nastavení se _RoboZonky_ při každém spuštění znovu přihlá
 _RoboZonky_ v tomhle případě nejprve získá tzv. _OAuth token_ a potom ho bude používat tak dlouho, dokud bude platný. Před vypršením platnosti se ho pokusí obnovit, a jen pokud by se to snad nepovedlo, přihlásí se znovu s použitím údajů ze zabezpečeného úložiště.
 
 Mějte však na paměti, že pokud budete _RoboZonky_ v tomto režimu používat, necháváte si otevřená "zadní vrátka" na Zonkyho servery. Těmito vrátky pak může projít kdokoliv, kdo se za vás dokáže předstírat, a nebude k tomu ani potřebovat vaše heslo. Pokud si nejste jisti, že zvládnete své zabezpečené uložiště dostatečně ochránit, doporučuji tento režim nepoužívat.
+
+# Nedaří se vám přihlásit?
+
+Některé hesla jsou problematičtější než jiná. Pokud například heslo k _Zonky_ nebo k zabezpečenému úložišti obsahuje znak `$` nebo `\`, robot nebude fungovat. Jde totiž o znaky, které v prostředí příkazové řádky mají zvláštní význam. Doporučujeme proto se takovým znakům v heslech vyhýbat - znaky jako pomlčka, čárka nebo podrtžítko ale budou fungovat bez potíží a v rámci bezpečnosti doporučujeme nějaké v hesle mít!
