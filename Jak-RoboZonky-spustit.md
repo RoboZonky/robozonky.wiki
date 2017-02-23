@@ -20,3 +20,9 @@ Poté, co místo `strategie` napíšete cestu k [souboru investiční strategie]
 _RoboZonky_ 2 a starší neznal režim "démon". Místo toho bylo nutné robota pro každou kontrolu tržiště znovu spustit. To je možné i nadále, pokud robota spustíte takto:
 
     robozonky.bat -u "jmeno" -p "heslo" single -s "strategie"
+
+## Systémové služby
+
+Pro uživatele Linuxu máme ukázkovou konfiguraci _RoboZonky_ jako systémové služby ve [Fedoře](https://github.com/triceo/robozonky/blob/master/robozonky-app/src/main/assembly/resources/examples/services/robozonky-systemd.service) a v [Debianu](https://github.com/triceo/robozonky/blob/master/robozonky-app/src/main/assembly/resources/examples/services/robozonky-upstart.conf) (Ubuntu, Synology, ...). Před použitím na svém konkrétním systému, prosím, upravte podle svých potřeb.
+
+Pro uživatele Windows nemáme v tomto ohledu nic, ale oceníme, pokud se v této problematice někdo z vás vyzná a _RoboZonky_ to naučí.
