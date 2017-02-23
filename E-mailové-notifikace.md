@@ -3,7 +3,15 @@ Od verze 2.0.0 _RoboZonky_ umí odesílat e-maily jako reakci na některé udál
 * Překročení zadaného zůstatku Zonky účtu. (`balanceTracker`)
 * Nová zainvestovaná půjčka. (`investmentMade`)
 * Půjčka odeslaná do externího nástroje, více viz [Integrace se Zonkoidem](https://github.com/triceo/robozonky/wiki/Integrace-se-Zonkoidem-a-CAPTCHA). (`investementRejected`, `investmentDelegated`)
-* Selhání robota. (`roboZonkyCrashed`)
+* Fatální selhání robota. (`roboZonkyCrashed`)
+
+Ve verzi 3.0.0 přibyly následující události:
+
+* Chyba komunikace se servery. (`remoteOperationFailed`)
+* Selhání démona, kdy robot pokračuje v běhu. (`roboZonkyDaemonFailed`)
+* _RoboZonky_ spuštěn (`roboZonkyInitialized`) a ukončen (`roboZonkyEnding`). Doporučujeme používat jen tehdy, pokud robot běží v režimu "démon."
+
+## Jak notifikace nastavit
 
 Pro nastavení kterékoliv z těchto notifikací vytvořte soubor `robozonky-notifications.cfg` v adresáři, ze kterého robota spouštíte. Tento soubor musí obsahovat následující řádky:
 
