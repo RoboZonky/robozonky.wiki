@@ -2,7 +2,7 @@ _RoboZonky_ je aplikace příkazové řádky, napsaná v jazyce _Java_. Pro jeho
 
 Když už Javu máte, musíte si [_RoboZonky_ stáhnout](http://triceo.github.io/robozonky/) a stažený soubor rozbalit do nějakého adresáře - říkejme mu třeba `C:\robozonky`. (Kolegové Linuxáci nechť mi odpustí.) V tomhle adresáři potom najdete soubor `robozonky.bat`, jímž se _RoboZonky_ spustí a vypíše něco jako tohle:
 
-    Usage: robozonky.sh [options] [command] [command options]
+    Usage: robozonky.bat [options] [command] [command options]
     Options: ...
 
 Věřte nebo ne, ale to znamená, že je všechno relativně v pořádku. Jedná se o výpis všech možností nastavení. Teď už jen stačí _RoboZonky_ správně nakonfigurovat. Robot má několik režimů, ve kterých dokáže pracovat, a následující kapitola popíše ten hlavní.
