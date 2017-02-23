@@ -7,7 +7,7 @@ Nyní vysvětlíme, jak obě možnosti nastavit.
 
 ## Vyplnění CAPTCHA na mobilu
 
-V tomto režimu _RoboZonky_ všechny půjčky z tržiště v zadaném ratingu, které vyžadují vyplnění CAPTCHA, pošle do aplikace Zonkoid. Ta vás na ně upozorní a dostanete možnost do této půjčky zainvestovat. Pokud se pro to rozhodnete, budete muset na mobilu vyplnit CAPTCHA. Pokud mezitím CAPTCHA vyprší, _RoboZonky_ může do investice zainvestovat i sám, bez vašeho potvrzení.
+V tomto režimu _RoboZonky_ všechny půjčky z tržiště v zadaném ratingu, které vyžadují vyplnění CAPTCHA, pošle do aplikace [Zonkoid](https://play.google.com/store/apps/details?id=eu.urbancoders.zonkysniper&hl=en). Ta vás na ně upozorní a dostanete možnost do této půjčky zainvestovat. Pokud se pro to rozhodnete, budete muset na mobilu vyplnit CAPTCHA. Pokud mezitím CAPTCHA vyprší, _RoboZonky_ může do investice zainvestovat i sám, bez vašeho potvrzení.
 
 Přejete-li si takové chování robota, proveďte následující:
 
@@ -16,7 +16,7 @@ Přejete-li si takové chování robota, proveďte následující:
 
 ## Potvrzování půjček na mobilu
 
-V tomto režimu _RoboZonky_ úplně všechny půjčky z tržiště v zadaném ratingu pošle do aplikace Zonkoid, která vás na ně upozorní. Dostanete možnost do této půjčky zainvestovat. _RoboZonky_ nebude nikdy do žádné takové půjčky sám investovat.
+V tomto režimu _RoboZonky_ úplně všechny půjčky z tržiště v zadaném ratingu pošle do aplikace [Zonkoid](https://play.google.com/store/apps/details?id=eu.urbancoders.zonkysniper&hl=en), která vás na ně upozorní. Dostanete možnost do této půjčky zainvestovat. _RoboZonky_ nebude nikdy do žádné takové půjčky sám investovat.
 
 Přejete-li si takové chování robota, proveďte následující:
 
@@ -25,6 +25,6 @@ Přejete-li si takové chování robota, proveďte následující:
 
 ## Co mít na paměti
 
-Díky této vlastnosti dostáváte příležitost investovat i do půjček, které jsou chráněné CAPTCHA. To ale znamená, že musíte být u svého mobilního telefonu, připraveni otevřít Zonkoid. Pokud svou příležitost propásnete, investice na vás na tržišti nepočká - lukrativní půjčky jsou často zcela zainvestovány během desítek vteřin.
+Díky této vlastnosti dostáváte příležitost investovat i do půjček, které jsou chráněné CAPTCHA. To ale znamená, že musíte být u svého mobilního telefonu, připraveni otevřít Zonkoid. Pokud svou příležitost propásnete, investice na vás na tržišti nepočká - lukrativní půjčky jsou ostatními rychlými investory často zcela zainvestovány během desítek vteřin.
 
 Svůj kód z aplikace Zonkoid si pečlivě chraňte. Kdokoliv jej zná, může do vašeho telefonu posílat notifikace. (Ale nemůže za vás investovat.)
