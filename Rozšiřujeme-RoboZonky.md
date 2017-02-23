@@ -3,6 +3,7 @@ Počínaje _RoboZonky 2.0.0_, robot má jasně definované stabilní API, které
 * [InvestmentStrategyService](https://github.com/triceo/robozonky/blob/master/robozonky-api/src/main/java/com/github/triceo/robozonky/api/strategies/InvestmentStrategyService.java) pro implementaci vlastního typu investiční strategie.
 * [ConfirmationProviderService](https://github.com/triceo/robozonky/blob/master/robozonky-api/src/main/java/com/github/triceo/robozonky/api/confirmations/ConfirmationProviderService.java) pro integraci investičního mechanismu s aplikacemi třetích stran.
 * [ListenerService](https://github.com/triceo/robozonky/blob/master/robozonky-api/src/main/java/com/github/triceo/robozonky/api/notifications/ListenerService.java) pro implementaci vlastních notifikačních mechanismů.
+* [MarketplaceService](https://github.com/triceo/robozonky/blob/master/robozonky-api/src/main/java/com/github/triceo/robozonky/api/marketplaces/MarketplaceService.java) pro implementaci vlastních zdrojů půjček, jako např. _Pushbullet_.
 
 Každý z těchto mechanismů má v _RoboZonky_ výchozí implementaci, ze které se můžete poučit. Postupujte podle pokynů v `JavaDocu` a držte se všech doporučení.
 
