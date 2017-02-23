@@ -4,7 +4,7 @@ Ve verzi _RoboZonky 1.1.0.Final_ přibylo několik vlastností, které se týkaj
 
 Nejjednodušší způsob, jak _RoboZonky_ používat, je prostě zadat na příkazové řádce uživatelské jméno a heslo. To vypadá asi takhle:
 
-    robozonky.bat -s [strategie] -u MUJ@EMAIL.CZ -p "HESLO"
+    robozonky.bat -u MUJ@EMAIL.CZ -p "HESLO" daemon -s [strategie] 
 
 Prosté, ale někomu by mohlo vadit, že heslo v tomto případě není vůbec skryto. Pojďme to zkusit napravit.
 
@@ -12,7 +12,7 @@ Prosté, ale někomu by mohlo vadit, že heslo v tomto případě není vůbec s
 
 Při každém spuštění tak, jako je to uvedeno výše, _RoboZonky_ vytvoří v pracovním adresáři soubor `robozonky.keystore`. V něm jsou zašifrovány vaše přihlašovací údaje, tj. uživatelské jméno a heslo. Odteď můžete _RoboZonky_ spouštět takto:
 
-    robozonky.bat -s [strategie] -g robozonky.keystore -p "HESLO"
+    robozonky.bat -g robozonky.keystore -p "HESLO" daemon -s [strategie]
 
 Jistě jste si ale všimli, že to není žádná velká změna - vaše heslo do Zonky musíte pořád zadat na příkazové řádce, protože zabezpečené úložiště je jím chráněno. Dalším krokem tedy je změnit heslo k úložišti následujícím příkazem:
 
@@ -20,7 +20,7 @@ Jistě jste si ale všimli, že to není žádná velká změna - vaše heslo do
 
 Ten se vás zeptá na staré heslo a dvakrát na nové. Řekněme, že jste si zvolili heslo `N0VEHESL0`. Poté, co je zadáte a potvrdíte, už můžete _RoboZonky_ spouštět takhle:
 
-    robozonky.bat -s [strategie] -g robozonky.keystore -p "N0VEHESL0"
+    robozonky.bat -g robozonky.keystore -p "N0VEHESL0" daemon -s [strategie]
 
 Výsledkem je, že na příkazové řádce ještě pořád musíte zadávat heslo, ale už to není heslo přímo do Zonky. Pokud se vám tedy stane, že vám tohle nové heslo někde vyklouzne, potenciální útočník to nebude mít tak jednoduché. 
 
@@ -30,7 +30,7 @@ Na závěr ještě doporučuji přejmenovat soubor `robozonky.keystore` na něco
 
 Ve výchozím nastavení se _RoboZonky_ při každém spuštění znovu přihlásí. To je sice nejbezpečnější možnost, ale také o něco pomalejší a více vytěžující Zonky servery. Pokud tedy chcete, aby si _RoboZonky_ vaše přihlášení zapamatoval, přidejte na příkazovou řádku při spouštění přepínač `-r`, takhle:
 
-    robozonky.bat -s [strategie] -g robozonky.keystore -p "N0VEHESL0" -r
+    robozonky.bat -g robozonky.keystore -p "N0VEHESL0" -r daemon -s [strategie]
 
 _RoboZonky_ v tomhle případě nejprve získá tzv. _OAuth token_ a potom ho bude používat tak dlouho, dokud bude platný. Před vypršením platnosti se ho pokusí obnovit, a jen pokud by se to snad nepovedlo, přihlásí se znovu s použitím údajů ze zabezpečeného úložiště.
 
