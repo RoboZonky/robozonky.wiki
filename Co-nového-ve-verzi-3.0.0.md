@@ -1,7 +1,7 @@
 _RoboZonky_ 3.0.0 přináší hodně změn a **vyžaduje změnu toho, jak jej spouštíte**. Věnujte tedy, prosím, pozornost odkázaným dokumentům - a to i přesto, že si myslíte, že už jste je v minulosti četli.
 
 * Předně, verze 3.0.0 přináší "režim démon," po kterém volalo mnoho uživatelů. _RoboZonky_ konečně dokáže sám opakovaně kontrolovat tržiště, aniž byste ho museli znovu a znovu spouštět. Přečtěte si, [jak _RoboZonky_ spustit](https://github.com/triceo/robozonky/wiki/Jak-RoboZonky-spustit).
-* V souvislosti s tím se značné rozšiřují e-mailové notifikace. Jednak byly přidány nové druhy notifikací, druhak umíme zabránit spamu. Podívejte se na [E-mailové notifikace](https://github.com/triceo/robozonky/wiki/E-mailov%C3%A9-notifikace).
+* V souvislosti s tím se značně rozšiřují e-mailové notifikace. Jednak byly přidány nové druhy notifikací, druhak umíme zabránit spamu. Podívejte se na [E-mailové notifikace](https://github.com/triceo/robozonky/wiki/E-mailov%C3%A9-notifikace).
 * _RoboZonky_ nově umožňuje číst půjčky z uživatelem dodané implementace tržiště. Díky tomu je nyní možné přidat do _RoboZonky_ modul pro notifikaci z externích nástrojů, jako např. Pushbullet. Více o tom v sekci [Rozšiřujeme _RoboZonky_](https://github.com/triceo/robozonky/wiki/Roz%C5%A1i%C5%99ujeme-RoboZonky).
 * Pro pokročilé uživatele nyní _RoboZonky_ umožňuje [vzdálený monitoring a správu](https://github.com/triceo/robozonky/wiki/Vzd%C3%A1len%C3%BD-monitoring-a-spr%C3%A1va).
 
