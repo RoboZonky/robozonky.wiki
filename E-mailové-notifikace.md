@@ -14,4 +14,10 @@ Pro nastavení kterékoliv z těchto notifikací vytvořte soubor `robozonky-not
 * `investmentRejected.enabled = true`; povolí zasílání e-mailů pro konkrétní událost. Jména jednotlivých událostí naleznete výše.
 * `balanceTracker.targetBalance = 1000`; přejete-li si dostávat notifikace o zůstatku Zonky účtu, takto nastavíte hranici zůstatku, po jejímž překročení bude odeslán e-mail.
 
+## Zabránění spamování
+
+Někdy se může stát, že se v _RoboZonky_ stane hodně věcí najednou, a robot tak bude odesílat hodně e-mailů. Přejete si zabránit tomu, aby vás robot "spamoval", omezte maximální možný počet e-mailů odeslaných za hodinu. Řádek `maxHourlyEmails = 20` omezí počet e-mailů odeslaných za 1 hodinu na 20. Omezení můžete aplikovat i pro konkétní druh e-mailu, tedy třeba přidáním řádku `investmentRejected.maxHourlyEmails = 10`.
+
+## Ukázková konfigurace
+
 K dispozici je [ukázková konfigurace](https://gist.githubusercontent.com/triceo/5d2ea7f1f96a5b2d47dacad7baab8747/raw/robozonky-notifications.cfg). E-maily budou v češtině a nebudou obsahovat HTML ani přílohy. 
