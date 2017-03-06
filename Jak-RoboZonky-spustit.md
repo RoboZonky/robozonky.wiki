@@ -4,7 +4,7 @@ Když už Javu máte, máte dvě možnosti - jako začínající uživatel si m�
 
 ## Nová instalace
 
-Na [webových stránkách](http://www.robozonky.cz) najděte soubor označený "Instalátor" a stáhněte jej. Předpokládejme, že se ten stažený soubor ve vašem počítači jmenuje `robozonky-instalator.jar`. V takovém případě jej spustíte tak, že zadáte do příkazové řádky následující:
+Na [webových stránkách](http://www.robozonky.cz) najděte soubor označený "Instalátor" a stáhněte jej. Předpokládejme, že se ten stažený soubor ve vašem počítači jmenuje `robozonky-instalator.jar`. Spusťte jej tak, že zadáte do příkazové řádky následující:
 
 `java -jar robozonky-instalator.jar`
 
