@@ -2,6 +2,8 @@ Od verze _RoboZonky 3.0.0_ obsahuje robot nástroje pro vzdálený monitoring a 
 
 ## Nastavení
 
+Pro nejjednodušší nastavení doporučujeme použít _RoboZonky_ instalátor. Následující řádky místo toho patří uživatelům, kteří si chtějí vše udělat po svém.
+
 Aby bylo možné se k _RoboZonky_ přes JMX připojit, musí být nastaveny následující proměnné prostředí:
 
 * `java.rmi.server.hostname` musí obsahovat vnější IP adresu stroje, na kterém _RoboZonky_ běží. 
@@ -12,6 +14,8 @@ Pro jednoduchou konfiguraci také doporučujeme zakázat zabezpečenou komunikac
 
 * `com.sun.management.jmxremote.authenticate` nastavte na `false`.
 * `com.sun.management.jmxremote.ssl` taktéž.
+
+Pokud se rozhodnete pro zabezpečení, přečtěte si [o SSL](http://docs.oracle.com/javase/8/docs/technotes/guides/management/agent.html#gdemv) a [o heslech](http://docs.oracle.com/javase/8/docs/technotes/guides/management/agent.html#gdeup).
 
 ## Připojení
 
