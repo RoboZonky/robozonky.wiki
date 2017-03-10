@@ -10,13 +10,23 @@ Na [webových stránkách](http://www.robozonky.cz) najděte soubor označený "
 
 V některých případech bude stačit na soubor pouze dvakrát poklepat. Nato se otevře grafický instalátor, který vás provede všemi kroky k nastavení robota. Bude se vás ptát i na [investiční strategii](https://github.com/triceo/robozonky/wiki/Jak-vypad%C3%A1-investi%C4%8Dn%C3%AD-strategie).
 
-Po instalaci robota naleznete v cílovém adresáři soubor `robozonky.bat` nebo `robozonky.sh`, který stačí běžným způsobem spustit.
+Po instalaci robota naleznete v cílovém adresáři soubor `run.bat` nebo `run.sh`, který stačí běžným způsobem spustit.
 
 ### Aktualizace
 
 Výše popsaný instalátor nedoporučujeme používat pro aktualizace - namísto toho si stáhněte z webových stránek ZIP distribuci a rozbalte ji do adresáře `Dist/` ve vaší instalaci _RoboZonky_. Nedošlo-li v nové verzi _RoboZonky_ k zásadním změnám, vše bude fungovat jako předtím.
 
 ## Pro pokročilé
+
+### Pokročilé možnosti instalátoru
+
+Potřebujete-li _RoboZonky_ nainstalovat na serveru nebo někde jinde, kde máte pouze přístup ke konzoli, spusťte instalátor takto:
+
+`java -jar robozonky-instalator.jar -console`
+
+Před koncem instalátoru je také možné vygenerovat konfiguraci pro automatickou instalaci _RoboZonky_. Za předpokladu, že se takto vygenerovaný soubor jmenuje `auto-install.xml`, můžete automatickou instalaci spustit takto:
+
+`java -jar robozonky-instalator.jar auto-install.xml`
 
 ### Ruční instalace
 
