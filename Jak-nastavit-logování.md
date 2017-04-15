@@ -4,11 +4,7 @@ Kompletní přehled možností nastavení logování najdete ve výše zmíněn�
 
 ## Jak nevytvářet žádné logovací soubory
 
-V konfiguračním souboru je řádek, kde stojí napsáno `<appender-ref ref="FILE"/>`. Ten způsobí, že _RoboZonky_ vytvoří každou další minutu nový log soubor. Nepřejete-li si, aby se tak dělo, odstraňte tento řádek. _RoboZonky_ poté bude logovat pouze do konzole.
-
-## Jak změnit frekvenci vytváření logovacích souborů
-
-Pokud považujete výše uvedenou radu za příliš brutální, můžete logování pouze omezit na delší časové úseky. V takovém případě najděte v souboru text `%d{yyyyMMddHHmm}` a nahraďte jej za `%d{yyyyMMddHH}` pro logování po hodinách, `%d{yyyyMMdd}` pro logování po dnech, atd.
+V konfiguračním souboru je řádek, kde stojí napsáno `<appender-ref ref="FILE"/>`. Ten způsobí, že _RoboZonky_ vytvoří každou den nový log soubor. Nepřejete-li si, aby se tak dělo, odstraňte tento řádek. _RoboZonky_ poté bude logovat pouze do konzole.
 
 ## Jak snížit množství logovaných informací
 
