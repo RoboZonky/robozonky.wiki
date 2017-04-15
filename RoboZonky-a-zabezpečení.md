@@ -1,4 +1,4 @@
-Ve verzi _RoboZonky 1.1.0.Final_ přibylo několik vlastností, které se týkají ukládání citlivých informací, jako jsou například hesla. Vezměme si to hezky popořádku.
+_RoboZonky_ má několik užitečných možností, jak zvýšit zabezpečení hesla. Pokud jste _RoboZonky_ získali prostřednictvím instalátoru, tato stránka není určená pro vás - instalátor už ta správná rozhodnutí udělal za vás.
 
 ## Obvyklé přihlašování
 
