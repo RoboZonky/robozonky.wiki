@@ -35,3 +35,7 @@ Někdy se může stát, že se v _RoboZonky_ stane hodně věcí najednou, a rob
 ### Ukázková konfigurace
 
 K dispozici je [ukázková konfigurace](https://gist.githubusercontent.com/triceo/5d2ea7f1f96a5b2d47dacad7baab8747/raw/robozonky-notifications.cfg). E-maily budou v češtině a nebudou obsahovat HTML ani přílohy. 
+
+### Zastaralé souborové notifikace
+
+_RoboZonky_ verze 3.1.0 a starší vytvářel soubory, kterými "informoval" o některých událostech - třeba o nově zainvestované půjčce. Tyto notifikace byly plně nahrazeny e-maily a ve verzi 3.2.0 byly vypnuty. Stále je ale možné je zapnout. Vytvořte konfigurační soubor ([vypadá třeba takto](https://github.com/triceo/robozonky/blob/master/robozonky-notifications/src/test/resources/com/github/triceo/robozonky/notifications/files/notifications-enabled.cfg)) a jeho umístění zadejte do systémové proměnné `robozonky.notifications.files.config.file`.
