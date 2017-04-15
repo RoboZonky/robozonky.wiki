@@ -37,7 +37,7 @@ Nejprve si musíte [_RoboZonky_ stáhnout](http://triceo.github.io/robozonky/) a
 
 Věřte nebo ne, ale to znamená, že je všechno relativně v pořádku. Jedná se o výpis všech možností nastavení. Teď už jen stačí _RoboZonky_ správně nakonfigurovat. Robot má několik režimů, ve kterých dokáže pracovat, a následující kapitola popíše ten hlavní.
 
-### _RoboZonky_ jako démon
+#### _RoboZonky_ jako démon
 
 V režimu "démon" bude _RoboZonky_ kontrolovat neustále kontrolovat tržiště a okamžitě reagovat na nové půjčky, které tam objeví. Aby se to stalo, musíte _RoboZonky_ spustit nějak takhle:
 
@@ -47,7 +47,7 @@ Poté, co místo `strategie` napíšete cestu k [souboru investiční strategie]
 
 Grafický instalátor (viz výše) automaticky nastavuje _RoboZonky_ do režimu "démon".
 
-### "Starý" _RoboZonky_ 
+#### "Starý" _RoboZonky_ 
 
 _RoboZonky_ 2 a starší neznal režim "démon". Místo toho bylo nutné robota pro každou kontrolu tržiště znovu spustit. To je možné i nadále, pokud robota spustíte takto:
 
