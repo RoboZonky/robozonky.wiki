@@ -4,9 +4,15 @@ Od verze _RoboZonky 3.0.0_ obsahuje robot nástroje pro vzdálený monitoring a 
 
 Pro nejjednodušší nastavení doporučujeme použít _RoboZonky_ instalátor. Následující řádky místo toho patří uživatelům, kteří si chtějí vše udělat po svém.
 
-Aby bylo možné se k _RoboZonky_ přes JMX připojit, musí být nastaveny následující proměnné prostředí:
+Aby bylo možné se k _RoboZonky_ přes JMX připojit, musí být nastaveno následující:
 
-* `java.rmi.server.hostname` musí obsahovat vnější IP adresu stroje, na kterém _RoboZonky_ běží. 
+* Soubor `management.properties`, obsahující konfiguraci JMX jak je popsána níže.
+* Proměnná prostředí `com.sun.management.config.file` obsahuje cestu k tomuto souboru.
+* Proměnná prostředí `com.sun.management.jmxremote` je nastavena na `true`.
+
+Soubor `management.properties` by měl obsahovat přinejmenším následující:
+
+* `java.rmi.server.hostname` určuje vnější IP adresu stroje, na kterém _RoboZonky_ běží. 
 * `com.sun.management.jmxremote.port` je číslo portu, na kterém má _RoboZonky_ JMX poslouchat. 
 * `com.sun.management.jmxremote.rmi.port` je to stejné číslo.
 
