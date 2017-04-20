@@ -11,3 +11,7 @@ Tyto soubory je za určitých okolností možné editovat, instalátor ale všec
 
 * `robozonky.state` obsahuje stavové informace o běhu robota. Například půjčky, které již byly zpracovány, nebo počet e-mailů odeslaných za poslední hodinu.
 * `robozonky.log` a další soubory s koncovkou `log` obsahují [záznamy o fungování robota](https://github.com/triceo/robozonky/wiki/Jak-nastavit-logov%C3%A1n%C3%AD).
+
+## .properties soubory
+
+Obecná struktura `.properties` souboru [vypadá takto](https://en.wikipedia.org/wiki/.properties). Tento formát používá _RoboZonky_ pro mnoho konfiguračních souborů, mimo jiné pro strategie, e-maily a mnoho dalších.
