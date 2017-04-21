@@ -30,7 +30,7 @@ Před koncem instalátoru je také možné vygenerovat konfiguraci pro automatic
 
 ### Ruční instalace
 
-Nejprve si musíte [_RoboZonky_ stáhnout](http://triceo.github.io/robozonky/) a stažený soubor rozbalit do nějakého adresáře - říkejme mu třeba `C:\robozonky`. (Kolegové Linuxáci nechť mi odpustí.) V tomhle adresáři potom najdete soubor `robozonky.bat`, jímž se _RoboZonky_ spustí a vypíše něco jako tohle:
+Nejprve si musíte [_RoboZonky_ stáhnout](http://triceo.github.io/robozonky/) a stažený soubor rozbalit do nějakého adresáře - říkejme mu třeba `C:\robozonky`. (Kolegové Linuxáci nechť mi odpustí.) V tomhle adresáři potom najdete soubor `robozonky.bat`, jímž se _RoboZonky_ spouští. Přesvědčte se, že máte [správně nastavenou proměnnou](http://stackoverflow.com/questions/2025290/what-is-java-home-how-does-the-jvm-find-the-javac-path-stored-in-java-home) `JAVA_HOME`. Po spuštění _RoboZonky_ vypíše něco jako tohle:
 
     Usage: robozonky.bat [options] [command] [command options]
     Options: ...
