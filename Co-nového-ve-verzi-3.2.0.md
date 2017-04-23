@@ -6,7 +6,7 @@ _RoboZonky_ nově umí notifikovat o stavu zůstatku. Kromě toho nyní již nev
 
 ## Lepší zabezpečení
 
-_RoboZonky_ nově nevyžaduje na příkazové řádce heslo - neuvedete-li ho, zeptá se na něj při spuštění. [Vzdálená správa](https://github.com/triceo/robozonky/wiki/Vzd%C3%A1len%C3%BD-monitoring-a-spr%C3%A1va) je nově ve výchozím nastavení vypnutá. Kromě toho z příkazové řádky zmizela většina systémových proměnných, ty se přesunuly do [vedlejších souborů](https://github.com/triceo/robozonky/wiki/Struktura-instala%C4%8Dn%C3%ADho-adres%C3%A1%C5%99e).
+_RoboZonky_ nově nevyžaduje na příkazové řádce heslo - neuvedete-li ho, zeptá se na něj při spuštění. [Vzdálená správa](https://github.com/triceo/robozonky/wiki/Vzd%C3%A1len%C3%BD-monitoring-a-spr%C3%A1va) je nově ve výchozím nastavení vypnutá. Kromě toho z příkazové řádky zmizela většina systémových proměnných, ty se přesunuly do [vedlejších souborů](https://github.com/triceo/robozonky/wiki/Struktura-instala%C4%8Dn%C3%ADho-adres%C3%A1%C5%99e). Pokud vám přestalo fungovat nastavení logování, přečtěte si úvod stránky [Jak nastavit logování](https://github.com/triceo/robozonky/wiki/Jak-nastavit-logov%C3%A1n%C3%AD).
 
 ## Lepší podpora pro Windows
 
