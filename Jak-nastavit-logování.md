@@ -12,7 +12,7 @@ Přijde-li vám, že toho _RoboZonky_ do souborů ukládá příliš, ani to nen
 
 ## Jak změnit složku pro ukládání logovacích souborů
 
-Pokud se vám ve složce, kde máte robozonky, hromadí velké množství logů a znepříjemňuje tak vyhledávání .invested souborů, je zde možnost přesměrovat logování do nějaké podsložky. Do souboru logback.xml je potřeba nadefinovat property HOME_ROBO (nebo ji nazvěte i jinak) a následně ji uvést do cesty logu:
+Pokud se vám ve složce, kde máte _RoboZonky_, hromadí velké množství logů, je zde možnost přesměrovat logování do nějaké podsložky. Do souboru `logback.xml` je potřeba nadefinovat property `HOME_ROBO` (nebo ji nazvěte i jinak) a následně ji uvést do cesty logu:
 
 ``<configuration>``
 
