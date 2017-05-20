@@ -14,4 +14,4 @@ Speciálním případem pak jsou proměnné pro [JMX](https://github.com/triceo/
 
 Proměnné, jejichž název začíná na `robozonky`, stačí uvést do souboru `robozonky.properties` - cesta k tomuto souboru musí být uložena v proměnné `robozonky.properties.file` způsobem výše popsaným.
 
-Seznam proměnných, které je možné takto použít, je uložen [ve zdrojovém kódu](https://github.com/triceo/robozonky/blob/master/robozonky-api/src/main/java/com/github/triceo/robozonky/internal/api/Settings.java#L40).
+Seznam proměnných, které je možné takto použít, je z větší části uložen [ve zdrojovém kódu](https://github.com/triceo/robozonky/blob/master/robozonky-api/src/main/java/com/github/triceo/robozonky/internal/api/Settings.java#L40).
