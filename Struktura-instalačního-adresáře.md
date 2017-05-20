@@ -14,4 +14,4 @@ Tyto soubory je za určitých okolností možné editovat, instalátor ale všec
 
 ## .properties soubory
 
-Obecná struktura `.properties` souboru [vypadá takto](https://en.wikipedia.org/wiki/.properties). Tento formát používá _RoboZonky_ pro mnoho konfiguračních souborů, mimo jiné pro strategie, e-maily a mnoho dalších.
+Obecná struktura `.properties` souboru [vypadá takto](https://en.wikipedia.org/wiki/.properties). Tento formát používá _RoboZonky_ pro mnoho konfiguračních souborů, mimo jiné pro strategie, e-maily a mnoho dalších. Přečtěte si [více o proměnných prostředí](https://github.com/triceo/robozonky/wiki/Kam-pat%C5%99%C3%AD-kter%C3%A9-properties%3F).
