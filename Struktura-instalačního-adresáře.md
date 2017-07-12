@@ -2,7 +2,7 @@ _RoboZonky_ má od verze 3.1.0 grafický instalátor. Instalací _RoboZonky_ zí
 
 * `run.bat` nebo `run.sh` - robot se spouští tímto souborem a žádným jiným.
 * `robozonky.cli` - soubor, který obsahuje parametry příkazové řádky pro _RoboZonky_.
-* `robozonky.keystore` - [zabezpečené úložiště](https://github.com/triceo/robozonky/wiki/RoboZonky-a-zabezpe%C4%8Den%C3%AD) pro hesla a další citlivé údaje.
+* `robozonky.keystore` - zabezpečené úložiště pro hesla a další citlivé údaje.
 * `robozonky.properties` a `management.properties` - soubory, které obsahují [proměnné prostředí](https://github.com/triceo/robozonky/wiki/Struktura-instala%C4%8Dn%C3%ADho-adres%C3%A1%C5%99e) pro nastavení _RoboZonky_.
 
 Tyto soubory je za určitých okolností možné editovat, instalátor ale všechny běžné věci udělá za vás. Kromě toho za běhu _RoboZonky_ mohou vznikat následující soubory. Jejich ztrátu nebo poškození robot bez potíží přežije. Za běhu robota mohou v instalačním adresáři vzniknout následující soubory:
