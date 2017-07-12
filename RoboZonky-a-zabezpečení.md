@@ -10,21 +10,17 @@ Prosté, ale někomu by mohlo vadit, že heslo v tomto případě není vůbec s
 
 ## Zabezpečené úložiště
 
-Při každém spuštění tak, jako je to uvedeno výše, _RoboZonky_ vytvoří v pracovním adresáři soubor `robozonky.keystore`. V něm jsou zašifrovány vaše přihlašovací údaje, tj. uživatelské jméno a heslo. Odteď můžete _RoboZonky_ spouštět takto:
+Instalátor však kromě toho vytvoří v pracovním adresáři soubor `robozonky.keystore`. V něm jsou zašifrovány vaše přihlašovací údaje, tj. uživatelské jméno a heslo. Pak můžete _RoboZonky_ spouštět takto:
 
     robozonky.bat -g robozonky.keystore -p "HESLO" daemon -s [strategie]
 
-Jistě jste si ale všimli, že to není žádná velká změna - vaše heslo do Zonky musíte pořád zadat na příkazové řádce, protože zabezpečené úložiště je jím chráněno. Dalším krokem tedy je změnit heslo k úložišti následujícím příkazem:
+Přejete-li si změnit heslo k úložišti, můžete tak učinit následujícím příkazem:
 
     keytool -storepasswd -keystore robozonky.keystore -storetype jceks
 
 Ten se vás zeptá na staré heslo a dvakrát na nové. Řekněme, že jste si zvolili heslo `N0VEHESL0`. Poté, co je zadáte a potvrdíte, už můžete _RoboZonky_ spouštět takhle:
 
     robozonky.bat -g robozonky.keystore -p "N0VEHESL0" daemon -s [strategie]
-
-Výsledkem je, že na příkazové řádce ještě pořád musíte zadávat heslo, ale už to není heslo přímo do Zonky. Pokud se vám tedy stane, že vám tohle nové heslo někde vyklouzne, potenciální útočník to nebude mít tak jednoduché. 
-
-Na závěr ještě doporučuji přejmenovat soubor `robozonky.keystore` na něco jiného.
 
 ## Trvalé přihlášení
 
