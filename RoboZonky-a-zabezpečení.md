@@ -10,7 +10,7 @@ Prosté, ale někomu by mohlo vadit, že heslo v tomto případě není vůbec s
 
 ## Zabezpečené úložiště
 
-Instalátor však kromě toho vytvoří v pracovním adresáři soubor `robozonky.keystore`. V něm jsou zašifrovány vaše přihlašovací údaje, tj. uživatelské jméno a heslo. Pak můžete _RoboZonky_ spouštět takto:
+Instalátor _RoboZonky_ vytvoří v pracovním adresáři soubor `robozonky.keystore`. V něm jsou zašifrovány vaše přihlašovací údaje, tj. uživatelské jméno a heslo. Pak můžete _RoboZonky_ spouštět takto:
 
     robozonky.bat -g robozonky.keystore -p "HESLO" daemon -s [strategie]
 
