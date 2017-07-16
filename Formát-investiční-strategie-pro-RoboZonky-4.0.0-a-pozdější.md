@@ -20,7 +20,7 @@ Pro uživatele, kteří chtějí svého robota mít plně pod kontrolou, už str
 
     # Testovací strategie pro RoboZonky
     # =================================
-    # První tři sekce se vztahují na všechny investice s výjimkou těch, které odpovídají pravidlům ve čtvrté sekci.
+    # První tři sekce se vztahují na všechny úvěry s výjimkou těch, které odpovídají pravidlům ve čtvrté sekci.
     # Řádky začínající na '#' jsou vysvětlující komentáře a nejsou povinné. Strategie bude fungovat i bez nich.
 
     # Povinná sekce.
