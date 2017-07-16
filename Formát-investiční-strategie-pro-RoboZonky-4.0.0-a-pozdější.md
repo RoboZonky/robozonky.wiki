@@ -82,3 +82,9 @@ Pro uživatele, kteří chtějí svého robota mít plně pod kontrolou, už str
     # Z filtrů lze dělat i výjimky. Pravidla v závorce se vztahují k předcházejícímu filtru.
     Ignorovat úvěr, kde: kraj klienta je Ústecký nebo Moravskoslezský; délka přesahuje 36 měsíců.
     (Ale ne když: rating je lepší než A++.)
+
+## Původní formát strategie
+
+[Původní formát strategie](https://github.com/triceo/robozonky/wiki/Jak-vypad%C3%A1-investi%C4%8Dn%C3%AD-strategie) je i nadále podporován, nicméně může být v budoucnu bez varování odstraněn. Tento formát neobsahuje podporu pro čtění příběhu a nebude obsahovat ani nastavení sekundárního trhu - je tedy v porovnání s novým formátem jen velmi omezený.
+
+Doporučujeme přejít na formát výše popsaný, který bude podporován na věky věků.
