@@ -12,7 +12,7 @@ Uživatelům, kteří s robotem nechtějí trávit mnoho času, stačí do soubo
 
 `Robot má udržovat balancované portfolio.`
 
-Robot v takovém případě bude vaše peníze investovat tak, aby udržel vybranou strukturu portfolia. (Místo `balancované` můžete napsat ještě `konzervativní` nebo `progresivní` - viz [definice typů portfolií](https://zonky.cz/otazky-a-odpovedi-investor#odpoved16).) Robot nebude brát ohledy na žádné atributy příběhu, ani na žádné informace o klientovi - bude ho zkrátka zajímat jedině podíl úvěrů s daným ratingem na celkovém portfoliu.
+Robot v takovém případě bude vaše peníze investovat tak, aby udržel vybranou strukturu portfolia. (Místo `balancované` můžete napsat ještě `konzervativní` nebo `progresivní` - viz [definice typů portfolií](https://zonky.cz/otazky-a-odpovedi-investor#odpoved16).) Robot nebude brát ohledy na žádné atributy příběhu ani na žádné informace o klientovi - bude ho zkrátka zajímat jedině podíl úvěrů s daným ratingem na celkovém portfoliu.
 
 ## Komplexní nastavení strategie
 
