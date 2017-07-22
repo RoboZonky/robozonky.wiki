@@ -38,4 +38,4 @@ K dispozici je [ukázková konfigurace](https://gist.githubusercontent.com/trice
 
 ### Zastaralé souborové notifikace
 
-_RoboZonky_ verze 3.1.0 a starší vytvářel soubory, kterými "informoval" o některých událostech - třeba o nově zainvestované půjčce. Tyto notifikace byly plně nahrazeny e-maily a ve verzi 3.2.0 byly vypnuty. Stále je ale možné je zapnout. Vytvořte konfigurační soubor ([vypadá třeba takto](https://github.com/triceo/robozonky/blob/master/robozonky-notifications/src/test/resources/com/github/triceo/robozonky/notifications/files/notifications-enabled.cfg)) a jeho umístění zadejte do systémové proměnné `robozonky.notifications.files.config.file`.
+_RoboZonky_ verze 3.1.0 a starší vytvářel soubory, kterými "informoval" o některých událostech - třeba o nově zainvestované půjčce. Tyto notifikace byly plně nahrazeny e-maily a ve verzi 3.2.0 byly vypnuty. Verze 4.0.0 je definitivně odstranila.
