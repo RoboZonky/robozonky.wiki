@@ -70,9 +70,10 @@ Pro uživatele, kteří chtějí svého robota mít plně pod kontrolou, už str
     # Stručně prozkoumat lze i příběh. Mimo "velmi krátký" i "kratší než průměrný", "průměrně dlouhý", "delší než průměrný".
     Ignorovat úvěr, kde: příběh je velmi krátký.
 
-    # Výše a délka úvěru je určena intervalem.
+    # Úrok, výše a délka úvěru jsou určeny intervalem.
     Ignorovat úvěr, kde: délka nedosahuje 36 měsíců.
     Ignorovat úvěr, kde: délka je 20 až 40 měsíců.
+    Ignorovat úvěr, kde: úrok je 9,99 až 19,99 % p.a.
     Ignorovat úvěr, kde: výše je 100000 až 150000 Kč.
     Ignorovat úvěr, kde: výše přesahuje 200000 Kč.
 
