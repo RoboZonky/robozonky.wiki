@@ -49,9 +49,11 @@ Grafický instalátor (viz výše) automaticky nastavuje _RoboZonky_ do režimu 
 
 #### "Starý" _RoboZonky_ 
 
-_RoboZonky_ 2 a starší neznal režim "démon". Místo toho bylo nutné robota pro každou kontrolu tržiště znovu spustit. To je možné i nadále, pokud robota spustíte takto:
+_RoboZonky_ 2 a starší neznal režim "démon". Místo toho bylo nutné robota pro každou kontrolu tržiště znovu spustit. Ve verzi 3 je to stále možné, spustíte-li robota takhle:
 
     robozonky.bat -u "jmeno" -p "heslo" single -s "strategie"
+
+Ve verzi 4.0.0 a pozdějších už tato možnost zcela chybí.
 
 ### Systémové služby
 
