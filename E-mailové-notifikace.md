@@ -28,6 +28,15 @@ Dále může obsahovat třeba tyto řádky:
 * `balanceTracker.targetBalance = 1000`; přejete-li si dostávat notifikace o zůstatku Zonky účtu, takto nastavíte hranici zůstatku, po jejímž překročení bude odeslán e-mail.
 * `balanceTracker.minimumBalance = 200`; takto nastavíte hranici, pod kterou klesne-li zůstatek Zonky účtu, _RoboZonky_ vám pošle e-mail.
 
+Od verze _RoboZonky 4.0.0_ umí robot notifikovat o půjčkách po splatnosti a doby prodlení. V tomto případě se jedná o funkci, která na webu Zonky zcela chybí! Nastavit lze takto:
+
+* `loanDelinquent10DaysOrMore.enabled = true`; povolí zaslání e-mailu, pokud je půjčka 10 dní v prodlení.
+* `loanDelinquent30DaysOrMore.enabled = true`; povolí zaslání e-mailu, pokud je půjčka 30 dní v prodlení.
+* `loanDelinquent60DaysOrMore.enabled = true`; povolí zaslání e-mailu, pokud je půjčka 60 dní v prodlení.
+* `loanDelinquent90DaysOrMore.enabled = true`; povolí zaslání e-mailu, pokud je půjčka 90 dní v prodlení. Za běžných okolností lze v takovém případě očekávat zesplatnění.
+* `loanNoLongerDelinquent.enabled = true`; povolí zaslání e-mailu, pokud půjčka nově není v prodlení.
+* `loanNowDelinquent.enabled = true`; povolí zaslání e-mailu okamžitě poté, co se půjčka dostane do prodlení. Nedoporučujeme.
+
 ### Zabránění spamování
 
 Někdy se může stát, že se v _RoboZonky_ stane hodně věcí najednou, a robot tak bude odesílat hodně e-mailů. Přejete si zabránit tomu, aby vás robot "spamoval", omezte maximální možný počet e-mailů odeslaných za hodinu. Řádek `maxHourlyEmails = 20` omezí počet e-mailů odeslaných za 1 hodinu na 20. Omezení můžete aplikovat i pro konkétní druh e-mailu, tedy třeba přidáním řádku `investmentRejected.maxHourlyEmails = 10`.
