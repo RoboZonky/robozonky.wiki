@@ -8,7 +8,7 @@ V konfiguračním souboru je řádek, kde stojí napsáno `<appender-ref ref="FI
 
 ## Jak snížit množství logovaných informací
 
-Přijde-li vám, že toho _RoboZonky_ do souborů ukládá příliš, ani to není problém omezit. Na řádku, který říká `<root level="TRACE">` stačí nahradit slovo `TRACE` za `DEBUG` nebo (ještě úsporněji) `INFO`. Ani jedno z toho však nelze doporučit - pokud byste se někdy rozhodli hlásit v _RoboZonky_ nějakou chybu, bez dostatečně podrobného logu bude velmi těžké (ne-li nemožné) odhalit, co se stalo.
+Přijde-li vám, že toho _RoboZonky_ do souborů ukládá příliš, ani to není problém omezit. Na řádku, který říká `<root level="DEBUG">` stačí nahradit slovo `DEBUG` za `INFO`. Nelze to však doporučit - pokud byste se někdy rozhodli hlásit v _RoboZonky_ nějakou chybu, bez dostatečně podrobného logu bude velmi těžké (ne-li nemožné) odhalit, co se stalo.
 
 ## Jak změnit složku pro ukládání logovacích souborů
 
