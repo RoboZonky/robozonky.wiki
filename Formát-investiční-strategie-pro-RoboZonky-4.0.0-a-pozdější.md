@@ -84,6 +84,23 @@ Pro uživatele, kteří chtějí svého robota mít plně pod kontrolou, už str
     Ignorovat úvěr, kde: kraj klienta je Ústecký nebo Moravskoslezský; délka přesahuje 36 měsíců.
     (Ale ne když: rating je lepší než A++.)
 
+    # Náhradou slova "úvěr" za "participaci" se filtr bude vztahovat na sekundární trh namísto primárního.
+    # Ve filtrech pro sekundární trh se nelze dotazovat na zbývající výši úvěru.
+    # Délka úvěru je v případě sekundárního trhu ta právě zbývající, nikoliv původní v době uzavření smlouvy.
+    Ignorovat participaci, kde: délka přesahuje 36 měsíců.
+
+    # Náhradou slova "úvěr" nebo "participaci" za "vše" se bude filtr vztahovat shodně na primární i sekundární trh.
+    # Většina filtrů lze tedy napsat tak, aby platila zároveň pro primární i sekundární trh.
+    Ignorovat vše, kde: délka přesahuje 36 měsíců.
+
+    # Volitelná sekce.
+    # Jednotlivé řádky představují vzájemně nezávislé filtry.
+    # Participace bude prodána, odpovídá-li alespoň jednomu filtru.
+    # Pravidla pro filtry jsou stejná, jako v předchozí sekci.
+    - Prodej participací
+
+    Prodat participaci, kde: délka přesahuje 36 měsíců.
+
 ## Původní formát strategie
 
 [Původní formát strategie](https://github.com/triceo/robozonky/wiki/Jak-vypad%C3%A1-investi%C4%8Dn%C3%AD-strategie) je i nadále podporován, nicméně může být v budoucnu bez varování odstraněn. Tento formát neobsahuje podporu pro čtění příběhu a nebude obsahovat ani nastavení sekundárního trhu - je tedy v porovnání s novým formátem jen velmi omezený.
