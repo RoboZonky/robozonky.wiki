@@ -1,8 +1,24 @@
 _RoboZonky_ 4.0.0 přináší nový, vylepšený formát investiční strategie. Strategie je nově v češtině a používá celé věty, měla by teda být uživatelům robota blíže. Kromě toho přináší rozšířené možnosti filtrování půjček podle údajů o klientech a příběhu.
 
-Abyste nemuseli trávit čas studováním přesného formátu strategie, můžete použít 
+Abyste nemuseli trávit čas studováním přesného formátu strategie, můžete použít náš grafický konfigurační nástroj. Pro plné pochopení všech možností strategie doporučujeme přečíst ještě následující sekci o filtrování.
 
-## Technické detaily
+## Filtrování
+
+Filtry jsou volitelná součást strategie, která umožňuje robotu vyhýbat se konkrétním úvěrům a participacím. Pokud se např. chcete vyhnout úvěrům pro důchodce z Ústeckého kraje, potřebujete filtr.
+
+Filtr sestává z jedné a více podmínek - např. "klient je důchodce" nebo "kraj klienta je Ústecký". Pro to, aby se filtr zapnul, musí být splněny všechny podmínky zároveň. V našem případě tedy, je-li klient z Ústí a zároveň je důchodcem, bude robot takový úvěr ignorovat.
+
+Ignorován bude každý úvěr nebo participace, odpovídající alespoň jednomu filtru.
+
+### Výjimky z filtrů
+
+Jako součást filtru můžete (a nemusíte) uvést sadu podmínek, které určují, kdy se filtr nemá aplikovat. Následující filtr např. hovoří sám za sebe:
+
+`Ignorovat úvěr, kde: klient je důchodce. (Ale ne když: kraj klienta je Ústecký.)`
+
+## Specifikace strategie
+
+Běžný uživatel vše v této kapitole nepotřebuje znát. Použijte grafický konfigurační nástroj.
 
 ### Formát strategie
 
