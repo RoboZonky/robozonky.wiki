@@ -1,10 +1,12 @@
+**Pozor! Toto nastavení strategie je zastaralé. [Nastavte si, prosím, strategii správně.](https://github.com/RoboZonky/robozonky/wiki/Jak-vypad%C3%A1-investi%C4%8Dn%C3%AD-strategie).**
+
 ## Investiční strategie
 
 Investiční strategie je soubor, ve kterém _RoboZonky_ řeknete, jaké složení investičního portfolia má mít za cíl. Na
 ukázku má RoboZonky zabudované tři investiční strategie:
-[vyváženou](https://github.com/triceo/robozonky/blob/master/robozonky-app/src/main/assembly/resources/examples/strategies/robozonky-balanced.cfg),
-[konzervativní](https://github.com/triceo/robozonky/blob/master/robozonky-app/src/main/assembly/resources/examples/strategies/robozonky-conservative.cfg) a
-[dynamickou](https://github.com/triceo/robozonky/blob/master/robozonky-app/src/main/assembly/resources/examples/strategies/robozonky-dynamic.cfg). My si teď popíšeme
+[vyváženou](https://github.com/triceo/robozonky/blob/3.3.x/robozonky-app/src/main/assembly/resources/examples/strategies/robozonky-balanced.cfg),
+[konzervativní](https://github.com/triceo/robozonky/blob/3.3.x/robozonky-app/src/main/assembly/resources/examples/strategies/robozonky-conservative.cfg) a
+[dynamickou](https://github.com/triceo/robozonky/blob/3.3.x/robozonky-app/src/main/assembly/resources/examples/strategies/robozonky-dynamic.cfg). My si teď popíšeme
 podrobněji tu dynamickou, jejíž pochopení by vám mělo umožnit napsat vlastní strategii přesně podle vašeho gusta.
 
 ### Cílový podíl ratingu na penězích ve hře
@@ -76,9 +78,4 @@ Ve verzi 1.3.0 také přibyla možnost nastavit si strategii tak, aby investoval
 
 Zároveň je možné určit, že _RoboZonky_ přestane investovat v okamžiku, kdy celkový počet peněz "ve hře" přesáhne určitou částku - zkrátka "investiční strop." `maximumInvestment = 100000` nastaví investiční strop na 100.000 Kč. Tato částka nerozlišuje mezi investicemi ručně, mobilem nebo robotem a její hodnotu na webu Zonky najdete pod názvem "ve hře".
 
-### Rozhodovací tabulky
-
-Od verze 1.3.0 umožňuje _RoboZonky_ definovat investiční strategii [Drools](http://drools.org/) rozhodovací tabulkou. Tato metoda je výrazně flexibilnější, ale také složitější na pochopení. Zvědaví čtenáři mohou [studovat manuál](https://docs.jboss.org/drools/release/6.4.0.Final/drools-docs/html_single/#d0e5549) a podívat se na [ukázku](https://github.com/triceo/robozonky/raw/master/robozonky-extensions/robozonky-strategy-rules/src/test/resources/com/github/triceo/robozonky/strategy/rules/ExampleStrategy.xlsx).
-
-A to je vše, vážení investoři! S takhle definovanou strategií už můžete pustit _RoboZonky_ na tržiště a vesele jej 
-nechat rozhodovat za vás. Hodně štěstí!
+A to je vše, vážení investoři! S takhle definovanou strategií už můžete pustit _RoboZonky_ na tržiště a vesele jej nechat rozhodovat za vás. Hodně štěstí!
