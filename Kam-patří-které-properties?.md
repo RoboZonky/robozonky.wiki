@@ -8,13 +8,13 @@ Z hlediska _RoboZonky_ rozlišujeme dva druhy proměnných prostředí. Jsou to 
 
 Tyto proměnné je potřeba zadat přímo při spouštění Javy na příkazový řádek, a to ve formátu `-Dpromenna=hodnota`. Mezi tyto proměnné patří např. cesta k souboru logování (`logback.configurationFile`).
 
-Speciálním případem pak jsou proměnné pro [JMX](https://github.com/triceo/robozonky/wiki/Vzd%C3%A1len%C3%BD-monitoring-a-spr%C3%A1va), které stačí uložit do souboru `management.properties`, je-li cesta k němu uložena v proměnné prostředí `com.sun.management.config.file`.
+Speciálním případem pak jsou proměnné pro [JMX](https://github.com/RoboZonky/robozonky/wiki/Vzd%C3%A1len%C3%BD-monitoring-a-spr%C3%A1va), které stačí uložit do souboru `management.properties`, je-li cesta k němu uložena v proměnné prostředí `com.sun.management.config.file`.
 
 ### Proměnné definované v _RoboZonky_
 
 Proměnné, jejichž název začíná na `robozonky`, stačí uvést do souboru `robozonky.properties` - cesta k tomuto souboru musí být uložena v proměnné `robozonky.properties.file` způsobem výše popsaným.
 
-Seznam proměnných, které je možné takto použít, je z větší části uložen [ve zdrojovém kódu](https://github.com/triceo/robozonky/blob/master/robozonky-api/src/main/java/com/github/triceo/robozonky/internal/api/Settings.java#L40).
+Seznam proměnných, které je možné takto použít, je z větší části uložen [ve zdrojovém kódu](https://github.com/RoboZonky/robozonky/blob/master/robozonky-api/src/main/java/com/github/robozonky/internal/api/Settings.java#L40).
 
 ## .properties soubory
 
