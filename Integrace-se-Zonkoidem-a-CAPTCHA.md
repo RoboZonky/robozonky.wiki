@@ -11,7 +11,7 @@ V tomto režimu _RoboZonky_ všechny půjčky z tržiště v zadaném ratingu, k
 
 Přejete-li si takové chování robota, proveďte následující:
 
-1. Přesvědčte se, že v investiční strategii máte pro každý příslušný rating položku `requireConfirmation` nastavenu na `false`.
+1. Přesvědčte se, že investiční strategii máte správně nastavenu pro každý příslušný rating.
 2. Pří [spouštění robota](https://github.com/triceo/robozonky/wiki/Jak-RoboZonky-spustit) nezapomeňte přidat na příkazovou řádku parametr `-x zonkoid:[KOD]`, kde `[KOD]` nahraďte kódem, který jste [získali v Zonkoidu](http://www.zonkoid.cz/#robozonky).
 
 ## Potvrzování půjček na mobilu
