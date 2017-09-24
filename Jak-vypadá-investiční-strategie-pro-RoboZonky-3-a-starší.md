@@ -1,4 +1,4 @@
-**Pozor! Toto nastavení strategie je zastaralé. [Nastavte si, prosím, strategii správně.](https://github.com/RoboZonky/robozonky/wiki/Jak-vypad%C3%A1-investi%C4%8Dn%C3%AD-strategie).**
+**Pozor! Toto nastavení strategie je zastaralé. [Nastavte si, prosím, strategii správně.](https://github.com/RoboZonky/robozonky/wiki/Jak-vypad%C3%A1-investi%C4%8Dn%C3%AD-strategie)**
 
 ## Investiční strategie
 
