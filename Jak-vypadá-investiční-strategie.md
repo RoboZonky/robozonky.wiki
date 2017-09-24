@@ -121,7 +121,7 @@ Pro uživatele, kteří chtějí svého robota mít plně pod kontrolou, už str
 
     Prodat participaci, kde: délka přesahuje 36 měsíců.
 
-### Původní formát strategie
+## Původní formát strategie
 
 [Původní formát strategie](https://github.com/RoboZonky/robozonky/wiki/Jak-vypad%C3%A1-investi%C4%8Dn%C3%AD-strategie-pro-RoboZonky-3-a-star%C5%A1%C3%AD) je i nadále podporován, nicméně může být v budoucnu bez varování odstraněn. Tento formát neobsahuje podporu pro čtení příběhu a nebude obsahovat ani nastavení sekundárního trhu - je tedy v porovnání s novým formátem jen velmi omezený.
 
