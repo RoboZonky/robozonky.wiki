@@ -14,15 +14,6 @@ Přejete-li si takové chování robota, proveďte následující:
 1. Přesvědčte se, že investiční strategii máte správně nastavenu pro každý příslušný rating.
 2. Pří [spouštění robota](https://github.com/triceo/robozonky/wiki/Jak-RoboZonky-spustit) nezapomeňte přidat na příkazovou řádku parametr `-x zonkoid:[KOD]`, kde `[KOD]` nahraďte kódem, který jste [získali v Zonkoidu](http://www.zonkoid.cz/#robozonky).
 
-## Potvrzování půjček na mobilu
-
-V tomto režimu _RoboZonky_ úplně všechny půjčky z tržiště v zadaném ratingu pošle do aplikace [Zonkoid](http://www.zonkoid.cz/), která vás na ně upozorní. Dostanete možnost do této půjčky zainvestovat. _RoboZonky_ nebude nikdy do žádné takové půjčky sám investovat.
-
-Přejete-li si takové chování robota, proveďte následující:
-
-1. Přesvědčte se, že v investiční strategii máte pro každý příslušný rating položku `requireConfirmation` nastavenu na `true`.
-2. Pří [spouštění robota](https://github.com/triceo/robozonky/wiki/Jak-RoboZonky-spustit) nezapomeňte přidat na příkazovou řádku parametr `-x zonkoid:[KOD]`, kde `[KOD]` nahraďte kódem, který jste [získali v Zonkoidu](http://www.zonkoid.cz/#robozonky).
-
 ## Co mít na paměti
 
 Díky této vlastnosti dostáváte příležitost investovat i do půjček, které jsou chráněné CAPTCHA. To ale znamená, že musíte být u svého mobilního telefonu, připraveni otevřít Zonkoid. Pokud svou příležitost propásnete, investice na vás na tržišti nepočká - lukrativní půjčky jsou ostatními rychlými investory často zcela zainvestovány během desítek vteřin.
