@@ -3,11 +3,7 @@ Od verze 2.0.0 _RoboZonky_ umožňuje integraci s mobilní aplikací [Zonkoid](h
 * posílat půjčky chráněné CAPTCHOU do mobilu, tam CAPTCHA vyplnit a investovat,
 * nebo posílat do mobilu i nechráněné půjčky, a tam ručně investice potvrzovat.
 
-Nyní vysvětlíme, jak obě možnosti nastavit.
-
-## Vyplnění CAPTCHA na mobilu
-
-V tomto režimu _RoboZonky_ všechny půjčky z tržiště v zadaném ratingu, které vyžadují vyplnění CAPTCHA, pošle do aplikace [Zonkoid](http://www.zonkoid.cz/). Ta vás na ně upozorní a dostanete možnost do této půjčky zainvestovat. Pokud se pro to rozhodnete, budete muset na mobilu vyplnit CAPTCHA. Pokud mezitím CAPTCHA vyprší, _RoboZonky_ může do investice zainvestovat i sám, bez vašeho potvrzení.
+_RoboZonky_ umí všechny půjčky z tržiště v zadaném ratingu poslat do aplikace [Zonkoid](http://www.zonkoid.cz/). Ta vás na ně upozorní a dostanete možnost do této půjčky zainvestovat. Pokud se pro to rozhodnete, budete možná muset na mobilu vyplnit CAPTCHA. Pokud mezitím CAPTCHA vyprší, _RoboZonky_ může do investice zainvestovat i sám, bez vašeho potvrzení.
 
 Přejete-li si takové chování robota, proveďte následující:
 
