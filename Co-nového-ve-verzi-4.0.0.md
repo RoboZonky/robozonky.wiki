@@ -1,0 +1,3 @@
+_RoboZonky 4.0.0_, vydán 30. září 2017, je první verzí robota s podporou pro sekundární trh (nákup i prodej). Za tímto účelem přináší zbrusu [nový formát strategie](https://github.com/RoboZonky/robozonky/wiki/Jak-vypad%C3%A1-investi%C4%8Dn%C3%AD-strategie), pro který je dostupný také [webový konfigurátor](https://robozonky.github.io/robozonky/konfigurace-strategie/). Kromě toho robot přináší i spoustu drobných vylepšení, jako např. e-mailové notifikace o opožděných splátkách.
+
+Tato verze robota odstraňuje mnoho málo používaných funkcí a některá stará API. Všem uživatelům proto doporučujeme novou, čistou instalaci - předchozí instalace velmi pravděpodobně nebudou fungovat zcela správně.
