@@ -1,4 +1,4 @@
-**Od verze _RoboZonky 4.0.2_ (a pozdějších) lze na Zonky investovat do všech ratingů bez omezení, vyplnění CAPTCHA již není vyžadováno. Tento článek tedy již není aktuální a je zde uchován pouze pro případ, že by se CAPTCHA někdy vrátila.**
+**S _RoboZonky 4.0.2_ a pozdějšími lze na Zonky investovat do všech ratingů bez omezení, vyplnění CAPTCHA již není vyžadováno. Tento článek tedy již není aktuální a je zde uchován pouze pro případ, že by se CAPTCHA někdy vrátila.**
 
 ***
 
