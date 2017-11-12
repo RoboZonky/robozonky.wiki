@@ -18,7 +18,7 @@ Dovolíme si také upozornit na následující novinky v e-mailových notifikac�
 * _RoboZonky_ nově umí notifikovat zesplatněné půjčky.
 * Notifikace o návratu půjčky ke standardnímu splátkovému kalendáři už nebude odesílána, pokud předtím neodešla notifikace o prodlení.
 
-# Změny v instalátoru
+### Změny v instalátoru
 
 Jako poslední významnou změnu je nutné uvést, že instalátor již negeneruje soubory `run.bat` resp. `run.sh` - místo toho se nové spouštěcí soubory jmenují `robozonky-exec.bat` resp. `robozonky-exec.sh`. K této změně došlo, aby v seznamu procesů vašeho operačního systému nově bylo slovo "robozonky" vidět hned na začátku, a proces robota tedy šlo jednoduše identifikovat.
 
