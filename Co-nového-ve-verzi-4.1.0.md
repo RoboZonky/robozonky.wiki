@@ -22,4 +22,4 @@ Dovolíme si také upozornit na následující novinky v e-mailových notifikac�
 
 Jako poslední významnou změnu je nutné uvést, že instalátor již negeneruje soubory `run.bat` resp. `run.sh` - místo toho se nové spouštěcí soubory jmenují `robozonky-exec.bat` resp. `robozonky-exec.sh`. K této změně došlo, aby v seznamu procesů vašeho operačního systému nově bylo slovo "robozonky" vidět hned na začátku, a proces robota tedy šlo jednoduše identifikovat.
 
-Uživatelům Linuxu pak instalátor trochu zjednoduší nastavení _RoboZonky_ jako systémové služby. Při instalaci na Linuxu instalátor nově generuje soubory `robozonky-systemd.service` a `robozonky-upstart.conf` pro [systemd](https://www.freedesktop.org/wiki/Software/systemd/) resp. [Upstart](http://upstart.ubuntu.com/).
+Uživatelům Linuxu pak instalátor trochu zjednoduší nastavení _RoboZonky_ jako systémové služby. Při instalaci na Linuxu instalátor nově generuje soubory `robozonky-systemd.service` pro [systemd](https://www.freedesktop.org/wiki/Software/systemd/) a `robozonky-upstart.conf` pro [Upstart](http://upstart.ubuntu.com/).
