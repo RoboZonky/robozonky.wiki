@@ -57,6 +57,4 @@ Ve verzi 4.0.0 a pozdějších už tato možnost zcela chybí.
 
 ### Systémové služby
 
-Pro uživatele Linuxu máme ukázkovou konfiguraci _RoboZonky_ jako systémové služby ve [Fedoře](https://github.com/triceo/robozonky/blob/master/robozonky-app/src/main/assembly/resources/examples/services/robozonky-systemd.service) a v [Debianu](https://github.com/triceo/robozonky/blob/master/robozonky-app/src/main/assembly/resources/examples/services/robozonky-upstart.conf) (Ubuntu, Synology, ...). Před použitím na svém konkrétním systému, prosím, upravte podle svých potřeb.
-
-Pro uživatele Windows nemáme v tomto ohledu nic, ale oceníme, pokud se v této problematice někdo z vás vyzná a _RoboZonky_ to naučí.
+Od verze _RoboZonky 4.1.0_ nově instalátor na Linuxu generuje konfiguraci pro _systemd_ a _Upstart_. Pro uživatele Windows nemáme v tomto ohledu nic, ale oceníme, pokud se v této problematice někdo z vás vyzná a _RoboZonky_ to naučí.
