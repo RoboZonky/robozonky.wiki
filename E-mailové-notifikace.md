@@ -22,8 +22,9 @@ Od verze _RoboZonky 4.0.0_ umí robot notifikovat o půjčkách po splatnosti a 
 * `loanDelinquent10DaysOrMore.enabled = true`; povolí zaslání e-mailu, pokud je půjčka 10 dní v prodlení.
 * `loanDelinquent30DaysOrMore.enabled = true`; povolí zaslání e-mailu, pokud je půjčka 30 dní v prodlení.
 * `loanDelinquent60DaysOrMore.enabled = true`; povolí zaslání e-mailu, pokud je půjčka 60 dní v prodlení.
-* `loanDelinquent90DaysOrMore.enabled = true`; povolí zaslání e-mailu, pokud je půjčka 90 dní v prodlení. Za běžných okolností lze v takovém případě očekávat zesplatnění.
+* `loanDelinquent90DaysOrMore.enabled = true`; povolí zaslání e-mailu, pokud je půjčka 90 dní v prodlení. To fakticky znamená selhání půjčky, i když to tak Zonky může formálně označit až později.
 * `loanNoLongerDelinquent.enabled = true`; povolí zaslání e-mailu, pokud půjčka nově není v prodlení.
+* `loanDefaulted.enabled = true`; povolí zaslání e-mailu okamžitě poté, co se půjčka formálně dostane do selhání. Nedoporučujeme.
 * `loanNowDelinquent.enabled = true`; povolí zaslání e-mailu okamžitě poté, co se půjčka dostane do prodlení. Nedoporučujeme.
 
 ### Zabránění spamování
