@@ -49,7 +49,7 @@ Instalátor to dělá právě tak, což mu umožňuje použít konfigurační so
 
 ### Ukázková konfigurace
 
-K dispozici je [ukázková konfigurace](https://gist.githubusercontent.com/triceo/5d2ea7f1f96a5b2d47dacad7baab8747/raw/robozonky-notifications.cfg). E-maily budou v češtině a nebudou obsahovat HTML ani přílohy. 
+K dispozici je [ukázková konfigurace](https://gist.githubusercontent.com/triceo/5d2ea7f1f96a5b2d47dacad7baab8747/raw/robozonky-notifications.cfg). E-maily budou v češtině a nebudou obsahovat HTML ani přílohy. K dispozici je i [kompletní přehled všech existujících nastavení](https://github.com/RoboZonky/robozonky/blob/master/robozonky-notifications/src/test/resources/com/github/robozonky/notifications/email/notifications-enabled.cfg) bez dalšího vysvětlení.
 
 ### Zastaralé souborové notifikace
 
