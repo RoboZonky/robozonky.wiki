@@ -29,7 +29,7 @@ Od verze _RoboZonky 4.0.0_ umí robot notifikovat o půjčkách po splatnosti a 
 
 ### Zabránění spamování
 
-Někdy se může stát, že se v _RoboZonky_ stane hodně věcí najednou, a robot tak bude odesílat hodně e-mailů. Přejete si zabránit tomu, aby vás robot "spamoval", omezte maximální možný počet e-mailů odeslaných za hodinu. Řádek `maxHourlyEmails = 20` omezí počet e-mailů odeslaných za 1 hodinu na 20. Omezení můžete aplikovat i pro konkétní druh e-mailu, tedy třeba přidáním řádku `investmentRejected.maxHourlyEmails = 10`.
+Někdy se může stát, že se v _RoboZonky_ stane hodně věcí najednou, a robot tak bude odesílat hodně e-mailů. Přejete-li si zabránit tomu, aby vás robot "spamoval", omezte maximální možný počet e-mailů odeslaných za hodinu. Řádek `maxHourlyEmails = 20` omezí počet e-mailů odeslaných za 1 hodinu na 20. Omezení můžete aplikovat i pro konkétní druh e-mailu, tedy třeba přidáním řádku `investmentRejected.maxHourlyEmails = 10`.
 
 ### Změna názvu souboru s konfigurací
 
