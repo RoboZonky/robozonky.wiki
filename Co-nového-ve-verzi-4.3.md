@@ -4,6 +4,7 @@ _RoboZonky 4.3.0_, vydán 28. ledna 2018, přináší celou řadu vylepšení a 
 * Některé e-mailové notifikace také vyčíslují dosažený nebo dosažitelný výnos z investic.
 * _RoboZonky_ nově umí notifikovat splacené půjčky.
 * Strategie umožňuje nastavit datum odchodu ze Zonky. Robot udělá vše proto, aby k takovému datu rozprodal portfolio.
+* _RoboZonky_ nebude tolik jako dosud spamovat v chybových stavech.
 
 Všem uživatelům doporučujeme na novou verzi přejít, a to ideálně za použití instalátoru.
 
