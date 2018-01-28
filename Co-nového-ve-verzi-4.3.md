@@ -1,4 +1,4 @@
-_RoboZonky 4.3.0_, vydán 28. ledna 2018, přináší celou řadu vylepšení a oprav chyb. Mezi významené novinky patří:
+_RoboZonky 4.3.0_, vydán 28. ledna 2018, přináší celou řadu vylepšení a oprav chyb. Mezi významné novinky patří:
 
 * E-mailové notifikace nově obsahují více informací o půjčce, třeba kraj a zdroj příjmů klienta.
 * Některé e-mailové notifikace také vyčíslují dosažený nebo dosažitelný výnos z investic.
