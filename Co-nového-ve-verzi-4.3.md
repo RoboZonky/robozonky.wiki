@@ -14,16 +14,16 @@ V této verzi robota došlo pod pokličkou k několika změnám. Tyto změny jso
 
 ### [WARN] RoboZonky is now fault tolerant by default and cannot be configured otherwise.
 
-Vidíte-li v logu tuto zprávu, odstraňte ze souboru `robozonky.cli` přepínač `-t`. _RoboZonky_ 4.4.0 se s tímto přepínačem již nespustí.
+Vidíte-li v logu tuto zprávu, odstraňte ze souboru `robozonky.cli` přepínač `-t`. _RoboZonky_ je nově k chybám tolerantní sám od sebe a tento přepínač nemá žádný efekt. _RoboZonky_ 4.4.0 se s tímto přepínačem již nespustí.
 
 ### [WARN] RoboZonky will soon stop supporting Zotify marketplace cache, instead using Zonky directly.
 
-Vidíte-li v logu tuto zprávu, odstraňte ze souboru `robozonky.cli` přepínač `-m`. _RoboZonky_ 4.4.0 se s tímto přepínačem již nespustí.
+_RoboZonky_ 4.3.0 se připravuje na přesun ze Zotify cache tržiště přímo ke zdroji na Zonky. Vidíte-li v logu tuto zprávu, odstraňte ze souboru `robozonky.cli` přepínač `-m`. _RoboZonky_ 4.4.0 se s tímto přepínačem již nespustí.
 
 ### [WARN] c.g.r.s.n.NaturalLanguageStrategyParser Marketplace filters are missing without excuse.
 
-Vidíte-li v logu tuto zprávu, přidejte na konec souboru s investiční strategií řádek `Investovat do všech půjček a participací.` Vaše strategie díky tomu bude mnohem přesněji vystihovat skutečné chování robota.
+Vidíte-li v logu tuto zprávu, přidejte na konec souboru s investiční strategií řádek `Investovat do všech půjček a participací.` nebo přidejte nějaké filtry. Vaše strategie díky tomu bude mnohem přesněji vystihovat skutečné chování robota.
 
 ### [WARN] c.g.r.s.n.NaturalLanguageStrategyParser Sell filters are missing without excuse.
 
-Vidíte-li v logu tuto zprávu, přidejte na konec souboru s investiční strategií řádek `Prodej participací zakázán.` Vaše strategie díky tomu bude mnohem přesněji vystihovat skutečné chování robota.
+Vidíte-li v logu tuto zprávu, přidejte na konec souboru s investiční strategií řádek `Prodej participací zakázán.` nebo přidejte nějaká prodejní pravidla. Vaše strategie díky tomu bude mnohem přesněji vystihovat skutečné chování robota.
