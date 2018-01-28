@@ -20,10 +20,10 @@ Vidíte-li v logu tuto zprávu, odstraňte ze souboru `robozonky.cli` přepína�
 
 _RoboZonky_ 4.3.0 se připravuje na přesun ze Zotify cache tržiště přímo ke zdroji na Zonky. Vidíte-li v logu tuto zprávu, odstraňte ze souboru `robozonky.cli` přepínač `-m`. _RoboZonky_ 4.4.0 se s tímto přepínačem již nespustí.
 
-### [WARN] c.g.r.s.n.NaturalLanguageStrategyParser Marketplace filters are missing without excuse.
+### [WARN] Marketplace filters are missing without excuse.
 
 Vidíte-li v logu tuto zprávu, přidejte na konec souboru s investiční strategií řádek `Investovat do všech půjček a participací.` nebo přidejte nějaké filtry. Vaše strategie díky tomu bude mnohem přesněji vystihovat skutečné chování robota.
 
-### [WARN] c.g.r.s.n.NaturalLanguageStrategyParser Sell filters are missing without excuse.
+### [WARN] Sell filters are missing without excuse.
 
 Vidíte-li v logu tuto zprávu, přidejte na konec souboru s investiční strategií řádek `Prodej participací zakázán.` nebo přidejte nějaká prodejní pravidla. Vaše strategie díky tomu bude mnohem přesněji vystihovat skutečné chování robota.
