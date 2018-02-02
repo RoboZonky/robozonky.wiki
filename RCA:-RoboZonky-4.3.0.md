@@ -1,4 +1,4 @@
-Do _RoboZonky 4.3.0_ byla zavlečena chyba, která způsobila, že robot neinvestoval na primárním tržišti. Tato chyba byla identifikována několik dní po vydání, obratem opravena a po několikadenním testování byla oprava vydána prostřednictvím _RoboZonky 4.3.0_. Existující participace ani disponibilní zůstatek uživatelů nebyly v žádném okamžiku během celého incidentu v ohrožení.
+Do _RoboZonky 4.3.0_ byla zavlečena chyba, která způsobila, že robot neinvestoval na primárním tržišti. Tato chyba byla identifikována několik dní po vydání, uživatelé byli varováni. Chyba byla obratem opravena a po několikadenním testování byla oprava vydána prostřednictvím _RoboZonky 4.3.0_. Existující participace ani disponibilní zůstatek uživatelů nebyly v žádném okamžiku během celého incidentu v ohrožení.
 
 ## Příčina incidentu a zvolené řešení
 
