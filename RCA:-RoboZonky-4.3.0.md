@@ -23,7 +23,7 @@ V rámci řešení problému byla jednak přidána podpora pro chybějící dato
 
 ## Poučení
 
-Každé major resp. minor verzi musí předcházet veřejná fáze testování v podobě RC buildu.
+Tento problém nebyl odhalen automatizovanými testy, neboť chování Zonky API není testovatelné jinak, než přímými dotazy na toto API. Z hlediska návrhu testů se jedná o problém, neboť takové  testy potom mohou vykazovat nekonzistentní výsledky. Bude proto nutné věnovat před vydáním nové verze zvýšenou pozornost uživatelskému testování. Každé major resp. minor verzi musí předcházet veřejná fáze testování v podobě RC buildu.
 
 ## Poděkování
 
