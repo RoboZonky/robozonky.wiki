@@ -7,7 +7,7 @@ _RoboZonky 4.3.0_ změnil výchozí implementaci tržiště z původní Zotify c
 * Načítání celé historie Zonky platformy trvá velmi dlouho, jde o tisíce půjček. V některých situacích došla robotu paměť ještě před načtením celého tržiště.
 * Když už se tržiště podařilo načíst, některé staré půjčky (r. 2016) používaly nepodporované datový typy, v důsledku čehož robot selhal a vůbec se nedostal k investování.
 
-V rámci řešení problému byla jednak přidána podpora pro chybějící datové typy, druhak tržiště nyní načítá pouze půjčky, které ještě nejsou zainvestovány. Zároveň byly zlepšeny možnost diagnózy chování strategie.
+V rámci řešení problému byla jednak přidána podpora pro chybějící datové typy, druhak tržiště nyní načítá pouze půjčky, které ještě nejsou zainvestovány. Zároveň byly zlepšeny možnosti diagnózy chování strategie.
 
 ## Časová osa incidentu
 
