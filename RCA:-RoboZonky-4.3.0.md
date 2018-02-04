@@ -19,7 +19,7 @@ V rámci řešení problému byla jednak přidána podpora pro chybějící dato
 * 2018-01-31, ~18:30 - Založena a opravena [#208](https://github.com/RoboZonky/robozonky/issues/208).
 * 2018-01-31, ~20:30 - Opravená verze odeslána vybraným uživatelům k otestování.
 * 2018-02-01 - Přichází první náznaky, že problém je vyřešen.
-* 2018-02-03 - Bez dalších změn vydán _RoboZonky 4.3.3_, incident uzavřen.
+* 2018-02-03 - Vydán _RoboZonky 4.3.3_, incident uzavřen.
 
 ## Poučení
 
