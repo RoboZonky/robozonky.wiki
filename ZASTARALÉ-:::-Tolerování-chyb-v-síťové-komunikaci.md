@@ -1,3 +1,6 @@
+**S _RoboZonky_ 4.3.0 a pozdějšími již některé chyby tolerujeme běžně a toto chování nelze nijak nastavit. Tento článek tedy již není aktuální.**
+***
+
 Od verze 1.5.0 _RoboZonky_ umožňuje uživatelům upravit jeho chování tak, aby ignoroval některé chyby při práci se servery Zonky. Tato vlastnost byla implementována v důsledku [chyby 49](https://github.com/triceo/robozonky/issues/49) jako řešení problémů s výpadky Zonky.
 
 Dosud se _RoboZonky_ choval tak, že při každé chybě v síťové komunikaci okamžitě skončil s chybovým kódem. Uživatelům, kteří si nastavili své systémy tak, aby je o takové situaci upozorňoval, tedy v případě výpadků Zonky chodilo mnoho upozornění. Po povolení této funkce se chování _RoboZonky_ změní následovně:
