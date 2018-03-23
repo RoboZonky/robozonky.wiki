@@ -1,6 +1,11 @@
-_RoboZonky 4.4.0_, vydán 23. března 2018, obsahuje mnoho vylepšení a oprav chyb. Nově bude robot neaktivní, pokud nemáte dostatek prostředků v peněžence. E-mailové notifikace nyní obsahují informace o složení portfolia. Uživatele, kteří provozují více instancí robota, potěší možnost definovat pro robota přezdívku parametrem `-n` na příkazové řádce - robot, který odeslal e-mailovou notifikaci, se bude identifikovat touto přezdívkou.
+_RoboZonky 4.4.0_, vydán 23. března 2018, obsahuje kromě oprav chyb i mnoho vylepšení:
 
-Všem uživatelům doporučujeme aktualizovat.
+* Nově bude robot neaktivní, pokud nemáte dostatek prostředků v peněžence. 
+* E-mailové notifikace nyní obsahují informace o složení portfolia. 
+* Uživatele, kteří provozují více instancí robota, potěší možnost definovat pro robota přezdívku parametrem `-n` na příkazové řádce - robot, který odeslal e-mailovou notifikaci, se bude identifikovat touto přezdívkou.
+* Došlo ke snížení paměťové náročnosti robota
+
+Všem uživatelům důrazně doporučujeme aktualizovat. Toto doporučení platí i pro testery, kteří zkoušeli verzi `4.4.0-cr-1`.
 
 ## Na co myslet při přechodu na novou verzi
 
