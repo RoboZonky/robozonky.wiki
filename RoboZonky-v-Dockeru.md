@@ -25,4 +25,4 @@ _RoboZonky_ Docker images jsou dostupné v několika variantách:
 - `testing` obsahuje vždy nejnovější dostupný _RoboZonky_, vč. testovacích verzí. Pouze pro uživatele, kteří jsou schopni akceptovat vyšší míru rizika.
 - `dev` jde přímo z `master` branche, a jde tedy o nejaktuálnější vývojovou verzi. Určeno výhradně vývojářům, kteří vědí, co dělají.
 
-Varianty `latest` a `testing` mají ještě svoje podvarianty podle toho, jaké verze se do nich dostanou. Např. `latest-4.x` bude dostávat všechny verze začínající 4, a `latest-4.6.x` bude dostávat pouze malé aktualizace pro verzi 4.6.0. Analogicky pro `testing`.
+Varianty `latest` a `testing` mají ještě svoje podvarianty podle toho, jaké verze se do nich dostanou. Např. `latest-4.x` bude dostávat všechny verze začínající čtyřkou, a `latest-4.6.x` bude dostávat pouze malé aktualizace pro verzi 4.6.0. Analogicky pro `testing`.
