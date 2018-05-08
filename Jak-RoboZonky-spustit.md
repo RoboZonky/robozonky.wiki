@@ -35,25 +35,11 @@ Nejprve si musíte [_RoboZonky_ stáhnout](http://triceo.github.io/robozonky/) a
     Usage: robozonky.bat [options] [command] [command options]
     Options: ...
 
-Věřte nebo ne, ale to znamená, že je všechno relativně v pořádku. Jedná se o výpis všech možností nastavení. Teď už jen stačí _RoboZonky_ správně nakonfigurovat. Robot má několik režimů, ve kterých dokáže pracovat, a následující kapitola popíše ten hlavní.
-
-#### _RoboZonky_ jako démon
-
-V režimu "démon" bude _RoboZonky_ kontrolovat neustále kontrolovat tržiště a okamžitě reagovat na nové půjčky, které tam objeví. Aby se to stalo, musíte _RoboZonky_ spustit nějak takhle:
+Věřte nebo ne, ale to znamená, že je všechno relativně v pořádku. Jedná se o výpis všech možností nastavení. Teď už jen stačí _RoboZonky_ spustit nějak takhle:
 
     robozonky.bat -u "jmeno" -p "heslo" daemon -s "strategie"
 
 Poté, co místo `strategie` napíšete cestu k [souboru investiční strategie](https://github.com/triceo/robozonky/wiki/Jak-vypad%C3%A1-investi%C4%8Dn%C3%AD-strategie), místo `jmeno` dáte své _Zonky_ uživatelské jméno a `heslo` nahradíte vaším _Zonky_ heslem, máte hotovo. Stačí zmáčknout `Enter`. Ale pozor - _RoboZonky_ potom začne **opravdu, naživo a nenávratně investovat**!
-
-Grafický instalátor (viz výše) automaticky nastavuje _RoboZonky_ do režimu "démon".
-
-#### "Starý" _RoboZonky_ 
-
-_RoboZonky_ 2 a starší neznal režim "démon". Místo toho bylo nutné robota pro každou kontrolu tržiště znovu spustit. Ve verzi 3 je to stále možné, spustíte-li robota takhle:
-
-    robozonky.bat -u "jmeno" -p "heslo" single -s "strategie"
-
-Ve verzi 4.0.0 a pozdějších už tato možnost zcela chybí.
 
 ### Systémové služby
 
