@@ -9,7 +9,7 @@ Počínaje verzí 4.6.0, _RoboZonky_ lze používat i [jako Docker container](ht
 
 V tomto příkladu si všimněte dvou proměnných:
 
-* `$CONFIG_DIR` nahraďte za cestu ve vašem souborovém systému, kde máte uloženu konfiguraci robota. _RoboZonky_ tam bude hledat přinejmenším soubory `robozonky.cli`, `robozonky.properties` a `logback.xml`. Pokud o těchto souborech nic nevíte, doporučujeme použít _RoboZonky_ instalátor, který pro vás jejich ukázky vytvoří.
+* `$CONFIG_DIR` nahraďte za cestu ve vašem souborovém systému, kde máte uloženu konfiguraci robota. _RoboZonky_ tam bude hledat přinejmenším soubory `robozonky.cli`, `robozonky.properties` a `logback.xml`. Pokud o těchto souborech nic nevíte, doporučujeme [použít _RoboZonky_ instalátor](https://github.com/RoboZonky/robozonky/wiki/Jak-RoboZonky-spustit), který pro vás jejich ukázky vytvoří.
 * `$WORKING_DIR` nahraďte za cestu ve vašem souborovém systému, kam si přejete, aby robot ukládal své pracovní soubory, zejména logy a stav aplikace.
 
 Doporučujeme zvážit následující dodatečné parametry příkazové řádky:
