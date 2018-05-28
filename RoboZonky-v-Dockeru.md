@@ -5,7 +5,7 @@ Počínaje verzí 4.6.0, _RoboZonky_ lze používat i [jako Docker container](ht
     $ docker run -d \
         -v  $CONFIG_DIR:/etc/robozonky \
         -v $WORKING_DIR:/var/robozonky \
-        robozonky:latest
+        robozonky/robozonky:latest
 
 V tomto příkladu si všimněte dvou proměnných:
 
