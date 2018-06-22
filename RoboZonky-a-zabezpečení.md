@@ -39,3 +39,5 @@ Přejete-li si zvýšit zabezpečení robota, můžete "skrýt" heslo z příkaz
 ## Nedaří se vám přihlásit?
 
 Některá hesla jsou problematičtější než jiná. Pokud například heslo k _Zonky_ nebo k zabezpečenému úložišti obsahuje znak `$` nebo `\` nebo jakýkoliv znak, který se nevleze do [ASCII](https://cs.wikipedia.org/wiki/ASCII) tabulky (tj. `ř`, `í`, `č`, ...), robot nebude fungovat. Jde totiž o znaky, které v prostředí příkazové řádky mají zvláštní význam. Doporučujeme proto se takovým znakům v heslech vyhýbat - znaky jako pomlčka, čárka nebo podrtžítko ale budou fungovat bez potíží a v rámci bezpečnosti doporučujeme nějaké v hesle mít!
+
+Pokud však speciální znaky v hesle máte, tak není potřeba heslo měnit, stačí použít tzv. escapování, to se provádí prostřednictvím použití zpětného lomítka, tedy `\`, například `\\` by nahradilo jedno zpětné lomítko v hesle, nebo `\$` se dá použít, pokud heslo obsahuje znak dolaru.
