@@ -28,19 +28,6 @@ Před koncem instalátoru je také možné vygenerovat konfiguraci pro automatic
 
 `java -jar robozonky-instalator.jar auto-install.xml`
 
-### Ruční instalace
-
-Nejprve si musíte [_RoboZonky_ stáhnout](http://triceo.github.io/robozonky/) a stažený soubor rozbalit do nějakého adresáře - říkejme mu třeba `C:\robozonky`. (Kolegové Linuxáci nechť mi odpustí.) V tomhle adresáři potom najdete soubor `robozonky.bat`, jímž se _RoboZonky_ spouští. Přesvědčte se, že máte [správně nastavenou proměnnou](http://stackoverflow.com/questions/2025290/what-is-java-home-how-does-the-jvm-find-the-javac-path-stored-in-java-home) `JAVA_HOME`. Po spuštění _RoboZonky_ vypíše něco jako tohle:
-
-    Usage: robozonky.bat [options] [command] [command options]
-    Options: ...
-
-Věřte nebo ne, ale to znamená, že je všechno relativně v pořádku. Jedná se o výpis všech možností nastavení. Teď už jen stačí _RoboZonky_ spustit nějak takhle:
-
-    robozonky.bat -u "jmeno" -p "heslo" daemon -s "strategie"
-
-Poté, co místo `strategie` napíšete cestu k [souboru investiční strategie](https://github.com/triceo/robozonky/wiki/Jak-vypad%C3%A1-investi%C4%8Dn%C3%AD-strategie), místo `jmeno` dáte své _Zonky_ uživatelské jméno a `heslo` nahradíte vaším _Zonky_ heslem, máte hotovo. Stačí zmáčknout `Enter`. Ale pozor - _RoboZonky_ potom začne **opravdu, naživo a nenávratně investovat**!
-
 ### Systémové služby
 
 Od verze _RoboZonky 4.1.0_ nově instalátor na Linuxu generuje konfiguraci pro _systemd_ a _Upstart_. Pro uživatele Windows nemáme v tomto ohledu nic, ale oceníme, pokud se v této problematice někdo z vás vyzná a _RoboZonky_ to naučí.
