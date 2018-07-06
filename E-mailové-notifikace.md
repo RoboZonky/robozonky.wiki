@@ -27,20 +27,12 @@ Od verze _RoboZonky 4.0.0_ umí robot notifikovat o půjčkách po splatnosti a 
 * `loanDefaulted.enabled = true`; povolí zaslání e-mailu okamžitě poté, co se půjčka formálně dostane do selhání. Nedoporučujeme.
 * `loanNowDelinquent.enabled = true`; povolí zaslání e-mailu okamžitě poté, co se půjčka dostane do prodlení. Nedoporučujeme.
 
+Od verze 4.7.0 nezapomeňte na příkazovou řádku přidat přepínač `-i` a za něj cestu k souboru s konfigurací. 
+
 ### Zabránění spamování
 
 Někdy se může stát, že se v _RoboZonky_ stane hodně věcí najednou, a robot tak bude odesílat hodně e-mailů. Přejete-li si zabránit tomu, aby vás robot "spamoval", omezte maximální možný počet e-mailů odeslaných za hodinu. Řádek `maxHourlyEmails = 20` omezí počet e-mailů odeslaných za 1 hodinu na 20. Omezení můžete aplikovat i pro konkétní druh e-mailu, tedy třeba přidáním řádku `investmentRejected.maxHourlyEmails = 10`.
 
-### Změna názvu souboru s konfigurací
-
-`robozonky-notifications-email.cfg` je výchozí název pro soubor s konfigurací e-mailových notifikací. Přejete-li si to zmenit, nastavte do [proměnné prostředí](https://github.com/RoboZonky/robozonky/wiki/Kam-pat%C5%99%C3%AD-kter%C3%A9-properties%3F) `robozonky.notifications.email.config.file` absolutní cestu k souboru konfigurace a restartujte _RoboZonky_.
-
-Instalátor to dělá právě tak, což mu umožňuje použít konfigurační soubor nezávisle na tom, odkud je robot spouštěn.
-
 ### Ukázková konfigurace
 
 K dispozici je [ukázková konfigurace](https://gist.githubusercontent.com/triceo/5d2ea7f1f96a5b2d47dacad7baab8747/raw/robozonky-notifications.cfg). E-maily budou v češtině a nebudou obsahovat HTML ani přílohy. K dispozici je i [kompletní přehled všech existujících nastavení](https://github.com/RoboZonky/robozonky/blob/master/robozonky-notifications/src/test/resources/com/github/robozonky/notifications/email/notifications-enabled.cfg) bez dalšího vysvětlení.
-
-### Zastaralé souborové notifikace
-
-_RoboZonky_ verze 3.1.0 a starší vytvářel soubory, kterými "informoval" o některých událostech - třeba o nově zainvestované půjčce. Tyto notifikace byly plně nahrazeny e-maily a ve verzi 3.2.0 byly vypnuty. Verze 4.0.0 je definitivně odstranila.
