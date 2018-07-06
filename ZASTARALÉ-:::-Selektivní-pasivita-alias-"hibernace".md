@@ -1,4 +1,4 @@
-Selektivní pasivita je jednou ze základních vlastností robota a nejde ji nijak vypnout ani konfigurovat. Níže uvedené tedy už neplatí.
+**Selektivní pasivita je jednou ze základních vlastností robota a nejde ji nijak vypnout ani konfigurovat. Níže uvedené tedy už neplatí.**
 
 ***
 
