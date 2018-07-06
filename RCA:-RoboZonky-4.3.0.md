@@ -2,7 +2,7 @@ Do _RoboZonky 4.3.0_ byla zavlečena chyba, která způsobila, že robot neinves
 
 ## Příčina incidentu a zvolené řešení
 
-_RoboZonky 4.3.0_ změnil výchozí implementaci tržiště z původní Zotify cache na přímé autentizované Zonky. mezi těmito dvěma tržišti je jeden podstatný rozdíl a to ten, že Zonky bez dalších úprav zpřístupní celou historii půjček od počátku platformy. Implementace robota s tím nepočítala, což vyvolalo celou řadu problémů:
+_RoboZonky 4.3.0_ změnil výchozí implementaci tržiště z původní Zotify cache na přímé autentizované Zonky. Mezi těmito dvěma tržišti je jeden podstatný rozdíl a to ten, že Zonky bez dalších úprav zpřístupní celou historii půjček od počátku platformy. Implementace robota s tím nepočítala, což vyvolalo celou řadu problémů:
 
 * Načítání celé historie Zonky platformy trvá velmi dlouho, jde o tisíce půjček. V některých situacích došla robotu paměť ještě před načtením celého tržiště.
 * Když už se tržiště podařilo načíst, některé staré půjčky (r. 2016) používaly nepodporované datový typy, v důsledku čehož robot selhal a vůbec se nedostal k investování.
