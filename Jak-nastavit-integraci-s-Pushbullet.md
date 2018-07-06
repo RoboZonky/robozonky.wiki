@@ -1,1 +1,0 @@
-https://www.pushbullet.com/authorize?client_id=JI19Q18zX8VCFJwTTUZLyvjLLIP2C7fk&redirect_uri=https%3A%2F%2Fgithub.com%2FRoboZonky%2Frobozonky%2Fwiki%2FJak-nastavit-integraci-s-Pushbullet&response_type=token&scope=everything
