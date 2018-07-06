@@ -1,3 +1,7 @@
+Selektivní pasivita je jednou ze základních vlastností robota a nejde ji nijak vypnout ani konfigurovat. Níže uvedené tedy už neplatí.
+
+***
+
 _RoboZonky_ od verze 1.6.0 přichází s novou vlastností, kterou je selektivní pasivita. Jedná se o způsob, jak omezit drtivou většinu zbytečných dotazů na servery Zonky. Funguje to takhle:
 
 * Předpokládejme, že _RoboZonky_ kontroluje tržiště každou minutu.
