@@ -6,7 +6,6 @@ _RoboZonky 4.7.0_, zatím nevydán, přinese mnohá vylepšení zejména v oblas
 * Ani při výpadku _Zonky_ již nemůže nastat situace, že robot některé notifikace odešle vícekrát.
 * Nově podporujeme pro odesílání e-mailů i neautentizované SMTP servery. To potěší zejména majitele domácích serverů.
 * Výpočty v notifikacích jsou nyní přesnější, neboť se _RoboZonky_ naučil správně uhodnout datum zainvestování půjčky. (_Zonky_ jej v API v některých případech nemá.)
-* _RoboZonky_ má nový nástroj na změnu hesel resp. testování konfigurace. Více zde. (TBD)
 * A k tomu všemu by měl být robot zase o něco rychlejší a méně náročný na paměť.
 
 ## Na co se připravit
