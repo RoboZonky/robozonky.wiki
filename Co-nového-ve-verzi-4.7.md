@@ -15,4 +15,4 @@ Tato verze vyžaduje několik změn v tom, jak robota spouštíte. Některé se 
 
 * Na příkazovém řádku už neexistuje přepínač `-u`. Místo toho se používá přepínač `-g`, který odkazuje na zabezpečené úložiště. Díky tomu budete mít i lépe zabezpečené heslo k _Zonky_.
 * Stejně tak už na příkazovém řádku nefunguje volba `daemon`. Tento řádek stačí smazat ze souboru `robozonky.cli` nebo použít instalátor.
-* Konfigurace e-mailových notifikací nově patří přímo na příkazovou řádku, konkrétně přepínač `-i` a za ním URL k souboru s konfigurací. (Původně se notifikace konfigurovaly přes soubor `robozonky.properties`, který nově ztrácí na důležitosti.)
+* Konfigurace e-mailových notifikací nově patří přímo na příkazovou řádku, konkrétně přepínač `-i` a za ním URL k souboru s konfigurací.
