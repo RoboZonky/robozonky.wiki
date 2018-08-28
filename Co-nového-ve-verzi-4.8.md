@@ -1,0 +1,3 @@
+_RoboZonky 4.8.0_, zatím nevydán, přináší kromě oprav chyb také jednu velmi zajímavou novou funkci, kterou je integrace se Stonky. Nepřeberné množství informací o vašem portfoliu můžete mít nově každý den ve vašem Google účtu! 
+
+Tato verze by měla být naprosto zpětně kompatibilní s _RoboZonky 4.7_. I přesto doporučujeme použít instalátor, s pomocí něhož jednoduše nastavíte třeba právě integraci se Stonky.
