@@ -15,7 +15,7 @@ Nejprve nainstalujte aplikaci _Docker_ standardní cestou (pokud je Docker podpo
 Následně vytvořte adresář pro konfigurační soubory, např. `/volume1/ROBOZONKY/DOCKER`. Sem překopírujte konfigurační soubory - nejjednodušší je vytvořit si celou [instalaci pomocí instalátoru](https://github.com/RoboZonky/robozonky/wiki/Jak-RoboZonky-spustit#nov%C3%A1-instalace) třeba ve _Windows_ a pak překopírovat již vykonfigurované soubory:
 
 * `robozonky.cli` - v tomto souboru je potřeba správně upravit cesty do adresáře s konfigurací. V našem případě na `/volume1/ROBOZONKY/DOCKER`.
-* `robozonky-strategy.cfg` beze změn.
+* `robozonky-strategy.cfg` beze změn, existuje-li.
 * `robozonky-notifications.cfg`, máte-li povolené [e-mailové notifikace](https://github.com/RoboZonky/robozonky/wiki/E-mailov%C3%A9-notifikace).
 * `logback.xml` beze změn.
 * `robozonky.properties` beze změn.
