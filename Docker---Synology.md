@@ -3,7 +3,7 @@ Tento návod nepopisuje všechny možnosti aplikace Docker pro Synology. Popisuj
 ## Testováno na: 
 
 * Synology DS416play - oficiálně není v tomto typu Docker podporován.
-* Docker pro Synology: [Docker-x64-17.05.0-0394.spk](https://usdl.synology.com/download/Package/spk/Docker/) - ruční instalace
+* Docker pro Synology: [Docker-x64-17.05.0-0394.spk](https://usdl.synology.com/download/Package/spk/Docker/).
 * Popis a návod na Docker Synology s obrázky a v češtině: https://www.synology.com/cs-cz/knowledgebase/DSM/help/Docker/docker_desc
 
 **Nefunguje na Synology s procesory ARM.**
