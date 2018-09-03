@@ -12,7 +12,7 @@ Tento návod nepopisuje všechny možnosti aplikace Docker pro Synology. Popisuj
 
 Nejprve nainstalujte aplikaci _Docker_ standardní cestou (pokud je Docker podporován) nebo zkuste odkazy viz výše.
 
-Následně vytvořte adresář pro konfigurační soubory, např. `/volume1/ROBOZONKY/DOCKER`. Sem překopírujte konfigurační soubory - nejjednodušší je vytvořit si celou [instalaci pomocí instalátoru](https://github.com/RoboZonky/robozonky/wiki/Jak-RoboZonky-spustit#nov%C3%A1-instalace) třeba ve _Windows_ a pak překopírovat již vykonfigurované soubory:
+Následně vytvořte adresář pro konfigurační soubory, např. `/volume1/ROBOZONKY/DOCKER`. Sem překopírujte konfigurační soubory - nejjednodušší je vytvořit si celou [instalaci pomocí instalátoru](https://github.com/RoboZonky/robozonky/wiki/Jak-RoboZonky-spustit#nov%C3%A1-instalace) třeba ve _Windows_ a pak překopírovat již vytvořené soubory:
 
 * `robozonky.cli` - v tomto souboru je potřeba správně upravit cesty do adresáře s konfigurací. V našem případě na `/volume1/ROBOZONKY/DOCKER`.
 * `robozonky-strategy.cfg` beze změn, existuje-li.
