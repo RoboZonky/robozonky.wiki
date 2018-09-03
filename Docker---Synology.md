@@ -30,8 +30,8 @@ V menu "spustit" následně nastavte zejména tyto hodnoty:
 * Název kontejneru. (Např. `ROBOZONKY-Latest`)
 * V "Rozšířená nastavení:" povolte automatické restartování. Po případném restartu Synology se kontejner spustí automaticky.)
 * V "Svazek:" na sebe navažte složky: 
-    - `ROBOZONKY/DOCKER` na `/volume1/ROBOZONKY/DOCKER` 
-    - `ROBOZONKY/DOCKER` na `/var/robozonky`
+    - `ROBOZONKY/DOCKER` na `/volume1/ROBOZONKY/DOCKER`.
+    - `ROBOZONKY/DOCKER` na `/var/robozonky`.
 * V "Prostředí (Proměnné)" upravte položku `CONFIG_DIRECTORY` na cestu ke složce, kde jsou uložené konfigurační soubory. V našem případě `/volume1/ROBOZONKY/DOCKER`.
 
 Ostatní hodnoty můžete nechat beze změn. Nezapomeňte vše uložit.
