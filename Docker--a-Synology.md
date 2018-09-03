@@ -10,7 +10,7 @@ Tento návod nepopisuje všechny možnosti aplikace Docker pro Synology. Popisuj
 
 ## Instalace RoboZonky
 
-Nejprve nainstalujte aplikaci _Docker_ standardní cestou (pokud je Docker podporován) nebo zkusit odkazy viz výše.
+Nejprve nainstalujte aplikaci _Docker_ standardní cestou (pokud je Docker podporován) nebo zkuste odkazy viz výše.
 
 Následně vytvořte adresář pro konfigurační soubory, např. `/volume1/ROBOZONKY/DOCKER`. Sem překopírujte konfigurační soubory - nejjednodušší je vytvořit si celou [instalaci pomocí instalátoru](https://github.com/RoboZonky/robozonky/wiki/Jak-RoboZonky-spustit#nov%C3%A1-instalace) třeba ve _Windows_ a pak překopírovat již vykonfigurované soubory:
 
