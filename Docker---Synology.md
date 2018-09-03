@@ -22,7 +22,7 @@ Následně vytvořte adresář pro konfigurační soubory, např. `/volume1/ROBO
 * `robozonky.keystore` beze změn.
 * Adresář `Google`, máte-li povolenou [integraci se _Stonky_](https://github.com/RoboZonky/robozonky/wiki/Jak-nastavit-integraci-se-Stonky).
 
-## Instalace _RoboZonky_ _Docker_ image a spuštění kontejneru
+## Instalace _RoboZonky_ _Docker_ image
 
 V menu "Registr" najděte a stáhněte "robozonky/robozonky - RoboZonky’s single-user daemon". Ikona "Stáhnout - vytvoření image" umožní zvolit konkrétní verzi _RoboZonky_. Doporučujeme "Latest", viz [přehled všech variant](https://github.com/RoboZonky/robozonky/wiki/RoboZonky-v-Dockeru). Požadovanou variantu _RoboZonky_ hledejte v menu "Obrázek".
 
