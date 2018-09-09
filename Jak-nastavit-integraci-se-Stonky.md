@@ -13,3 +13,11 @@ Budete potřebovat [_konfigurační nástroj RoboZonky_](https://github.com/Robo
 Řetězec `4.8.0` nahraďte verzí nástroje, kterou používáte, a `franta.voprsalek@seznam.cz` samozřejmě nahraďte vaším investorským přihlašovacím jménem do _Zonky_. Dále následujte instrukce na obrazovce. Až aplikace doběhne, najděte nově vytvořený adresář `Google`, obsahující přihlašovací údaje k vašemu Google účtu. Ten, včetně jeho obsahu, zkopírujte do pracovního adresáře, odkud _RoboZonky_ spouštíte, a střežte je jako oko v hlavě.
 
 Nyní můžete _RoboZonky_ spustit a nechat běžet jako obvykle.
+
+## Vynucení konkrétní verze _Stonky_
+
+_RoboZonky_ bude vždy používat tu nejnovější verzi _Stonky_. Máte-li nějaký důvod zůstat na nějaké předchozí, přidejte následující řádek do souboru `robozonky.properties`, který pro vás vygeneroval instalátor:
+
+    robozonky.stonky.master_gdrive_id = $ID
+
+`$ID` zde nahraďte za `Unique ID` pro vámi zvolenou verzi _Stonky_ ze [seznamu verzí _Stonky_](https://docs.google.com/spreadsheets/d/1ipnVJ7jehwwGLTY-Oi0eHwyfyjCNCoQGOz0oO_9Pp80/edit#gid=0). (Sloupec `E`.)
