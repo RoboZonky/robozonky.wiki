@@ -1,4 +1,4 @@
-_RoboZonky 4.8.0_, zatím nevydán, přináší kromě oprav chyb také jednu velmi zajímavou novou funkci, kterou je integrace se [Stonky](https://www.facebook.com/groups/204405453512737). Nepřeberné množství statistik o vašem portfoliu můžete mít nově každý den ve vašem Google účtu! 
+_RoboZonky 4.8.2_, vydán 9. září 2018, přináší kromě oprav chyb také jednu velmi zajímavou novou funkci, kterou je integrace se [Stonky](https://www.facebook.com/groups/204405453512737). Nepřeberné množství statistik o vašem portfoliu můžete mít nově každý den ve vašem Google účtu! 
 
 Tato verze je plně zpětně kompatibilní s _RoboZonky 4.7_. I přesto doporučujeme použít instalátor, s pomocí něhož jednoduše [nastavíte integraci se Stonky](https://github.com/RoboZonky/robozonky/wiki/Jak-nastavit-integraci-se-Stonky).
 
