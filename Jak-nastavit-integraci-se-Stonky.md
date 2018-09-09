@@ -20,4 +20,4 @@ _RoboZonky_ bude vždy používat tu nejnovější verzi _Stonky_. Máte-li něj
 
     robozonky.stonky.master_gdrive_id = $ID
 
-`$ID` zde nahraďte za `Unique ID` pro vámi zvolenou verzi _Stonky_ ze [seznamu verzí _Stonky_](https://docs.google.com/spreadsheets/d/1ipnVJ7jehwwGLTY-Oi0eHwyfyjCNCoQGOz0oO_9Pp80/edit#gid=0). (Sloupec `E`.)
+`$ID` zde nahraďte za `Unique ID` pro vámi zvolenou verzi ze [seznamu verzí _Stonky_](https://docs.google.com/spreadsheets/d/1ipnVJ7jehwwGLTY-Oi0eHwyfyjCNCoQGOz0oO_9Pp80/edit#gid=0). (Sloupec `E`.)
