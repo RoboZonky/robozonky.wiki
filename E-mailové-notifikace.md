@@ -9,7 +9,7 @@ Pro nastavení kterékoliv z e-mailových notifikací vytvořte soubor `robozonk
 * `enabled = true`; povolí zasílání e-mailů.
 * `to = vase@adresa.cz`; nastaví příjemce e-mailů 
 * `from = odesilatel@nekdo.cz`; nastaví odesilatele e-mailů. Některé SMTP servery, např. Seznam a Centrum, vyžadují, aby byl identický s `smtp.username` - jinak se e-mail nepovede odeslat.
-* `smtp.username`, `smtp.password`, `smtp.hostname`, `smtp.port`, `smtp.requiresSslOnConnect`; popisují nastavení pro připojení k SMTP serveru, který bude e-maily odesílat. Máte-li např. účet na GMailu, podívejte se na [nastavení pro GMail](https://support.google.com/a/answer/176600?hl=en).
+* `smtp.username`, `smtp.password`, `smtp.hostname`, `smtp.port`, `smtp.requiresSslOnConnect`; popisují nastavení pro připojení k SMTP serveru, který bude e-maily odesílat. Máte-li např. účet na GMailu, podívejte se na [nastavení pro GMail](https://support.google.com/a/answer/176600?hl=en), zejména pro [dvoufázovou autentizaci](https://support.google.com/accounts/answer/185833?hl=en).
 
 Dále může obsahovat třeba tyto řádky:
 
