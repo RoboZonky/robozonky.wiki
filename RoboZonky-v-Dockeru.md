@@ -19,12 +19,22 @@ Doporučujeme zvážit následující dodatečné parametry příkazové řádky
 * `-m Xm` omezí množství paměti dostupné pro Docker kontejner, a tedy pro robota. `X` nahraďte hodnotou v megabytech. V našich experimentech se ukazuje, že `128` je příliš málo a jakákoliv hodnota vyšší než `150` by měla být dostatečná.
 * `-p X:7091` zpřístupní [sledování robota přes JMX](https://github.com/RoboZonky/robozonky/wiki/Vzd%C3%A1len%C3%BD-monitoring-a-spr%C3%A1va). `X` nahraďte za číslo portu, na kterém má být rozhraní JMX na vašem systému dostupné.
 
-## Dostupné verze
+## Dostupné varianty
 
-_RoboZonky_ Docker images jsou dostupné v několika variantách:
+_RoboZonky_ Docker images jsou dostupné v několika variantách. Následující tabulka vysvětluje, co lze ve které variantě očekávat:
 
-- `latest` vždy obsahuje nejnovější dostupný stabilní _RoboZonky_. Toto je nejvhodnější varianta pro běžné uživatele.
-- `testing` obsahuje vždy nejnovější dostupný _RoboZonky_, vč. testovacích verzí. Pouze pro uživatele, kteří jsou schopni akceptovat vyšší míru rizika.
+| Varianta | Úroveň stability | Číslovaná verze |
+|    :-:   |       :-:        |       :-:       |
+| latest   | Vysoká           |       Ano.      |
+| released | Střední          |       Ano.      |
+| testing  | Střední          |       Ne.       |
+| dev      | Nepředvídatelná  |       Ne.       |
+
+Jinými slovy:
+
+- `latest` obsahuje vždy nejnovější dostupnou stabilní verzi _RoboZonky_. Toto je nejvhodnější varianta pro běžné uživatele. 
+- `testing` obsahuje vždy nejnovější dostupný kód _RoboZonky_ ze stabilní větve vč. takového, který ještě nebyl zahrnut v `latest`. Vhodné pro uživatele, kteří jsou schopni akceptovat vyšší míru rizika a chtějí pomoci s testováním před vydáním stabilní verze.
+- `released` obsahuje vždy nejnovější dostupnou verzi _RoboZonky_, ať už stabilní nebo testovací. Může obsahovat i velmi rané verze jako jsou Alpha nebo Beta. Vhodné pouze pro odvážné.
 - `dev` jde přímo z `master` branche, a jde tedy o nejaktuálnější vývojovou verzi. Určeno výhradně vývojářům, kteří vědí, co dělají.
 
-Varianty `latest` a `testing` mají ještě svoje podvarianty podle toho, jaké verze se do nich dostanou. Např. `latest-4.x` bude dostávat všechny verze začínající čtyřkou, a `latest-4.6.x` bude dostávat pouze malé aktualizace pro verzi 4.6.0. Analogicky pro `testing`.
+Kromě toho mají všechny varianty (kromě `dev`) ještě svoje podvarianty podle toho, jaké verze se do nich dostanou. Např. `latest-4.x` bude dostávat všechny verze začínající čtyřkou, a `latest-4.6.x` bude dostávat pouze opravy chyb pro verzi 4.6.0.
