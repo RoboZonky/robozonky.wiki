@@ -8,7 +8,7 @@ _RoboZonky 5.0.0_, vydán 5. ledna 2019, přináší kromě oprav chyb také ná
 
 _RoboZonky 5.0.0_ je plně zpětně kompatibilní s _RoboZonky 4.9.2_. _RoboZonky 4.9.2_ je poslední verze z větve 4. Všem uživatelům doporučujeme aktualizovat na _RoboZonky 5.0.0_. 
 
-## Hardwarové nároky na _RoboZonky_
+## Hardwarové požadavky _RoboZonky_
 
 _RoboZonky 5.0.0_ dělá spoustu věcí jinak, než tomu bylo doposud. Se zvyšujícími se nároky na rychlost zpracování dat se z _RoboZonky_ stala masivně paralelní aplikace. Velké množství operací se nově provádí na oddělených vláknech - zejména odesílání notifikací a dodatečné funkce, jako třeba vyhodnocování delikvencí atd.
 
