@@ -1,4 +1,4 @@
-_RoboZonky 5.1.0_, vydán XX. února 2019, přináší kromě oprav chyb také následující vylepšení:
+_RoboZonky 5.1.0_, **ZATÍM NEVYDANÝ**, přináší kromě oprav chyb také následující vylepšení:
 
 * Podpora pro nejnovější změny na _Zonky_, konkrétně přepracované ratingy.
 * Ve strategii lze nově filtrovat také podle výše splátky a optimálního výnosu.
