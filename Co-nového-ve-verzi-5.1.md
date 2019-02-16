@@ -70,7 +70,7 @@ Více se dočtete v [Rezervační systém v _RoboZonky_](https://github.com/Robo
 
 ## Přejděte na Javu 11
 
-_RoboZonky 5.0.0_ je plně kompatibilní s Javou 11 a všem uživatelům doporučujeme na ni přejít. Zejména pokud používáte _Oracle JDK_ 8, jehož bezplatná podpora tento měsíc skončí.
+_RoboZonky 5.1.0_ je plně kompatibilní s Javou 11 a všem uživatelům doporučujeme na ni přejít. Zejména pokud používáte _Oracle JDK_ 8, jehož bezplatná podpora tento měsíc skončí.
 
 * Uživatelé _Windows_ a _macOS_ si mohou Javu 11 pro svůj operační systém [stáhnout na AdoptOpenJDK](https://adoptopenjdk.net/). 
 * Uživatelé Linuxu si mohou nainstalovat _OpenJDK 11_ balík ze své distribuce.
