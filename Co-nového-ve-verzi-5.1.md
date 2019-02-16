@@ -1,5 +1,6 @@
 _RoboZonky 5.1.0_, **ZATÍM NEVYDANÝ**, přináší kromě oprav chyb také následující vylepšení:
 
+* Plná implementace rezervačního systému.
 * Podpora pro nejnovější změny na _Zonky_, konkrétně přepracované ratingy.
 * Ve strategii lze nově filtrovat také podle výše splátky a optimálního výnosu.
 * Nižší spotřeba paměti a v důsledku i CPU.
@@ -56,6 +57,16 @@ Mějte na paměti, že místo práce s úrokovou mírou můžete nově pracovat 
 ### Potvrzování investic mobilem
 
 Potvrzování investic mobilem se dosud ve strategii nastavovalo takto: `Potvrzovat mobilem investice do úvěrů, kde rating je B, C nebo D.` Nově musíte pracovat přímo s úrokovou mírou, např. takto: `Potvrzovat mobilem investice do úvěrů, kde úrok přesahuje 10,0 % p.a.`. Pravidla pro další formulace, které v této části můžete použít, jsou stejná jako v předcházející tabulce.
+
+### Rezervační systém
+
+Do strategie na začátek přidejte jednu z následujících vět, podle vašeho výběru:
+
+* `Robot má zcela ignorovat rezervační systém.`
+* `Robot má pravidelně kontrolovat rezervační systém a přijímat rezervace půjček odpovídajících této strategii.`
+* `Robot má převzít kontrolu nad rezervačním systémem a přijímat rezervace půjček odpovídajících této strategii.`
+
+Více se dočtete v [Rezervační systém v _RoboZonky_](https://github.com/RoboZonky/robozonky/wiki/Rezerva%C4%8Dn%C3%AD-syst%C3%A9m-v-RoboZonky).
 
 ## Přejděte na Javu 11
 
