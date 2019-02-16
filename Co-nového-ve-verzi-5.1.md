@@ -3,7 +3,6 @@ _RoboZonky 5.1.0_, **ZATÍM NEVYDANÝ**, přináší kromě oprav chyb také ná
 * Plná implementace rezervačního systému.
 * Podpora pro nejnovější změny na _Zonky_, konkrétně přepracované ratingy.
 * Ve strategii lze nově filtrovat také podle výše splátky a optimálního výnosu.
-* Nižší spotřeba paměti a v důsledku i CPU.
 * _RoboZonky_ projekt nově vyžaduje pro kompilaci Javu 11. Binární kompatibilita s Javou 8 (prozatím) zůstala zachována.
 
 V důsledku zmíněných změn na _Zonky_ musí uživatelé všech předchozích verzí _RoboZonky_ musí aktualizovat - staré verze jednoduše přestaly fungovat.
