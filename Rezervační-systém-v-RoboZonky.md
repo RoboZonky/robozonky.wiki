@@ -6,12 +6,12 @@ _RoboZonky_ dává uživatelům na výběr, jak se má chovat. Volbu režimu pro
 
 ### Ignorování rezervačního systému
 
-V tomto režimu robot nebude robot s rezervačním systémem vůbec komunikovat. Můžete ho mít nastavený podle libosti, a přes mobilní aplikaci si ho řídit sami.
+V tomto režimu robot nebude s rezervačním systémem vůbec komunikovat. Můžete ho mít nastavený podle libosti, a přes mobilní aplikaci si ho řídit sami.
 
 ### Kontrola rezervačního systému
 
-V tomto režimu bude robot respektovat nastavení rezervačního systému, která uživatel provedl v mobilní aplikaci _Zonky_. Nové rezervace podle těchto nastavení bude pravidelně kontrolovat a přijímat ty z nich, které odpovídají robotově investiční strategii. Rezervace, které neodpovídají strategii, nebudou odmítnuty a pokud je uživatel neschválí ručně, časem vyprší.
+V tomto režimu bude robot respektovat nastavení rezervačního systému, která jste provedli v mobilní aplikaci _Zonky_. Nové rezervace podle těchto nastavení bude pravidelně kontrolovat a přijímat ty z nich, které odpovídají robotově investiční strategii. Rezervace, které neodpovídají strategii, nebudou odmítnuty a pokud je uživatel neschválí ručně, časem vyprší.
 
 ### Řízení rezervačního systému
 
-V tomto režimu se předpokládá, že rezervační systém necháte pod kontrolou robota a nebudete se mu v mobilní aplikaci vůbec věnovat. Robot přenastaví rezervační systém tak, aby se uživatel postavil do všech existujících front - budete tedy dostávat rezervace do úplně všech půjček. Robot ale bude přijímat pouze ty rezervace, které odpovídají investiční strategii. Ani v tomto režimu nebude žádné rezervace odmítat a počká, až časem vyprší.
+V tomto režimu se předpokládá, že rezervační systém necháte pod kontrolou robota a nebudete se mu v mobilní aplikaci vůbec věnovat. Robot přenastaví rezervační systém tak, aby vás postavil do všech existujících front - budete tedy dostávat rezervace do úplně všech půjček. Robot ale bude přijímat pouze ty rezervace, které odpovídají investiční strategii. Ani v tomto režimu nebude žádné rezervace odmítat a počká, až časem vyprší.
