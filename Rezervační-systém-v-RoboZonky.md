@@ -16,4 +16,4 @@ V tomto režimu bude robot respektovat nastavení rezervačního systému, kter�
 
 V tomto režimu se předpokládá, že rezervační systém necháte pod kontrolou robota a nebudete se mu v mobilní aplikaci vůbec věnovat. Robot přenastaví rezervační systém tak, aby vás postavil do všech existujících front - budete tedy dostávat rezervace do úplně všech půjček. Robot ale bude přijímat pouze ty rezervace, které odpovídají investiční strategii. Ani v tomto režimu nebude žádné rezervace odmítat a počká, až časem vyprší.
 
-**Pozor!** Tento režim je experimentální a jeho chování se může kdykoliv změnit. Může se také stát, že bude bez náhrady odstraněn a strategie, která na něj spoléhá, přestane být funkční. Tento režim nepoužívejte, pokud je cokoliv z uvedeného pro vás problém.
+**Pozor!** Tento režim je experimentální a jeho chování se může kdykoliv změnit. Může se také stát, že bude bez náhrady odstraněn a strategie, která na něj spoléhá, přestane být funkční. Tento režim nepoužívejte, pokud pro vás cokoliv z uvedeného představuje problém.
