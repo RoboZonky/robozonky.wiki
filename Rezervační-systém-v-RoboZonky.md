@@ -12,6 +12,8 @@ V tomto režimu robot nebude s rezervačním systémem vůbec komunikovat. Můž
 
 V tomto režimu bude robot respektovat nastavení rezervačního systému, která jste provedli v mobilní aplikaci _Zonky_. Nové rezervace podle těchto nastavení bude pravidelně kontrolovat a přijímat ty z nich, které odpovídají robotově investiční strategii. Rezervace, které neodpovídají strategii, nebudou odmítnuty a pokud je uživatel neschválí ručně, časem vyprší.
 
-### Řízení rezervačního systému
+### (EXPERIMENTÁLNÍ) Řízení rezervačního systému
 
 V tomto režimu se předpokládá, že rezervační systém necháte pod kontrolou robota a nebudete se mu v mobilní aplikaci vůbec věnovat. Robot přenastaví rezervační systém tak, aby vás postavil do všech existujících front - budete tedy dostávat rezervace do úplně všech půjček. Robot ale bude přijímat pouze ty rezervace, které odpovídají investiční strategii. Ani v tomto režimu nebude žádné rezervace odmítat a počká, až časem vyprší.
+
+**Pozor!** Tento režim je experimentální a jeho chování se může kdykoliv změnit. Může se také stát, že bude bez náhrady odstraněn a strategie, která na něj spoléhá, přestane být funkční. Tento režim nepoužívejte, pokud je cokoliv z uvedeného pro vás problém.
