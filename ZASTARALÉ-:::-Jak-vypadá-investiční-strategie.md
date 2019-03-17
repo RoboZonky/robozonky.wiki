@@ -1,3 +1,7 @@
+**Tento dokument obsahuje zastaralé, neplatné informace. Pro konfiguraci strategie použijte [webový konfigurační nástroj](https://robozonky.github.io/robozonky/konfigurace-strategie/).**
+
+***
+
 _RoboZonky_ 4.0.0 přináší nový, vylepšený formát investiční strategie. Strategie je nově v češtině a používá celé věty, měla by teda být uživatelům robota blíže. Kromě toho přináší rozšířené možnosti filtrování půjček podle údajů o klientech a příběhu.
 
 Abyste nemuseli trávit čas studováním přesného formátu strategie, můžete použít náš [webový konfigurační nástroj](https://robozonky.github.io/robozonky/konfigurace-strategie/). Pro plné pochopení všech možností strategie doporučujeme přečíst ještě následující sekci o filtrování.
