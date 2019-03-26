@@ -7,7 +7,17 @@ _RoboZonky 5.1.0_, vydán 26. března 2019, přináší kromě oprav chyb také 
 
 **V důsledku zmíněných změn na _Zonky_ musí uživatelé všech předchozích verzí _RoboZonky_ musí aktualizovat - staré verze jednoduše přestaly (nebo brzy přestanou) fungovat. Ze stejného důvodu není _RoboZonky 5.1.0_ plně kompatibilní s předchozími verzemi.**
 
-Uživatelé této verze budou muset provést úpravy ve svojí investiční strategii, k čemuž mohou využít [konfigurační nástroj](https://robozonky.github.io/konfigurace-strategie/). Důrazně doporučujeme jej použít a vyhnout se tak možným chybám ve formátu strategie. Pro pokročilé uživatele následuje podrobný popis všech zpětně nekompatibilních změn.
+Uživatelé této verze budou muset provést úpravy ve svojí investiční strategii, k čemuž mohou využít [konfigurační nástroj](https://robozonky.github.io/konfigurace-strategie/). Důrazně doporučujeme jej použít a vyhnout se tak možným chybám ve formátu strategie. Pro pokročilé uživatele následuje níže podrobný popis všech zpětně nekompatibilních změn.
+
+## Známé problémy
+
+Bohužel se nám do robota na poslední chvíli dostaly dva problémy. Ani jeden není závažný, nicméně pro jistotu je uvádime:
+
+1. Instalátor nefunguje na Javě 8. Jedná se o chybu, kterou vyřešíte přechodem na Javu 11. V každém případě vydáme _RoboZonky 5.1.1_, kde bude instalátor na Javě 8 fungovat.
+2. _RoboZonky 5.1.0_ bude vypisovat následující (nebo podobný) text do konzole, nejedná se o problém a nemá to vliv na funkci:
+
+    INFO  c.g.r.api.remote.entities.BaseEntity Trying to set value '1400.0' to unknown property 'zonkyPlusAmount' on class com.github.robozonky.api.remote.entities.RawLoan. Indicates an unexpected API change.
+    INFO  c.g.r.api.remote.entities.BaseEntity Trying to set value 'N' to unknown property 'investmentType' on class com.github.robozonky.api.remote.entities.Wallet. Indicates an unexpected API change.
 
 ## Změny ve formátu strategie
 
