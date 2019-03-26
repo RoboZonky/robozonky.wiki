@@ -13,7 +13,7 @@ Uživatelé této verze budou muset provést úpravy ve svojí investiční stra
 
 Bohužel se nám do robota na poslední chvíli dostaly dva problémy. Ani jeden není závažný a oba jsou vyřešeny ve verzi 5.1.1, nicméně pro jistotu je uvádime:
 
-1. Instalátor nefunguje na Javě 8. Jedná se o chybu, kterou vyřešíte přechodem na Javu 11.
+1. Instalátor nefunguje na Javě 8. Jedná se o chybu, kterou obejdete přechodem na Javu 11.
 2. _RoboZonky 5.1.0_ vypisuje následující (nebo podobný) text do konzole, ale na funkci to nemá vliv:
 
         INFO  c.g.r.api.remote.entities.BaseEntity Trying to set value '1400.0' to unknown property 'zonkyPlusAmount' on class com.github.robozonky.api.remote.entities.RawLoan. Indicates an unexpected API change.
