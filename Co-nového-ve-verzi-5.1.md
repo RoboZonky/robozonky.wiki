@@ -5,9 +5,9 @@ _RoboZonky 5.1.0_, vydán 26. března 2019, přináší kromě oprav chyb také 
 * Ve strategii lze nově filtrovat také podle výše splátky a optimálního výnosu.
 * _RoboZonky_ projekt nově vyžaduje pro kompilaci Javu 11. Binární kompatibilita s Javou 8 (prozatím) zůstala zachována, ale bude brzy odstraněna, viz níže.
 
-**V důsledku zmíněných změn na _Zonky_ musí uživatelé všech předchozích verzí _RoboZonky_ musí aktualizovat - staré verze jednoduše přestaly (nebo brzy přestanou) fungovat.**
+**V důsledku zmíněných změn na _Zonky_ musí uživatelé všech předchozích verzí _RoboZonky_ musí aktualizovat - staré verze jednoduše přestaly (nebo brzy přestanou) fungovat. Ze stejného důvodu není _RoboZonky 5.1.0_ plně kompatibilní s předchozími verzemi.**
 
-Ze stejného důvodu není _RoboZonky 5.1.0_ plně kompatibilní s předchozími verzemi. Uživatelé této verze budou muset provést úpravy ve svojí investiční strategii, k čemuž mohou využít [konfigurační nástroj](https://robozonky.github.io/konfigurace-strategie/). Následuje podrobný popis všech zpětně nekompatibilních změn ve formátu strategie.
+Uživatelé této verze budou muset provést úpravy ve svojí investiční strategii, k čemuž mohou využít [konfigurační nástroj](https://robozonky.github.io/konfigurace-strategie/). Následuje podrobný popis všech zpětně nekompatibilních změn ve formátu strategie.
 
 ## Změny ve formátu strategie
 
