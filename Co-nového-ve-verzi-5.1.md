@@ -3,7 +3,7 @@ _RoboZonky 5.1.0_, vydán 26. března 2019, přináší kromě oprav chyb také 
 * Plná implementace rezervačního systému.
 * Podpora pro nejnovější změny na _Zonky_, konkrétně [přepracované ratingy](https://forum.zonky.cz/t/vykonnost-portfolia-a-nove-ratingy/323).
 * Ve strategii lze nově filtrovat také podle výše splátky a optimálního výnosu.
-* _RoboZonky_ projekt nově vyžaduje pro kompilaci Javu 11. Binární kompatibilita s Javou 8 (prozatím) zůstala zachována.
+* _RoboZonky_ projekt nově vyžaduje pro kompilaci Javu 11. Binární kompatibilita s Javou 8 (prozatím) zůstala zachována, ale bude brzy odstraněna, viz níže.
 
 **V důsledku zmíněných změn na _Zonky_ musí uživatelé všech předchozích verzí _RoboZonky_ musí aktualizovat - staré verze jednoduše přestaly (nebo brzy přestanou) fungovat.**
 
