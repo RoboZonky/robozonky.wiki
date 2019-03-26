@@ -7,7 +7,7 @@ _RoboZonky 5.1.0_, vydán 26. března 2019, přináší kromě oprav chyb také 
 
 **V důsledku zmíněných změn na _Zonky_ musí uživatelé všech předchozích verzí _RoboZonky_ musí aktualizovat - staré verze jednoduše přestaly (nebo brzy přestanou) fungovat. Ze stejného důvodu není _RoboZonky 5.1.0_ plně kompatibilní s předchozími verzemi.**
 
-Uživatelé této verze budou muset provést úpravy ve svojí investiční strategii, k čemuž mohou využít [konfigurační nástroj](https://robozonky.github.io/konfigurace-strategie/). Následuje podrobný popis všech zpětně nekompatibilních změn ve formátu strategie.
+Uživatelé této verze budou muset provést úpravy ve svojí investiční strategii, k čemuž mohou využít [konfigurační nástroj](https://robozonky.github.io/konfigurace-strategie/). Důrazně doporučujeme jej použít a vyhnout se tak možným chybám ve formátu strategie. Pro pokročilé uživatele následuje podrobný popis všech zpětně nekompatibilních změn.
 
 ## Změny ve formátu strategie
 
