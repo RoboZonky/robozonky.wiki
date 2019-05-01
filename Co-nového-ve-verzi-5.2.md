@@ -18,7 +18,7 @@ Vzhledem k výše uvedeným změnám doporučujeme všem uživatelům (mimo Dock
 * Pro zapnutí týdenních souhrnných e-mailových notifikací přidejte do Vaší konfigurace notifikací řádek `weeklySummary.enabled = true`.
 * Pravidla pro prodej participací můžete rozšířit o filtr `prodej je zpoplatněn` resp. `prodej není zpoplatněn`.
 * Přejete-li si prodávat pouze nechtěné participace, nahraďte větu `Prodej participací zakázán.` resp. všechny filtry větou `Prodávat všechny participace bez poplatku, které odpovídají filtrům tržiště.`
-* Pokud to potřebujete, podívejte se na [ukázku nové konfigurace logování](https://github.com/RoboZonky/robozonky/blob/5.2.x/robozonky-cli/src/main/resources/log4j2.xml).
+* Pokud to potřebujete, podívejte se na [ukázku nové konfigurace logování](https://github.com/RoboZonky/robozonky/blob/5.2.x/robozonky-cli/src/main/resources/log4j2.xml). Uživatelé Dockeru budou muset takovým souborem nahradit původní soubor `logback.xml`.
 
 ## Jak přejít na Javu 11
 
