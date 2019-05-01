@@ -4,7 +4,7 @@ _RoboZonky 5.2.0_, **zatím nevydán**, přináší kromě oprav chyb také nás
 * Nově lze strategii nastavit tak, aby prodávala výhradně takové participace, kde už není poplatek za prodej.
 * Strategii lze nastavit také tak, aby automaticky prodávala participace bez poplatku, které jí už neodpovídají. To je užitečné pro starší portfolia, kde jste mezitím značně změnili svůj investiční záměr.
 * Prodej participací byl interně přepracován tak, aby nepůsobil zemětřesení v portfoliu. Dříve byly všechny participace prodány najednou, nově se budou prodávat postupně s časovým odstupem.
-* Došlo k dalšímu zásadnímu snížení velikosti Docker image, která už má nyní pouhých cca. 60 MB.
+* Velikost Docker image byla snížena na polovinu.
 
 Kromě toho došlo také k několika zpětně nekompatibilním změnám:
 
