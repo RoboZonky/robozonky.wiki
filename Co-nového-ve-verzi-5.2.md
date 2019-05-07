@@ -20,6 +20,16 @@ Vzhledem k výše uvedeným změnám doporučujeme všem uživatelům (mimo Dock
 * Přejete-li si prodávat pouze nechtěné participace, nahraďte větu `Prodej participací zakázán.` resp. všechny filtry větou `Prodávat všechny participace bez poplatku, které odpovídají filtrům tržiště.`
 * Pokud to potřebujete, podívejte se na [ukázku nové konfigurace logování](https://github.com/RoboZonky/robozonky/blob/5.2.x/robozonky-cli/src/main/resources/log4j2.xml). Uživatelé Dockeru budou muset takovým souborem nahradit původní soubor `logback.xml`.
 
+## Známé problémy
+
+RoboZonky při spuštění vypíše do příkazové řádky následující řádky:
+
+* `Trying to set value '0.0819' to unknown property 'currentProfitability' on class com.github.robozonky.api.remote.entities.Statistics. Indicates an unexpected API change.`
+* `Trying to set value '0.0546' to unknown property 'expectedProfitability' on class com.github.robozonky.api.remote.entities.Statistics. Indicates an unexpected API change.`
+
+Tyto nemají na funkci žádný vliv a koncem měsíce by je robot měl přestat vypisovat úplně, poté co dojde v _Zonky_ API k ohlášeným změnám.
+
+
 ## Jak přejít na Javu 11
 
 * Uživatelé _Windows_ a _macOS_ si mohou Javu 11 pro svůj operační systém [stáhnout na AdoptOpenJDK](https://adoptopenjdk.net/). 
