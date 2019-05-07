@@ -22,7 +22,7 @@ Vzhledem k výše uvedeným změnám doporučujeme všem uživatelům (mimo Dock
 
 ## Známé problémy
 
-RoboZonky při spuštění vypíše do příkazové řádky následující řádky:
+RoboZonky při spuštění vypíše do příkazové řádky následující (nebo velmi podobné) zprávy:
 
 * `Trying to set value '0.0819' to unknown property 'currentProfitability' on class com.github.robozonky.api.remote.entities.Statistics. Indicates an unexpected API change.`
 * `Trying to set value '0.0546' to unknown property 'expectedProfitability' on class com.github.robozonky.api.remote.entities.Statistics. Indicates an unexpected API change.`
