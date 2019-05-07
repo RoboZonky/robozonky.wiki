@@ -27,7 +27,7 @@ RoboZonky při spuštění vypíše do příkazové řádky následující (nebo
 * `Trying to set value '0.0819' to unknown property 'currentProfitability' on class com.github.robozonky.api.remote.entities.Statistics. Indicates an unexpected API change.`
 * `Trying to set value '0.0546' to unknown property 'expectedProfitability' on class com.github.robozonky.api.remote.entities.Statistics. Indicates an unexpected API change.`
 
-Tyto nemají na funkci žádný vliv a koncem měsíce by je robot měl přestat vypisovat úplně, poté co dojde v _Zonky_ API k ohlášeným změnám.
+Tyto nemají na funkci žádný vliv a koncem května 2019 by je robot měl přestat vypisovat úplně, poté co dojde v _Zonky_ API k ohlášeným změnám.
 
 
 ## Jak přejít na Javu 11
