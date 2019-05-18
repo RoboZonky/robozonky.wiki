@@ -1,3 +1,7 @@
+**_RoboZonky 5.2_ změnil způsob, kterým se logování konfiguruje, více viz [detaily formátu konfigurace logování](https://logging.apache.org/log4j/2.x/manual/configuration.html).** Následující informace platí pouze pro _RoboZonky 5.1_ a starší.
+
+***
+
 V distribuci _RoboZonky_ najdete soubor `logback.xml`, který vypadá nějak [takhle](https://github.com/RoboZonky/robozonky/blob/master/robozonky-distribution/robozonky-distribution-full/src/main/assembly/resources/logback.xml). Ve skutečnosti se jedná o konfigurační soubor knihovny [Logback](http://logback.qos.ch), který je podrobně popsán [v dokumentaci](http://logback.qos.ch/manual/configuration.html). Úplnou cestu k tomuto souboru uložte do [systémové proměnné](https://github.com/triceo/robozonky/wiki/Kam-pat%C5%99%C3%AD-kter%C3%A9-properties%3F) `logback.configurationFile` - nebo, ještě lépe, spolehněte se na instalátor.
 
 Kompletní přehled možností nastavení logování najdete ve výše zmíněné dokumentaci, já ale přesto vypíchnu několik konkrétních změn, o kterých se domnívám, že mohou být populární.
