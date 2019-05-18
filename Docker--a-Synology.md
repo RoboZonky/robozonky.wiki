@@ -17,7 +17,7 @@ Následně vytvořte adresář pro konfigurační soubory, např. `/volume1/ROBO
 * `robozonky.cli` - v tomto souboru je potřeba správně upravit cesty do adresáře s konfigurací. V našem případě na `/volume1/ROBOZONKY/DOCKER`.
 * `robozonky-strategy.cfg` beze změn, existuje-li.
 * `robozonky-notifications.cfg`, máte-li povolené [e-mailové notifikace](https://github.com/RoboZonky/robozonky/wiki/E-mailov%C3%A9-notifikace).
-* `logback.xml` beze změn.
+* `log4j2.xml` [odsud](https://raw.githubusercontent.com/RoboZonky/robozonky/master/robozonky-cli/src/main/resources/log4j2.xml) beze změn.
 * `robozonky.properties` beze změn.
 * `robozonky.keystore` beze změn.
 * Adresář `Google`, máte-li povolenou [integraci se _Stonky_](https://github.com/RoboZonky/robozonky/wiki/Jak-nastavit-integraci-se-Stonky).
