@@ -9,7 +9,7 @@ _RoboZonky 5.2.0_, **zatím nevydán**, přináší kromě oprav chyb také nás
 Kromě toho došlo také k několika zpětně nekompatibilním změnám:
 
 * Robot nyní pro svůj běh vyžaduje Javu 11. Pokud ještě používáte Javu 10 a starší, aktualizujte.
-* Došlo ke změně formátu konfiguračního souboru pro logování. Nově používáme [Log4j 2](https://logging.apache.org/log4j/2.x/).
+* Došlo ke změně formátu konfiguračního souboru pro logování. Nově používáme [Log4j 2](https://logging.apache.org/log4j/2.x/). Jako vedlejší efekt se nově soubory s logy komprimují, a mají tedy podstatně menší velikost.
 
 Vzhledem k výše uvedeným změnám doporučujeme všem uživatelům (mimo Docker) čistou instalaci za použití instalátoru. **Prostá aktualizace rozbalením ZIP distribuce tentokrát nebude fungovat.**
 
