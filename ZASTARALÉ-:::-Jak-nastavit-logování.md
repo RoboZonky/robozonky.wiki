@@ -1,4 +1,4 @@
-**_RoboZonky 5.2_ změnil způsob, kterým se logování konfiguruje, více viz [detaily formátu konfigurace logování](https://logging.apache.org/log4j/2.x/manual/configuration.html).** Následující informace platí pouze pro _RoboZonky 5.1_ a starší.
+**_RoboZonky 5.2_ změnil způsob, kterým se logování konfiguruje, více viz [detaily formátu konfigurace logování](https://logging.apache.org/log4j/2.x/manual/configuration.html). Následující informace platí pouze pro _RoboZonky 5.1_ a starší.**
 
 ***
 
