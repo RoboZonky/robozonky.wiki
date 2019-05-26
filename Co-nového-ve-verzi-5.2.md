@@ -1,4 +1,4 @@
-_RoboZonky 5.2.0_, **zatím nevydán**, přináší kromě oprav chyb také následující vylepšení:
+_RoboZonky 5.2.0_, vydán 26. května 2019, přináší kromě oprav chyb také následující vylepšení:
 
 * Pravidelné týdenní shrnutí změn v portfoliu. Pokud si ho nastavíte, každé úterní ráno dostanete e-mail.
 * Nově lze strategii nastavit tak, aby prodávala výhradně takové participace, kde už není poplatek za prodej.
