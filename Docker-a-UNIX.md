@@ -8,5 +8,10 @@ Konkrétně jsem rozběhával na OSX 10.14.4
 Tzn obsah `volume/config` bude:
 
 ```
-log4j2.xml             robozonky-exec.sh      robozonky-strategy.cfg robozonky.cli          robozonky.keystore     robozonky.properties
+log4j2.xml
+robozonky-exec.sh
+robozonky-strategy.cfg
+robozonky.cli
+robozonky.keystore
+robozonky.properties
 ```
