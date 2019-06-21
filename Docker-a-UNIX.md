@@ -15,3 +15,17 @@ robozonky.cli
 robozonky.keystore
 robozonky.properties
 ```
+
+4) V souboru robozonky.cli uprav cesty:
+
+```
+-g
+"/etc/robozonky/robozonky.keystore"
+-s
+"/etc/robozonky/robozonky-strategy.cfg"
+```
+
+5) Pustíš takhle:
+```
+docker run -ti --rm -v $PWD/volume/config:/etc/robozonky -e "CONFIG_DIRECTORY=/etc/robozonky" robozonky/robozonky
+```
