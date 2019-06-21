@@ -25,7 +25,11 @@ robozonky.properties
 "/etc/robozonky/robozonky-strategy.cfg"
 ```
 
-5) Pustíš takhle:
+5) Do souboru `run.sh` ulož:
 ```
-docker run -ti --rm -v $PWD/volume/config:/etc/robozonky -e "CONFIG_DIRECTORY=/etc/robozonky" robozonky/robozonky
+docker run -tid --rm -v $PWD/volume/config:/etc/robozonky -e "CONFIG_DIRECTORY=/etc/robozonky" robozonky/robozonky
 ```
+
+Spustíš pak: `bash run.sh`
+
+Kontejner běží na pozadí (přepínač `d`).
