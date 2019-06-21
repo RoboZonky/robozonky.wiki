@@ -27,7 +27,7 @@ robozonky.properties
 
 5) Do souboru `run.sh` ulož:
 ```
-docker run -tid --rm -v $PWD/volume/config:/etc/robozonky -e "CONFIG_DIRECTORY=/etc/robozonky" robozonky/robozonky
+docker run -tid -v $PWD/volume/config:/etc/robozonky -e "CONFIG_DIRECTORY=/etc/robozonky" robozonky/robozonky
 ```
 
 Spustíš pak: `bash run.sh`
