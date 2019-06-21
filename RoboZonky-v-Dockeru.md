@@ -37,4 +37,4 @@ Jinými slovy:
 - `released` obsahuje vždy nejnovější dostupnou verzi _RoboZonky_, ať už stabilní nebo testovací. Může obsahovat i velmi rané verze jako jsou Alpha nebo Beta. Vhodné pouze pro odvážné.
 - `dev` jde přímo z `master` branche, a jde tedy o nejaktuálnější vývojovou verzi. Určeno výhradně vývojářům, kteří vědí, co dělají.
 
-Kromě toho mají všechny varianty (kromě `dev`) ještě svoje podvarianty podle toho, jaké verze se do nich dostanou. Např. `latest-4.x` bude dostávat všechny verze začínající čtyřkou, a `latest-4.6.x` bude dostávat pouze opravy chyb pro verzi 4.6.0.
+Kromě toho mají všechny varianty (kromě `dev`) ještě svoje podvarianty podle toho, jaké verze se do nich dostanou. Např. `latest-4.6.x` bude dostávat pouze opravy chyb pro verzi 4.6.0.
