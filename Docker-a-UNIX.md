@@ -4,7 +4,7 @@ Konkrétně jsem rozběhával na OSX 10.14.4
 
 2) Spusť instalátor a nastav si hlavně credentials (e-mail a heslo).
 
-3 Vytvoř adresář `volume/config`. Zkopíruj tam obsah adresáře, kam proběhla instalace instalátorem (podadresář dist nemusíš kopírovat).
+3) Vytvoř adresář `volume/config`. Zkopíruj tam obsah adresáře, kam proběhla instalace instalátorem (podadresář dist nemusíš kopírovat).
 Tzn obsah `volume/config` bude:
 
 ```
