@@ -1,5 +1,9 @@
 Zonky nově pro přihlášení vyžaduje dvoufázové ověření. Pro spárování _RoboZonky_ s Vaším Zonky účtem použijte tento postup:
 
+## 0. Použijte _RoboZonky_ 5.4.0 nebo pozdější
+
+Stahujte z [robozonky.cz](http://www.robozonky.cz).
+
 ## 1. Získání autorizačního kódu
 
 Nejprve musíte ze _Zonky_ získat autorizační kód. Ten dostanete, pokud se [na této adrese](https://app.zonky.cz/api/oauth/authorize?client_id=robozonky&redirect_uri=https://app.zonky.cz/api/oauth/code&response_type=code&scope=SCOPE_APP_BASIC_INFO%20SCOPE_INVESTMENT_READ%20SCOPE_INVESTMENT_WRITE%20SCOPE_RESERVATIONS_READ%20SCOPE_RESERVATIONS_WRITE%20SCOPE_NOTIFICATIONS_READ%20SCOPE_NOTIFICATIONS_WRITE&state=dffdgdfg) přihlásíte. Na stejnou adresu vede i následující QR kód.
