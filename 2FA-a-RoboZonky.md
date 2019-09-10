@@ -1,0 +1,15 @@
+Zonky nově pro přihlášení vyžaduje dvoufázové ověření. Pro spárování _RoboZonky_ s Vaším Zonky účtem použijte tento postup:
+
+## 1. Získání autorizačního kódu
+
+Nejprve musíte ze _Zonky_ získat autorizační kód. Ten dostanete, pokud se [na této adrese](https://app.zonky.cz/api/oauth/authorize?client_id=robozonky&redirect_uri=https://app.zonky.cz/api/oauth/code&response_type=code&scope=SCOPE_APP_BASIC_INFO SCOPE_INVESTMENT_READ SCOPE_INVESTMENT_WRITE SCOPE_RESERVATIONS_READ SCOPE_RESERVATIONS_WRITE SCOPE_NOTIFICATIONS_READ SCOPE_NOTIFICATIONS_WRITE&state=dffdgdfg) přihlásíte. Na stejnou adresu vede i následující QR kód.
+
+<img src="https://robozonky.github.io/images/qr-2fa.png" width="400" height="400">
+
+## 2. Rychlé spuštění robota
+
+Do 10 minut od získání autorizačního kódu jej musíte zadat buď do instalátoru _RoboZonky_, nebo přímo do souboru _robozonky.cli_ v již existující instalaci. Pokud _RoboZonky_ s tímto kódem nespustíte do 10 minut od jeho získání, kód vyprší a vy se vraťte zpět k bodu 1.
+
+## 3. Opakované spuštění robota
+
+Ve chvíli, kdy robota úspěšně spustíte s autorizačním kódem, _RoboZonky_ se přihlásí k Vašemu účtu s tokenem, který má platnost 24 hodin. Dokud bude _RoboZonky_ běžet, bude se starat o to, aby přihlášení nikdy nevypršelo. Pokud _RoboZonky_ vypnete na déle než 24 hodin, vraťte se zpět k bodu 1.
