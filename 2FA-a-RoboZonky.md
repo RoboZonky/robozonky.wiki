@@ -14,6 +14,10 @@ Nejprve musíte ze _Zonky_ získat autorizační kód. Ten dostanete, pokud se [
 
 Do 10 minut od získání autorizačního kódu jej musíte zadat buď do instalátoru _RoboZonky_, nebo přímo do souboru _robozonky.cli_ v již existující instalaci. Pokud _RoboZonky_ s tímto kódem nespustíte do 10 minut od jeho získání, kód vyprší a Vy se vraťte zpět k bodu 1.
 
+Pokročilí uživatelé mohou kód zadat také přes příkazovou řádku a program `robozonky-cli`, konkrétně:
+
+    java -jar robozonky-cli.jar zonky-credentials
+
 ## 3. Opakované spuštění robota
 
 Ve chvíli, kdy robota úspěšně spustíte s autorizačním kódem, _RoboZonky_ se přihlásí k Vašemu účtu s tokenem, který má platnost 24 hodin. Dokud bude _RoboZonky_ běžet, bude se starat o to, aby přihlášení nikdy nevypršelo. Pokud _RoboZonky_ vypnete na déle než 24 hodin, vraťte se zpět k bodu 1.
