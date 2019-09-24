@@ -12,7 +12,7 @@ Nejprve musíte ze _Zonky_ získat autorizační kód. Ten dostanete, pokud se [
 
 ## 2. Rychlé spuštění robota
 
-Do 10 minut od získání autorizačního kódu jej musíte zadat buď do instalátoru _RoboZonky_, nebo přímo do souboru _robozonky.cli_ v již existující instalaci. Pokud _RoboZonky_ s tímto kódem nespustíte do 10 minut od jeho získání, kód vyprší a Vy se vraťte zpět k bodu 1.
+Do 10 minut od získání autorizačního kódu jej musíte zadat do instalátoru _RoboZonky_. Pokud _RoboZonky_ s tímto kódem nespustíte do 10 minut od jeho získání, kód vyprší a Vy se vraťte zpět k bodu 1.
 
 Pokročilí uživatelé mohou kód zadat také přes příkazovou řádku a program `robozonky-cli`, konkrétně:
 
