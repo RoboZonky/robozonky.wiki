@@ -18,6 +18,19 @@ Pokročilí uživatelé mohou kód zadat také přes příkazovou řádku a prog
 
     java -jar robozonky-cli.jar zonky-credentials
 
+### 2.1 Docker
+Pokud používáte Docker, je nejsnažší cestou jak převést RoboZonky na nový způsob autentikace skrze použití `openjdk` Docker image. Spusťte si interaktivní Docker OpenJDK image a stáhněte robozonky-cli.jar:
+
+    docker run -ti openjdk /bin/bash
+    bash-4.2# curl -O -L https://github.com/RoboZonky/robozonky/releases/download/robozonky-5.4.0-cr-1/robozonky-distribution-cli-5.4.0-cr-1-full.jar
+      % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+    100   636    0   636    0     0   1040      0 --:--:-- --:--:-- --:--:--  1040
+    100 15.8M  100 15.8M    0     0  1605k      0  0:00:10  0:00:10 --:--:-- 1876k
+    bash-4.2# java -jar robozonky-distribution-cli-5.4.0-cr-1-full.jar zonky-credentials -l=robozonky.keystore  -p=<zonky-token> -s=<volba -p z robozonky.cli> -u=<uzivatelske jmeno na Zonky>
+
+Tímto postupem nám v rootu nového kontejneru vznikne soubor robozonky.keystore, který pomocí `docker cp` můžeme vykopírovat do konfigurační volume RoboZonky a nahradit jím existující `robozonky.keystore`.
+
 ## 3. Opakované spuštění robota
 
 Ve chvíli, kdy robota úspěšně spustíte s autorizačním kódem, _RoboZonky_ se přihlásí k Vašemu účtu s tokenem, který má platnost 24 hodin. Dokud bude _RoboZonky_ běžet, bude se starat o to, aby přihlášení nikdy nevypršelo. Pokud _RoboZonky_ vypnete na déle než 24 hodin, vraťte se zpět k bodu 1.
