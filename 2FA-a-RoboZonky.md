@@ -27,7 +27,7 @@ Pokud používáte Docker, je nejsnažší cestou jak převést RoboZonky na nov
                                  Dload  Upload   Total   Spent    Left  Speed
     100   636    0   636    0     0   1040      0 --:--:-- --:--:-- --:--:--  1040
     100 15.8M  100 15.8M    0     0  1605k      0  0:00:10  0:00:10 --:--:-- 1876k
-    bash-4.2# java -jar robozonky-distribution-cli-5.4.0-cr-1-full.jar zonky-credentials -l=robozonky.keystore  -p=<zonky-token> -s=<volba -p z robozonky.cli> -u=<uzivatelske jmeno na Zonky>
+    bash-4.2# java -jar robozonky-distribution-cli-5.4.0-cr-1-full.jar zonky-credentials -k=robozonky.keystore  -p=<zonky-token> -s=<volba -p z robozonky.cli> -u=<uzivatelske jmeno na Zonky>
 
 Tímto postupem nám v rootu nového kontejneru vznikne soubor robozonky.keystore, který pomocí `docker cp` můžeme vykopírovat do konfigurační volume RoboZonky a nahradit jím existující `robozonky.keystore`.
 
