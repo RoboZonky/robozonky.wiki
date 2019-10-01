@@ -1,3 +1,7 @@
+**Integrace se Stonky byla ve verzi 5.4.0 odstraněna, neboť _Zonky_ již v API neposkytuje potřebné informace.**
+
+***
+
 _Stonky ("Statistics for Zonky")_ je rozšíření pro Google Sheets, které umí analyzovat vaše Zonky portfolio a vizualizovat celou řadu velmi zajímavých a užitečných statistik. Mnohem více, než se asi dá očekávat od dashboardu na _zonky.cz_. 
 
 Pro nastavení integrace se _Stonky_ budete muset dát _RoboZonky_ svolení k přístupu k vašemu Google účtu. To nejlépe uděláte přes instalátor, který vás celým procesem provede. Po nastavení přístupu pak jednou denně, většinou krátce po půlnoci, dojde k aktualizaci dat ve vašem Google účtu - hledejte složku s názvem `Stonky pro účet '...'`
