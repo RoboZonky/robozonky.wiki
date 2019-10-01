@@ -10,6 +10,8 @@ Na [webových stránkách](http://www.robozonky.cz) najděte soubor označený "
 
 V některých případech bude stačit na soubor pouze dvakrát poklepat. Nato se otevře grafický instalátor, který vás provede všemi kroky k nastavení robota. Bude se vás ptát i na [investiční strategii](https://github.com/triceo/robozonky/wiki/Jak-vypad%C3%A1-investi%C4%8Dn%C3%AD-strategie).
 
+Od září 2019 _Zonky_ vyžaduje dvoufaktorovou autentizaci. Přečtete si proto [postup k získání autorizačního kódu](https://github.com/RoboZonky/robozonky/wiki/2FA-a-RoboZonky), na který se instalátor bude ptát.
+
 Po instalaci robota naleznete v cílovém adresáři soubor `robozonky-exec.bat` nebo `robozonky-exec.sh`, který stačí běžným způsobem spustit.
 
 ### Aktualizace
