@@ -1,4 +1,4 @@
-Od verze _RoboZonky 3.0.0_ obsahuje robot nástroje pro vzdálený monitoring a správu. Ty jsou založeny na standardním [JMX API](https://docs.oracle.com/javase/tutorial/jmx/mbeans/). _RoboZonky_ vystavuje ve jmenném prostoru `com.github.triceo.robozonky` několik `MBeans`, jejichž účelem je poskytnout informace o běhu systému a stavu investičního robota. Kromě toho je také možné monitorovat stav samotného JVM, využití paměti atd.
+Od verze _RoboZonky 3.0.0_ obsahuje robot nástroje pro vzdálený monitoring a správu. Ty jsou založeny na standardním [JMX API](https://docs.oracle.com/javase/tutorial/jmx/mbeans/). _RoboZonky_ vystavuje ve jmenném prostoru `com.github.robozonky` několik `MBeans`, jejichž účelem je poskytnout informace o běhu systému a stavu investičního robota. Kromě toho je také možné monitorovat stav samotného JVM, využití paměti atd.
 
 ## Nastavení
 
