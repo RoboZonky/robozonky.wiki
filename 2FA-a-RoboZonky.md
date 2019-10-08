@@ -18,6 +18,8 @@ Pokročilí uživatelé mohou kód zadat také přes příkazovou řádku a prog
 
     java -jar robozonky-cli.jar zonky-credentials
 
+Tento soubor není běžnou součástí distribuce _RoboZonky_ a musíte si ho stáhnout zvlášť. Odkaz je vždy součástí [Release Notes](https://github.com/RoboZonky/robozonky/releases).
+
 ### 2.1 Docker
 Pokud používáte Docker, je nejsnažší cestou jak převést RoboZonky na nový způsob autentikace skrze použití `openjdk` Docker image. Spusťte si interaktivní Docker OpenJDK image a stáhněte robozonky-cli.jar:
 
