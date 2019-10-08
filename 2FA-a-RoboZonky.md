@@ -24,7 +24,7 @@ Tento program není běžnou součástí distribuce _RoboZonky_ a musíte si ho 
 * `$EMAIL` za vaše _Zonky_ přihlašovací jméno,
 * `$KEYSTORE` za cestu k souboru `robozonky.keystore`, který vygeneroval instalátor,
 * `$SECRET` za heslo k tomuto souboru, které najdete v souboru `robozonky.cli`, který také vygeneroval instalátor a
-* `$CODE` za šestimístný autorizační kód, který jste dostali po přihlášení na _Zonky_.
+* `$CODE` za šestimístný autorizační kód, který jste dostali po přihlášení na výše uvedené adrese.
 
 ### 2.1 Docker
 Pokud používáte Docker, je nejsnažší cestou jak převést RoboZonky na nový způsob autentikace skrze použití `openjdk` Docker image. Spusťte si interaktivní Docker OpenJDK image a stáhněte robozonky-cli.jar:
