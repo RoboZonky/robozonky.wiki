@@ -24,12 +24,12 @@ Tento program není běžnou součástí distribuce _RoboZonky_ a musíte si ho 
 Pokud používáte Docker, je nejsnažší cestou jak převést RoboZonky na nový způsob autentikace skrze použití `openjdk` Docker image. Spusťte si interaktivní Docker OpenJDK image a stáhněte robozonky-cli.jar:
 
     docker run -ti openjdk /bin/bash
-    bash-4.2# curl -O -L https://github.com/RoboZonky/robozonky/releases/download/robozonky-5.4.0/robozonky-distribution-cli-5.4.0-full.jar
+    bash-4.2# curl -O -L https://github.com/RoboZonky/robozonky/releases/download/robozonky-5.4.1/robozonky-distribution-cli-5.4.1-full.jar
       % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                  Dload  Upload   Total   Spent    Left  Speed
     100   636    0   636    0     0   1040      0 --:--:-- --:--:-- --:--:--  1040
     100 15.8M  100 15.8M    0     0  1605k      0  0:00:10  0:00:10 --:--:-- 1876k
-    bash-4.2# java -jar robozonky-distribution-cli-5.4.0-full.jar zonky-credentials -k=robozonky.keystore  -p=<zonky-token> -s=<volba -p z robozonky.cli> -u=<uzivatelske jmeno na Zonky>
+    bash-4.2# java -jar robozonky-distribution-cli-5.4.1-full.jar zonky-credentials -k=robozonky.keystore  -p=<zonky-token> -s=<volba -p z robozonky.cli> -u=<uzivatelske jmeno na Zonky>
 
 Tímto postupem nám v rootu nového kontejneru vznikne soubor robozonky.keystore, který pomocí `docker cp` můžeme vykopírovat do konfigurační volume RoboZonky a nahradit jím existující `robozonky.keystore`.
 
