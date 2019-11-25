@@ -29,3 +29,7 @@ Pokud se investice podaří, dochází ke změně struktury portfolia a celý pr
 1. _RoboZonky_ investuje přednostně do instrumentů té úrokové míry, které jsou v daném okamžiku dostupné a zároveň nejvíce podinvestované. Pokud je nějaká úroková míra výrazně podinvestovaná, _RoboZonky_ se bude snažit investovat primárně do ní. (Tímto způsobem _RoboZonky_ agresivně vyvažuje portfolio směrem k předepsanému ideálnímu stavu.)
 1. Pokud na tržišti nejsou dostupné instrumenty v nejvíce podinvestované úrokové míře, _RoboZonky_ bude investovat do podinvestovaných úrokových měr, které v daném okamžiku dostupné jsou. (Tímto způsobem _RoboZonky_ zajišťuje, že vaše peníze nezahálí.)
 1. Pokud na tržišti nejsou dostupné instrumenty v žádné z podinvestovaných úrokových měr, _RoboZonky_ nebude investovat. (Není do čeho.)
+
+## Další poznámky
+
+_RoboZonky_ verze 5.5 a starší umožňoval v investiční strategii nastavit pro každou úrokovou míru cílové rozmezí X až Y % z portfolia. Spodní hranice tohoto rozmezí (X) nicméně byla stejně omylem potichu ignorována a _RoboZonky_ se rozhodoval výhradně podle horní hranice (Y). Proto došlo v pozdějších verzích i k úplnému formálnímu odstranění spodní hranice ze strategie.
