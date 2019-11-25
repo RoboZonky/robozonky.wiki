@@ -10,7 +10,13 @@ Všechny instrumenty z tržiště jsou protříděny podle filtrů. Instrumenty 
 
 Všechny instrumenty, které prošly sítem, jsou seřazeny do seznamu tak, aby více podinvestované úrokové míry byly v pořadí před méně podinvestovanými. Úroveň podinvestování úrokové míry určuje, jak moc se jí v portfoliu uživatele nedostává. Instrumenty s úrokovou mírou, která je zainvestována větší než požadovanou měrou, budou ignorovány.
 
-_Příklad:_ Strategie předepisuje 10% podíl úrokové míry 4,99 % p. a. Zbývající jistina úročená touto úrokovou sazbou představuje 8 % celkové zbývající jistiny v portfoliu. Úroková míra je tedy považována za podinvestovanou o 25 %. (10 / 8 = 1,25) Úroková míra podinvestovaná pouze o 5 % je považována za méně důležitou.
+#### Příklad
+
+* Strategie předepisuje 10% podíl úrokové míry 4,99 % p. a. 
+* Zbývající jistina úročená touto úrokovou sazbou představuje 8 % celkové zbývající jistiny v portfoliu. 
+* Úroková míra je tedy považována za podinvestovanou o 25 %. (10 / 8 = 1,25) 
+* Úroková míra podinvestovaná pouze o 5 % je považována za méně důležitou a její instrumenty tedy budou v seznamu zařazeny dále od začátku. 
+* Instrumenty v úrokové míře nadinvestované o 1 % nebudou do seznamu zařazeny vůbec.
 
 ### 3. Investice
 
