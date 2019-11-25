@@ -12,9 +12,9 @@ Všechny instrumenty, které prošly sítem, jsou seřazeny do seznamu tak, aby 
 
 #### Příklad
 
-* Strategie předepisuje 10% podíl úrokové míry 4,99 % p. a. 
+* Strategie předepisuje 10% podíl úrokové míry 4,99 % p.a. 
 * Zbývající jistina úročená touto úrokovou sazbou představuje 8 % celkové zbývající jistiny v portfoliu. 
-* Úroková míra je tedy považována za podinvestovanou o 25 %. (10 / 8 = 1,25) 
+* Úroková míra 4,99 % p.a. je tedy považována za podinvestovanou o 25 %. (10 / 8 = 1,25) 
 * Úroková míra podinvestovaná pouze o 5 % je považována za méně důležitou a její instrumenty tedy budou v seznamu zařazeny dále od začátku. 
 * Instrumenty v úrokové míře nadinvestované o 1 % nebudou do seznamu zařazeny vůbec.
 
