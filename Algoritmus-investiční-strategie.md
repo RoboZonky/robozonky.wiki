@@ -2,21 +2,17 @@
 
 Investiční strategie _RoboZonky_ je vyhodnocována následujícím způsobem. (Půjčky a participace budeme označovat jednotným termínem "instrumenty.")
 
-### 1. Struktura portfolia
-
-Jednotlivé úrokové míry na tržišti jsou seřazeny podle toho, jak moc se jich v portfoliu uživatele nedostává. Instrumenty s úrokovou mírou, která je zainvestována větší než požadovanou měrou, budou ignorovány.
-
-_Příklad:_ Strategie předepisuje 10% podíl úrokové míry 4,99 % p. a. Zbývající jistina úročená touto úrokovou sazbou představuje 8 % portfolia. Úroková míra je tedy považována za podinvestovanou o 25 %. (10 / 8 = 1,25) Úroková míra podinvestovaná pouze o 5 % je považována za méně důležitou.
-
-### 2. Síto
+### 1. Síto
 
 Všechny instrumenty z tržiště jsou protříděny podle filtrů. Instrumenty odpovídající libovolnému z filtrů již nepokračují dále, ostatní propadají sítem.
 
-### 3. Řazení půjček
+### 2. Řazení půjček
 
-Všechny instrumenty, které prošly sítem, jsou seřazeny do seznamu tak, aby více podinvestované úrokové míry byly v pořadí před méně podinvestovanými.
+Všechny instrumenty, které prošly sítem, jsou seřazeny do seznamu tak, aby více podinvestované úrokové míry byly v pořadí před méně podinvestovanými. Úroveň podinvestování úrokové míry určuje, jak moc se jí v portfoliu uživatele nedostává. Instrumenty s úrokovou mírou, která je zainvestována větší než požadovanou měrou, budou ignorovány.
 
-### 4. Investice
+_Příklad:_ Strategie předepisuje 10% podíl úrokové míry 4,99 % p. a. Zbývající jistina úročená touto úrokovou sazbou představuje 8 % portfolia. Úroková míra je tedy považována za podinvestovanou o 25 %. (10 / 8 = 1,25) Úroková míra podinvestovaná pouze o 5 % je považována za méně důležitou.
+
+### 3. Investice
 
 Instrumenty jsou doporučovány k investování v pořadí určeném výše uvedeným seznamem. 
 
