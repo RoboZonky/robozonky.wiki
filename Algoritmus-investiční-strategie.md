@@ -26,6 +26,6 @@ Pokud se investice podaří, dochází ke změně struktury portfolia a celý pr
 
 ## Důsledky
 
+1. _RoboZonky_ investuje přednostně do instrumentů té úrokové míry, které jsou v daném okamžiku dostupné a zároveň nejvíce podinvestované. Pokud je nějaká úroková míra výrazně podinvestovaná, _RoboZonky_ se bude snažit investovat primárně do ní. (Tímto způsobem _RoboZonky_ agresivně vyvažuje portfolio směrem k předepsanému ideálnímu stavu.)
 1. Pokud na tržišti nejsou dostupné půjčky nebo participace v nejvíce podinvestované úrokové míře, _RoboZonky_ bude investovat do podinvestovaných úrokových měr, které v daném okamžiku dostupné jsou. (Tímto způsobem _RoboZonky_ zajišťuje, že vaše peníze nezahálí.)
 1. Pokud na tržišti nejsou dostupné půjčky nebo participace v žádné z podinvestovaných úrokových měr, _RoboZonky_ nebude investovat.
-1. Pokud je jedna úroková míra výrazně více podinvestovaná než jiné, a půjčky nebo participace v této úrokové míře jsou na tržišti dostupné, bude _RoboZonky_ investovat výhradně do této úrokové míry. Bude tak činit až do doby, než ji v podinvestovanosti předběhne jiná úroková míra. (Tímto způsobem _RoboZonky_ balancuje portfolio směrem k předepsanému ideálnímu stavu.)
