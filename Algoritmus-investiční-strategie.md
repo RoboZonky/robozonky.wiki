@@ -32,4 +32,4 @@ Pokud se investice podaří, dochází ke změně struktury portfolia a celý pr
 
 ## Další poznámky
 
-_RoboZonky_ verze 5.5 a starší umožňoval v investiční strategii nastavit pro každou úrokovou míru cílové rozmezí X až Y % z portfolia. Spodní hranice tohoto rozmezí (X) nicméně byla stejně omylem potichu ignorována a _RoboZonky_ se rozhodoval výhradně podle horní hranice (Y). Proto došlo v pozdějších verzích i k úplnému formálnímu odstranění spodní hranice ze strategie.
+_RoboZonky_ verze 5.5 a starší umožňoval v investiční strategii nastavit pro každou úrokovou míru cílové rozmezí X až Y % z portfolia. Spodní hranice tohoto rozmezí (X) nicméně byla omylem potichu ignorována a _RoboZonky_ se rozhodoval výhradně podle horní hranice (Y). Proto došlo v pozdějších verzích i k úplnému formálnímu odstranění spodní hranice ze strategie.
