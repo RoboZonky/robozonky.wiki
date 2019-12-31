@@ -11,7 +11,7 @@ Počínaje verzí 4.6.0, _RoboZonky_ lze používat i [jako Docker container](ht
 V tomto příkladu:
 
 * `$CONFIG_DIR` nahraďte za cestu ve vašem souborovém systému, kde máte uloženu konfiguraci robota. _RoboZonky_ tam bude hledat přinejmenším soubory `robozonky.cli`, `robozonky.properties` a `log4j2.xml`. Pokud o těchto souborech nic nevíte, doporučujeme [použít _RoboZonky_ instalátor](https://github.com/RoboZonky/robozonky/wiki/Jak-RoboZonky-spustit), který pro vás jejich ukázky vytvoří.
-* `$WORKING_DIR` nahraďte za cestu ve vašem souborovém systému, kam si přejete, aby robot ukládal své pracovní soubory, zejména logy a stav aplikace.
+* `$WORKING_DIR` nahraďte za cestu ve vašem souborovém systému, kam si přejete, aby robot ukládal své pracovní soubory, zejména logy a stav aplikace. _RoboZonky_ tam bude hledat soubory `robozonky.keystore` a `robozonky-strategy.cfg`.
 * Nastavujeme časovou zónu kontejneru na stejnou, jakou používá server Zonky. Děláme to proto, aby se různé dávkové operace uvnitř _RoboZonky_ spouštěly přesně v takovou dobu, na jakou byly navrženy. (Např. [integrace se _Stonky_](https://github.com/RoboZonky/robozonky/wiki/Jak-nastavit-integraci-se-Stonky) poběží těsně po půlnoci, v návaznosti na aktualizaci dat na Zonky.)
 
 Doporučujeme zvážit následující dodatečné parametry příkazové řádky:
@@ -38,3 +38,53 @@ Jinými slovy:
 - `dev` jde přímo z `master` branche, a jde tedy o nejaktuálnější vývojovou verzi. Určeno výhradně vývojářům, kteří vědí, co dělají.
 
 Kromě toho mají všechny varianty (kromě `dev`) ještě svoje podvarianty podle toho, jaké verze se do nich dostanou. Např. `latest-4.6.x` bude dostávat pouze opravy chyb pro verzi 4.6.0.
+
+## Docker-compose
+
+> Při souborové struktuře
+
+```
+(/home/user/docker/RoboZonky) $ tree
+.
+├── config
+│   ├── log4j2.xml
+│   ├── robozonky.cli
+│   └── robozonky.properties
+├── working
+│   ├── robozonky-strategy.cfg
+│   └── robozonky.keystore
+└── docker-compose.yml
+```
+
+> docker-compose.yml
+
+```
+version: '3.4'
+
+services:
+  robozonky:
+    image: robozonky/robozonky:latest
+    container_name: RoboZonky
+    restart: always
+    volumes:
+      - ./config:/etc/robozonky
+      - ./working:/var/robozonky
+    environment:
+      TZ: Europe/Prague
+```
+
+> robozonky.cli
+
+Upravit `-g` a `-s` na _aktuální adresář_ (smazat cestu před názvy souborů).  
+`-p` ponechat tak, jak vylezl při prvním spuštění přes java aplikaci.
+
+```
+-g
+"robozonky.keystore"
+-p
+"xxxxx-yyyy-zzzzz-xxxx-yyyyyyyyyyyy"
+-s
+"robozonky-strategy.cfg"
+```
+
+Spustit na pozadí příkazem `docker-compose up -d`.
