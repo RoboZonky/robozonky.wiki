@@ -20,7 +20,7 @@ Pokud jste tento řádek vypustili, robot nebyl nikterak omezen. Následně jste
 
 `...`
 
-Nově jsou oba parametry oddělené. Větu `Investovat maximálně ... % výše úvěru.` již nejde použít
+Nově jsou oba parametry oddělené. Větu `Investovat maximálně ... % výše úvěru.` již nelze použít.
 
 ### Nastavení výše investice do úvěru
 
