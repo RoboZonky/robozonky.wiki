@@ -62,6 +62,7 @@ Ve svojí strategii můžete nově používat některé nové filtry pro úvěry
 
 * `sleva ... % zbývající jistiny`, resp. `bez slevy` nebo `se slevou`.
 * `původní délka ... měsíců`
+* `nikdy nebyla po splatnosti`, `nyní není po splatnosti` resp. `nyní je po splatnosti`.
 
 ### Nové filtry pouze pro prodej participací
 
