@@ -2,7 +2,7 @@
 
 _RoboZonky 5.7.0_ nově podporuje nákup i prodej participací, které byly v minulosti po splatnosti. Neprovedete-li žádné změny ve svých stávajících filtrech, robotu **bude povoleno nakupovat rizikové participace** i **prodávat participace se slevou.**
 
-Souvisejících změn ve strategii je poměrně hodně a uživatelům doporučujeme použít webový konfigurační nástroj. (V tuto chvíli bohužel ještě není dostupný.)
+Souvisejících změn ve strategii je poměrně hodně a uživatelům doporučujeme použít webový konfigurační nástroj. (V tuto chvíli bohužel ještě není dostupný.) Přehled změn a novinek naleznete níže.
 
 Existující strategie by měly beze změn fungovat, nicméně **doporučujeme strategii aktualizovat**. Stávající formát strategie bude v budoucích verzích _RoboZonky_ odstraněn.
 
