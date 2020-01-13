@@ -4,7 +4,7 @@ _RoboZonky 5.7.0_ nově podporuje nákup i prodej participací, které byly v mi
 
 Souvisejících změn ve strategii je poměrně hodně a uživatelům doporučujeme použít webový konfigurační nástroj. (V tuto chvíli bohužel ještě není dostupný.)
 
-Existující strategie by měly beze změn fungovat, nicméně doporučujeme provést aktualizaci. Stávající formát strategie bude v budoucích verzích _RoboZonky_ odstraněn.
+Existující strategie by měly beze změn fungovat, nicméně **doporučujeme strategii aktualizovat**. Stávající formát strategie bude v budoucích verzích _RoboZonky_ odstraněn.
 
 ## Oddělené výše investic do úvěrů a participací
 
