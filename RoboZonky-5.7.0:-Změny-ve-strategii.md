@@ -42,7 +42,7 @@ Není již možné nastavit interval od-do, ale pouze pevnou částku.
 
 Nové výchozí nastavení vypadá takto:
 
-`Robot má Robot má nakupovat participace nejvýše za 200 Kč.`
+`Robot má nakupovat participace nejvýše za 200 Kč.`
 
 Nové jemné nastavení vypadá takto:
 
