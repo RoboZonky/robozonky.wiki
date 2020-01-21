@@ -67,5 +67,3 @@ Ve svojí strategii můžete nově používat některé nové filtry pro úvěry
 ### Nové filtry pouze pro prodej participací
 
 * `dosažený výnos ... % původní jistiny`
-* `původní délka ... měsíců`
-* `prodej je zpoplatněn` resp. `prodej není zpoplatněn`.
