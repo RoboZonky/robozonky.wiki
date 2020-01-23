@@ -8,4 +8,4 @@ Každý z těchto mechanismů má v _RoboZonky_ výchozí implementaci, ze kter�
 
 ## Distribuce rozšíření
 
-Za rozšíření `RoboZonky` je považován standardní `JAR` soubor, který nevyžaduje žádné externí závislosti. Jedinou výjimkou je `com.github.robozonky:robozonky-api`, kterou naopak obsahovat nesmí. Tato knihovna je přímo součástí `RoboZonky` a představuje stabilní API, na které se můžete při psaní rozšíření plně spolehnout. `JAR` soubor, splňující výše uvedené podmínky, stačí nahrát do adresáře `extensions` v _RoboZonky_. Robot pak při spuštění tento soubor automaticky načte a inicializuje.
+Za rozšíření `RoboZonky` je považován standardní `JAR` soubor, který nevyžaduje žádné externí závislosti. Jedinou výjimkou je `com.github.robozonky:robozonky-api`, kterou naopak obsahovat nesmí. Tato knihovna je přímo součástí `RoboZonky` a představuje relativně stabilní API, na které se můžete při psaní rozšíření spolehnout. `JAR` soubor, splňující výše uvedené podmínky, stačí nahrát do adresáře `extensions` v _RoboZonky_. Robot pak při spuštění tento soubor automaticky načte a inicializuje.
