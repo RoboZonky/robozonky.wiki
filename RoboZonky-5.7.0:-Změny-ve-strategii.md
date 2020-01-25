@@ -26,13 +26,13 @@ Nově jsou oba parametry oddělené. Větu `Investovat maximálně ... % výše 
 
 Nové výchozí nastavení vypadá takto:
 
-`Robot má investovat do úvěrů po 200 Kč.`
+`Robot má investovat do půjček po 200 Kč.`
 
 Nové jemné nastavení vypadá takto:
 
 `- Výše investice`
 
-`Do úvěrů s úročením  3,99 % p.a. investovat po 600 Kč.`
+`Do půjček s úročením  3,99 % p.a. investovat po 600 Kč.`
 
 `...`
 
