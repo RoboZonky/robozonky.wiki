@@ -16,13 +16,13 @@ Do 10 minut od získání autorizačního kódu jej musíte zadat do instalátor
 
 Pokročilí uživatelé mohou kód zadat také přes příkazovou řádku a program `robozonky-cli`, konkrétně:
 
-    java -jar robozonky-distribution-cli-$VERSION-full.jar zonky-credentials -u $EMAIL -p $CODE -k $KEYSTORE -s $SECRET
+    java -jar robozonky-distribution-cli-$VERSION-full.jar zonky-credentials -u $EMAIL -p $CODE -k $INSTALL\robozonky.keystore -s $SECRET
 
 Tento program není běžnou součástí distribuce _RoboZonky_ a musíte si ho stáhnout zvlášť. Odkaz je vždy součástí [poznámek k vydání](https://github.com/RoboZonky/robozonky/releases/latest) pro danou verzi. Ve výše uvedeném příkazu je potřeba nahradit následující:
 
 * `$VERSION` za verzi _RoboZonky_, kterou používáte,
 * `$EMAIL` za vaše _Zonky_ přihlašovací jméno,
-* `$KEYSTORE` za cestu k souboru `robozonky.keystore`, který vygeneroval instalátor,
+* `$INSTALL` za složku, ve které je _RoboZonky_ nainstalován (na Linuxu nebo na Macu obraťte lomítko),
 * `$SECRET` za heslo k tomuto souboru, které najdete v souboru `robozonky.cli`, který také vygeneroval instalátor a
 * `$CODE` za šestimístný autorizační kód, který jste dostali po přihlášení na výše uvedené adrese.
 
