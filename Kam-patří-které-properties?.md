@@ -6,7 +6,7 @@ Z hlediska _RoboZonky_ rozlišujeme dva druhy proměnných prostředí. Jsou to 
 
 ### Proměnné definované třetími stranami
 
-Tyto proměnné je potřeba zadat přímo při spouštění Javy na příkazový řádek, a to ve formátu `-Dpromenna=hodnota`. Mezi tyto proměnné patří např. cesta k souboru logování (`logback.configurationFile`).
+Tyto proměnné je potřeba zadat přímo při spouštění Javy na příkazový řádek, a to ve formátu `-Dpromenna=hodnota`.
 
 Speciálním případem pak jsou proměnné pro [JMX](https://github.com/RoboZonky/robozonky/wiki/Vzd%C3%A1len%C3%BD-monitoring-a-spr%C3%A1va), které stačí uložit do souboru `management.properties`, je-li cesta k němu uložena v proměnné prostředí `com.sun.management.config.file`.
 
