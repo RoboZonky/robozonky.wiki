@@ -1,2 +1,2 @@
 ---
-[Uživatelská podpora](https://groups.google.com/forum/#!forum/robozonky-users) | [Ke stažení](http://www.robozonky.cz/) | [Hlášení chyb](https://github.com/triceo/robozonky/issues) | [Podpořte vývoj](http://robozonky.github.io/images/qr-payment.png)
+[Uživatelská podpora](https://groups.google.com/forum/#!forum/robozonky-users) | [Ke stažení](http://www.robozonky.cz/) | [Hlášení chyb](https://github.com/triceo/robozonky/issues) | [Podpořte vývoj](https://robozonky.github.io/image/qr-payment.png)
