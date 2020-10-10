@@ -17,3 +17,7 @@ Tento problém nelze na straně _RoboZonky_ vyřešit. Některé konkrétní fun
 * a notifikace o delikvencích.
 
 Uživatelé, kteří tímto problémem trpí, mohou tyto funkce vypnout a robot bude bez potíží investovat dál. Zonky o problému ví a doufám, že se nám ho společně časem podaří odstranit.
+
+## RoboZonky 6.0.1
+
+_RoboZonky 6.0.1_ je zastaralá verze _RoboZonky_, která používá staré Zonky API, které tímto problémem netrpělo tolik. Tato verze bude po předem neurčený čas ještě fungovat a uživatelé s velkými portfolii ji tedy mohou používat. Nicméně je to jen dočasné řešení, neboť staré API Zonky dříve či později vypne, a tato verze _RoboZonky_ se stane definitivně nepoužitelnou.
