@@ -20,7 +20,6 @@ Pokročilí uživatelé mohou kód zadat také přes příkazovou řádku a prog
 
 Ve výše uvedeném příkazu je potřeba nahradit následující:
 
-* `$VERSION` za verzi _RoboZonky_, kterou používáte,
 * `$EMAIL` za vaše _Zonky_ přihlašovací jméno,
 * `$INSTALL` za složku, ve které je _RoboZonky_ nainstalován (na Linuxu nebo na Macu obraťte lomítko),
 * `$SECRET` za heslo k tomuto souboru, které najdete v souboru `robozonky.cli`, který také vygeneroval instalátor a
