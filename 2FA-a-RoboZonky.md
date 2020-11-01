@@ -18,7 +18,7 @@ Pokročilí uživatelé mohou kód zadat také přes příkazovou řádku a prog
 
     robozonky-cli.bat zonky-credentials -u $EMAIL -p $CODE -k $INSTALL\robozonky.keystore -s $SECRET
 
-Tento program není běžnou součástí distribuce _RoboZonky_ a musíte si ho stáhnout zvlášť. Odkaz je vždy součástí [poznámek k vydání](https://github.com/RoboZonky/robozonky/releases/latest) pro danou verzi. Ve výše uvedeném příkazu je potřeba nahradit následující:
+Ve výše uvedeném příkazu je potřeba nahradit následující:
 
 * `$VERSION` za verzi _RoboZonky_, kterou používáte,
 * `$EMAIL` za vaše _Zonky_ přihlašovací jméno,
