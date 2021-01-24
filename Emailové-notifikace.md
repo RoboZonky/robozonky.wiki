@@ -15,7 +15,7 @@ Dále může obsahovat třeba tento řádek:
 
 * `investmentMade.enabled = true`; povolí zasílání e-mailů pro konkrétní událost. Jména jednotlivých událostí naleznete níže.
 
-Od verze _RoboZonky 4.0.0_ umí robot notifikovat o půjčkách po splatnosti a doby prodlení. V tomto případě se jedná o funkci, která na webu Zonky zcela chybí! Nastavit lze takto:
+Od verze _RoboZonky 4.0.0_ umí robot notifikovat o půjčkách po splatnosti a doby prodlení.
 
 * `loanDelinquent10DaysOrMore.enabled = true`; povolí zaslání e-mailu, pokud je půjčka 10 dní v prodlení.
 * `loanDelinquent30DaysOrMore.enabled = true`; povolí zaslání e-mailu, pokud je půjčka 30 dní v prodlení.
