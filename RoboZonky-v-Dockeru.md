@@ -1,5 +1,7 @@
 Počínaje verzí 4.6.0, _RoboZonky_ lze používat i [jako Docker container](https://hub.docker.com/r/robozonky/robozonky/). Tato stránka poskytuje ty nejdůležitější informace o _RoboZonky_ v Dockeru.
 
+**Pro začátečníky, jako jsem já: toto řešení nelze použít na Raspberry Pi vzhledem k odlišné architektuře procesoru. Investujte raději zbytečné 2 hodiny strávené instalací a konfigurací do něčeho lepšího :-)**
+
 ## Příklad použití
 
     $ docker run -d \
@@ -88,5 +90,3 @@ Upravit `-g` a `-s` na _aktuální adresář_ (smazat cestu před názvy soubor�
 ```
 
 Spustit na pozadí příkazem `docker-compose up -d`.
-
-Pro instalaci docker-compose na Raspberry Pi lze použít tento [návod](https://dev.to/elalemanyo/how-to-install-docker-and-docker-compose-on-raspberry-pi-1mo).
