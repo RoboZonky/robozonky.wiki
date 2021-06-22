@@ -88,3 +88,5 @@ Upravit `-g` a `-s` na _aktuální adresář_ (smazat cestu před názvy soubor�
 ```
 
 Spustit na pozadí příkazem `docker-compose up -d`.
+
+Pro instalaci docker-compose na Raspberry Pi lze použít tento [návod](https://dev.to/elalemanyo/how-to-install-docker-and-docker-compose-on-raspberry-pi-1mo).
